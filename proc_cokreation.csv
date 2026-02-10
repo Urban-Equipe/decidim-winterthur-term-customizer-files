@@ -1,0 +1,349 @@
+id;locale;key;value
+84482;de;activemodel.attributes.result.proposals;Enthaltene Posts
+84483;de;activemodel.models.decidim/accountability/proposal_linked_event;Post in einem Ergebnis enthalten
+84484;de;decidim.accountability.admin.import_results.new.info;<p>Wir empfehlen, dass Sie folgende Schritte befolgen:</p><ol><li>Erstellen Sie den Status der Ergebnisse, welche du hinzufügen möchtest (<a href='%{link_new_status}' target='_blank'>link</a>)</li><li>Erstellen Sie mindestens ein Ergebnis über diesen Administrator-Panel (<a href='%{link_new_result}' target='_blank'>link</a>) bevor Sie importieren, damit Sie mit dem Format und den benötigten Eingaben vertraut werden.</li><li>Laden Sie den Export im CSV-Format herunter (%{link_export_csv})</li><li>Nehmen Sie Ihre Änderungen lokal vor. Sie können nur die folgenden Spalten der CSV ändern:</li></ol><ul><li><b>Kategorie/ID:</b> ID der Kategorie</li><li><b>Thema/ID:</b> ID des Themas</li><li><b>Übergeordnet/ID:</b> Übergeordnete ID (für verwandte Ergebnisse). Optional</li><li><b>Titel/I18N:</b> Titel in Sprache X </li><li><b>Beschreibung/I18N:</b> Beschreibung in Sprache X </li><li><b>start_datum:</b> Datum, an dem die Ausführung des Ergebnisses beginnt (Format JJJJ-MM-TT)</li><li><b>end_datum:</b> Datum, an dem die Ausführung des Ergebnisses endet (Format JJJJ-MM-TT)</li><li><b>Status/ID:</b> ID des Status dieses Ergebnisses</li><li><b>Fortschritt:</b> Prozentualer (von 0 bis 100) Fortschritt der Durchführung</li><li><b>Posts_IDs:</b> Interne ID der verwandten Posts (getrennt durch Komma). Dies wird automatisch umgewandelt in <span class='attribute-name'>proposal_url</span></li></ul>
+84485;de;decidim.events.accountability.proposal_linked.email_intro;"Der Post ""%{proposal_title}"" wurde in ein Ergebnis aufgenommen. Sie können das auf dieser Seite sehen:"
+84486;de;decidim.events.accountability.proposal_linked.notification_title;"Das Post <a href=""%{proposal_path}"">%{proposal_title}</a> wurde im Ergebnis <a href=""%{resource_path}"">%{resource_title}</a> aufgenommen."
+84487;de;decidim.events.accountability.result_progress_updated.email_intro;"Das Ergebnis ""%{resource_title}"", das den Post ""%{proposal_title}"" enthält, ist jetzt zu %{progress}% abgeschlossen. Sie können das auf dieser Seite sehen:"
+84488;de;decidim.events.accountability.result_progress_updated.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie ""%{proposal_title}"" folgen und dieser Post in das Ergebnis ""%{resource_title}"" aufgenommen wurde. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://gemeinsamer.space/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+84489;de;decidim.events.accountability.result_progress_updated.notification_title;"Das Ergebnis <a href=""%{resource_path}"">%{resource_title}</a>, das das Post <a href=""%{proposal_path}"">%{proposal_title}</a> enthält, ist jetzt zu %{progress}% abgeschlossen."
+84490;de;decidim.resource_links.included_proposals.result_proposal;Dieses Ergebnis basiert auf folgenden Posts
+84491;de;decidim.admin.models.assembly_user_role.roles.valuator;Facilitator
+84492;de;decidim.help.participatory_spaces.assemblies.contextual;<p>Eine Versammlung ist eine Gruppe von Mitgliedern einer Organisation, die sich regelmässig treffen, um Entscheidungen über einen bestimmten Bereich ihrer Organisation zu treffen.</p> <p>Versammlungen halten Meetings ab. Einige sind privat und andere sind offen. Wenn sie offen sind, ist es möglich, an diesen Meetings teilzunehmen (z. B. Teilnahme, wenn die Kapazität es erlaubt, Punkte auf die Tagesordnung zu setzen oder Posts und Entscheidungen dieses Organs kommentieren).</p> <p>Beispiele: Eine Generalversammlung (die einmal im Jahr zusammentritt, um die wichtigsten Aktionslinien der Organisation sowie ihre Exekutivorgane per Abstimmung festzulegen), ein Gleichstellungsbeirat (der alle zwei Monate zusammentritt, um Posts zur Verbesserung der Geschlechterbeziehungen vorzulegen oder eine Evaluierungskommission, die sich jeden Monat zur Überwachung eines Prozesses trifft.</p>
+84493;de;decidim.help.participatory_spaces.assemblies.page;"<p>Eine Organisation ist eine Gruppe von Mitgliedern, die sich regelmäßig treffen, um Entscheidungen über einen bestimmten Bereich oder ein bestimmtes Thema zu treffen.</p> <p>Organisationen halten Veranstaltungen ab, einige sind privat und andere sind offen. Wenn sie offen sind, ist es möglich, an ihnen teilzunehmen.</p> <p>Beispiele: Eine Generalversammlung (die einmal im Jahr zusammentritt, um die wichtigsten Aktionslinien der Organisation sowie deine Exekutivorgane per Abstimmung festzulegen), ein Gleichstellungsbeirat (der alle zwei Monate zusammentritt, um Posts zur Verbesserung der Geschlechterbeziehungen vorzulegen oder eine Garantieeinrichtung (die Vorfälle, Missbräuche oder Posts zur Verbesserung der Entscheidungsverfahren sammelt) sind Beispiele für Organisationen.</p>
+"
+84494;de;activemodel.attributes.project.proposal_ids;Ähnliche Posts
+84495;de;decidim.budgets.actions.import;Importiere Posts in Projekte
+84496;de;decidim.budgets.admin.proposals_imports.create.invalid;Beim Importieren der Posts in Projekte ist ein Problem aufgetreten
+84497;de;decidim.budgets.admin.proposals_imports.create.success;%{number} Posts wurden erfolgreich in Projekte importiert
+84498;de;decidim.budgets.admin.proposals_imports.new.create;Importiere Posts in Projekte
+84499;de;decidim.budgets.admin.proposals_imports.new.no_components;Es gibt keine weiteren Postkomponenten in diesem partizipativen Raum, um die Posts in Posts zu importieren.
+84500;de;decidim.resource_links.included_proposals.project_proposal;Posts in diesem Projekt
+84501;de;decidim.events.comments.comment_downvoted.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie der oder die Autor:in des Post sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://gemeinsamer.space/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+84502;de;decidim.events.comments.comment_upvoted.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie der oder die Autor:in dieses Post sind. <br><br>Du möchten Sie nicht mehr per Mail benachrichtigt werden? <a href=""https://gemeinsamer.space/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+84503;de;decidim.admin.models.conference_user_role.roles.valuator;Facilitator
+84504;de;decidim.amendments.edit_draft.discard_confirmation;Bist du sicher, dass du diesen Änderungsvorschlag verwerfen möchtest?
+84505;de;decidim.amendments.wizard_step_form.steps.4;Veröffentlichen Sie Ihren Änderungsvorschlag
+84506;de;decidim.components.component_order_selector.order.collaborative_draft;Öffentlicher Entwurf
+84507;de;decidim.components.component_order_selector.order.proposal;Post
+84508;de;decidim.components.dummy.settings.step.amendments_visibility;Sichtbarkeit der Vorschlagsänderungen
+84509;de;decidim.devise.registrations.new.subtitle;Registrieren Sie sich, um ein Projekt einzureichen oder Projektpartner:in zu werden. Wenn Sie im Namen einer Organisation auftreten möchten, können Sie sich als solche registrieren.
+84510;de;decidim.help.main_topic.default_page.content;"<p>In %{organization} können Sie durch die Links im oberen Menü an verschiedenen Themen teilnehmen, Posts erfassen, mitdiskutieren, abstimmen.</p>
+"
+84511;de;decidim.notifications_settings.show.own_activity;wenn mich etwas direkt betrifft, also wenn mich z.B. jemand erwähnt oder meinen Post kommentiert
+84512;de;decidim.pages.home.extended.proposals_explanation;Machen Sie Posts, unterstützen Sie bestehende und fördern Sie die Änderungen, die Sie sehen möchten.
+84513;de;decidim.welcome_notification.default_body;"<p>Hallo {{name}}, Dank für die Verbindung {{organization}} und willkommen!</p><ul><li>Wenn Sie sich schnell ein Bild machen möchten, was Sie hier tun können, sehen Sie sich den Abschnitt <a href=""{{help_url}}"">Hilfe</a> .</li><li>Sobald Sie es gelesen haben, erhalten Sie Ihr erstes Abzeichen. Hier ist eine <a href=""{{badges_url}}"">Liste aller Abzeichen</a> Sie erhalten können, wenn Sie an {{organization}}</li><li>teilnehmen. Schließen Sie sich anderen Personen an, und teilen Sie mit ihnen die Erfahrung, an {{organization}}teilzunehmen. Machen Sie Posts, kommentieren Sie, diskutieren Sie, wie Sie einen Beitrag zum Gemeinwohl leisten können, geben Sie Argumente an, die überzeugen, zuhören und lesen, um überzeugt zu sein, drücken Sie Ihre Ideen konkret und direkt aus, reagieren Sie mit Geduld und Entscheidung, verteidigen Sie Ihre Ideen und halten Sie sie Offenheit, um zusammenzuarbeiten und sich den Ideen anderer anzuschließen.</li></ul>"
+84514;de;decidim.help.participatory_spaces.initiatives.contextual;"<p>Eine Initiative ist ein Post, der von jedermann aus eigener Initiative (unabhängig von anderen Kanälen oder Beteiligungsräumen) durch die Sammlung von (digitalen) Unterschriften für die Organisation zur Durchführung einer bestimmten Aktion (Änderung einer Verordnung, Initiierung eines Post) gefördert werden kann , ändern Sie den Namen einer Abteilung oder einer Straße usw.).</p> <p>Die Initiatoren einer Initiative können ihre Ziele festlegen, Unterstützung sammeln, diskutieren, verbreiten und Treffpunkte definieren, an denen Unterschriften der Teilnehmer oder Debatten gesammelt werden können, die für andere Teilnehmer offen sind.</p> <p>Beispiele: Eine Initiative kann Unterschriften sammeln, um eine Konsultation unter allen Mitarbeitern einer Organisation einzuberufen, eine Versammlung zu gründen oder einzuberufen oder einen Prozess zur Aufstockung des Budgets für ein Gebiet oder einen Bereich der Organisation einzuleiten. Während des Sammelns von Unterschriften können mehr Personen zu diesem Bedarf beitragen und ihn in der Organisation vorantreiben.</p>
+"
+84515;de;decidim.initiatives.create_initiative.show_similar_initiatives.compare_help;Wenn eine der folgenden Posts Ihrem ähnelt, empfehlen wir Ihnen, dieses zu unterstützen. Ihr Post wird mehr Möglichkeiten haben, umgesetzt zu werden.
+84516;de;activemodel.attributes.close_meeting.proposal_ids;Erarbeitete Posts
+84517;de;decidim.resource_links.proposals_from_meeting.meeting_proposal;Erarbeitete Posts:
+84518;de;decidim.admin.models.participatory_process_user_role.roles.valuator;Facilitator
+84519;de;decidim.help.participatory_spaces.participatory_processes.contextual;"<p>Ein <strong>Partizipationsprozess</strong> ist eine Folge von Partizipations-Aktivitäten (z.B. zuerst eine Umfrage ausfüllen, dann Posts machen, diese face-to-face oder in virtuellen Events diskutieren, und sie schliesslich priorisieren) mit dem Ziel, ein bestimmtes Thema zu definieren und darüber zu entscheiden.</p> <p>Beispiele für partizipative Prozesse sind: ein Verfahren zur Wahl von Ausschussmitgliedern (bei dem die Kandidaturen zuerst präsentiert, anschliessend debattiert und schliesslich eine Kandidatur ausgewählt wird), die Bürgerhaushalte (bei denen Posts gemacht, wirtschaftlich bewertet und mit dem verfügbaren Geld abgestimmt werden), ein strategischer Planungsprozess, die gemeinschaftliche Ausarbeitung einer Vorschrift oder Norm, die Gestaltung eines städtischen Raums oder die Erstellung eines öffentlichen Planes.</p>
+"
+84520;de;decidim.help.participatory_spaces.participatory_processes.page;"<p>Partizipation bedeutet teilhaben, teilnehmen oder beteiligt sein. Oft werden Synonyme wie Beteiligung, Mitwirkung, Mitbestimmung, Mitsprache oder Einbeziehung verwendet. So vielfältig die Begriffe sind, so vielfältig auch das Verständnis, was Partizipation genau ist. Partizipation ist meistens kein punktuelles Ereignis, sondern ein Prozess mit zahlreichen Phasen. Der Leitfaden <a href=""https://www.stadtluzern.ch/_docn/2791891/200904_Leitfaden_Partizipative_Planungsprozesse.pdf"">«Partizipative Planungsprozesse»</a> der Stadt Luzern bietet eine Übersicht der wichtigsten Themen und Fragen und hilft, Partizipationsprozesse erfolgreich zu planen und durchzuführen.</p>"
+84521;de;activemodel.attributes.collaborative_draft.user_group_id;Unter welchem Namen möchten Sie Ihren öffentlichen Entwurf veröffentlichen?
+84522;de;activemodel.attributes.proposal.has_address;Standort der geplanten Umsetzung ist bereits bekannt
+84523;de;activemodel.attributes.proposal.user_group_id;Post erstellen als
+84524;de;activemodel.attributes.proposals_copy.copy_proposals;Ich verstehe, dass dies alle Posts von der ausgewählten Komponente in die aktuelle Komponente importiert und dass diese Aktion nicht rückgängig gemacht werden kann.
+84525;de;activemodel.attributes.proposals_copy.origin_component_id;Komponente zum Kopieren der Posts aus
+84526;de;activemodel.attributes.proposals_import.import_proposals;Posts importieren
+84527;de;activemodel.attributes.valuation_assignment.admin_log.valuator_role_id;Name des Facilitators
+84528;de;activemodel.models.decidim/proposals/accepted_proposal_event;Post angenommen
+84529;de;activemodel.models.decidim/proposals/admin/update_proposal_category_event;Postkategorie geändert
+84530;de;activemodel.models.decidim/proposals/admin/update_proposal_scope_event;Themenumfang geändert
+84531;de;activemodel.models.decidim/proposals/creation_enabled_event;Posterstellung aktiviert
+84532;de;activemodel.models.decidim/proposals/endorsing_enabled_event;Postunterstützung aktiviert
+84533;de;activemodel.models.decidim/proposals/evaluating_proposal_event;Das Post wird geprüft
+84534;de;activemodel.models.decidim/proposals/proposal_mentioned_event;Post erwähnt
+84535;de;activemodel.models.decidim/proposals/publish_proposal_event;Post veröffentlicht
+84536;de;activemodel.models.decidim/proposals/rejected_proposal_event;Post abgelehnt
+84537;de;activemodel.models.decidim/proposals/voting_enabled_event;Postabstimmung aktiviert
+84538;de;decidim.admin.filters.proposals.is_emendation_true.values.false;Posts
+84539;de;decidim.admin.filters.proposals.is_emendation_true.values.true;ÄnderungsPosts
+84540;de;decidim.admin.filters.proposals.valuator_role_ids_has.label;Zugewiesener Facilitator
+84541;de;decidim.components.proposals.name;Posts
+84542;de;decidim.components.proposals.settings.global.amendments_enabled;ÄnderungsPosts aktiviert
+84543;de;decidim.components.proposals.settings.global.amendments_wizard_help_text;Hilfetext bei Änderungsvorschlägen
+84544;de;decidim.components.proposals.settings.global.collaborative_drafts_enabled;Öffentliche Entwürfe aktiviert (Spezifalfunktion, nur nach Absprache)
+84545;de;decidim.components.proposals.settings.global.new_proposal_body_template;Vorlage für Inhalt von neuen Posts
+84546;de;decidim.components.proposals.settings.global.new_proposal_body_template_help;Sie können den vorgefüllten Text der neuen Posts bestimmen
+84547;de;decidim.components.proposals.settings.global.new_proposal_help_text;Hilfetext für neue Posts
+84548;de;decidim.components.proposals.settings.global.official_proposals_enabled;Offizielle Posts aktiviert
+84549;de;decidim.components.proposals.settings.global.participatory_texts_enabled_readonly;Sie können diese Funktion nicht aktivieren, wenn bereits Posts in dieser Komponente erstellt wurden. Erstellen Sie  ein neues Postmodul in den Komponenteneinstellungen.
+84550;de;decidim.components.proposals.settings.global.proposal_answering_enabled;Postbeantwortung aktiviert
+84551;de;decidim.components.proposals.settings.global.proposal_edit_before_minutes;Posts können von Autoren innerhalb dieser Anzahl Minuten bearbeitet werden. Danach müssen sie per Änderungsvorschlag (siehe unten) angepasst werden.
+84552;de;decidim.components.proposals.settings.global.proposal_edit_time;Posts bearbeiten
+84553;de;decidim.components.proposals.settings.global.proposal_edit_time_choices.infinite;Posts können beliebig lang bearbeitet werden
+84554;de;decidim.components.proposals.settings.global.proposal_edit_time_choices.limited;Posts können nach einem spezifischen Zeitfenster nicht mehr bearbeitet werden
+84555;de;decidim.components.proposals.settings.global.proposal_limit;Maximale Anzahl Posts pro Benutzende
+84556;de;decidim.components.proposals.settings.global.proposal_wizard_step_1_help_text;"Hilfetext ""Erstellen""-Schritt im Postassistenten"
+84557;de;decidim.components.proposals.settings.global.proposal_wizard_step_2_help_text;"Hilfetext ""Vergleichen""-Schritt im Postassistenten"
+84558;de;decidim.components.proposals.settings.global.proposal_wizard_step_3_help_text;"Hilfetext ""Fertigstellen""-Schritt im Postassistenten"
+84559;de;decidim.components.proposals.settings.global.proposal_wizard_step_4_help_text;"Hilfetext ""Veröffentlichen""-Schritt im Postassistenten"
+84560;de;decidim.components.proposals.settings.global.resources_permissions_enabled;Berechtigungen können für jedes Post einzeln festgelegt werden
+84561;de;decidim.components.proposals.settings.global.threshold_per_proposal;Stimmschwellenwert: Maximale Anzahl Stimmen, die ein Post erreichen kann
+84562;de;decidim.components.proposals.settings.step.amendment_creation_enabled_help;Teilnehmer kann Posts ergänzen.
+84563;de;decidim.components.proposals.settings.step.amendment_promotion_enabled_help;Berichtigungsautoren können die abgelehnten Berichtigungen im Post hervorheben.
+84564;de;decidim.components.proposals.settings.step.amendment_reaction_enabled_help;Postautoren können die Berichtigungen von Teilnehmern akzeptieren oder ablehnen.
+84565;de;decidim.components.proposals.settings.step.automatic_hashtags;Diese Hashtags werden allen Posts automatisch hinzugefügt (1 Hashtag pro Zeile)
+84566;de;decidim.components.proposals.settings.step.proposal_answering_enabled;Postbeantwortung aktiviert
+84567;de;decidim.components.proposals.settings.step.suggested_hashtags;Folgende Hashtags werden den Benutzenden zur Auswahl gestellt:
+84568;de;decidim.events.proposals.admin.proposal_note_created.email_intro;"Jemand hat eine Notiz zum Post ""%{resource_title}"" hinterlassen. Schauen Sie sich diese im <a href=""%{admin_proposal_info_url}"">Admin-Panel</a> an"
+84569;de;decidim.events.proposals.admin.proposal_note_created.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie dieses Post bewerten können. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+84570;de;decidim.events.proposals.admin.proposal_note_created.email_subject;Jemand hat eine Notiz für Post %{resource_title} erstellt.
+84571;de;decidim.events.proposals.admin.proposal_note_created.notification_title;"Jemand hat eine Notiz für das Post <a href=""%{resource_path}"">%{resource_title}</a> erstellt. Sie können es über das <a href=""%{admin_proposal_info_path}"">Admin-Panel</a> ansehen"
+84572;de;decidim.events.proposals.collaborative_draft_access_accepted.email_intro;"%{requester_name} wurde als Mitwirkende*r beim öffentlichen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> akzeptiert."
+84573;de;decidim.events.proposals.collaborative_draft_access_accepted.notification_title;"<a href=""%{requester_path}"">%{requester_name} %{requester_nickname}</a> wurde <strong>als Mitwirkende:r</strong> beim öffentlichen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> <strong>akzeptiert</strong>."
+84574;de;decidim.events.proposals.collaborative_draft_access_rejected.email_intro;"%{requester_name} wurde als Mitwirkende:r beim öffentlichen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> abgelehnt."
+84575;de;decidim.events.proposals.collaborative_draft_access_requested.email_intro;"%{requester_name} hat um Zugriff auf Ihren öffentlichen Entwurf angefragt. Sie können den Antrag direkt auf der Entwurfsseite <a href=""%{resource_path}"">%{resource_title}</a> <strong>annehmen oder ablehnen</strong>."
+84576;de;decidim.events.proposals.collaborative_draft_access_requested.notification_title;"<a href=""%{requester_path}"">%{requester_name} %{requester_nickname}</a> hat beantragt, beim öffentlichen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> mitzuwirken. Bitte <strong>akzeptiere</strong> den Antrag oder <strong>lehne ihn ab</strong>."
+84577;de;decidim.events.proposals.collaborative_draft_access_requester_accepted.email_intro;"Sie wurden als Mitwirkende:r beim öffentlichen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> akzeptiert."
+84578;de;decidim.events.proposals.collaborative_draft_access_requester_accepted.email_outro;"Sie haben diese Mitteilung erhalten, weil Sie angefordert haben, beim öffentlichen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> mitzuwirken."
+84579;de;decidim.events.proposals.collaborative_draft_access_requester_accepted.notification_title;"Sie wurden <strong>als Mitwirkende:r</strong> beim öffentlichen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> akzeptiert."
+84580;de;decidim.events.proposals.collaborative_draft_access_requester_rejected.email_intro;"Sie wurden als Mitwirkende:r beim öffentlichen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> abgelehnt."
+84581;de;decidim.events.proposals.collaborative_draft_access_requester_rejected.notification_title;"Sie wurden <strong>als Mitwirkende:r</strong> beim öffentlichen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> <strong>abgelehnt</strong>."
+84582;de;decidim.events.proposals.collaborative_draft_withdrawn.email_intro;"<a href=""%{author_path}"">%{author_name} %{author_nickname}</a> hat den öffentlichen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> zurückgezogen."
+84583;de;decidim.events.proposals.collaborative_draft_withdrawn.email_subject;Öffentlicher Entwurf %{resource_title} von %{author_name} %{author_nickname} zurückgezogen.
+84584;de;decidim.events.proposals.collaborative_draft_withdrawn.notification_title;"<a href=""%{author_path}"">%{author_name} %{author_nickname}</a> hat den öffentlichen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> <strong>zurückgezogen</strong>."
+84585;de;decidim.events.proposals.creation_enabled.email_intro;Sie können jetzt neue Posts in %{participatory_space_title} erstellen! Beteiligen Sie sich auf dieser Seite:
+84586;de;decidim.events.proposals.creation_enabled.email_subject;In %{participatory_space_title} sind jetzt Posts verfügbar
+84587;de;decidim.events.proposals.creation_enabled.notification_title;"Sie können jetzt <a href=""%{resource_path}"">neue Posts</a> in <a href=""%{participatory_space_url}"">%{participatory_space_title}</a> erfassen"
+84588;de;decidim.events.proposals.endorsing_enabled.email_intro;Sie können Posts in %{participatory_space_title} unterstützen! Beteiligen Sie sich auf dieser Seite:
+84589;de;decidim.events.proposals.endorsing_enabled.email_subject;In %{participatory_space_title} ist es jetzt möglich, Posts zu unterstützen
+84590;de;decidim.events.proposals.endorsing_enabled.notification_title;"Sie können nun Posts in <a href=""%{participatory_space_url}"">%{participatory_space_title}</a> <a href=""%{resource_path}"">unterstützen</a>"
+84591;de;decidim.events.proposals.proposal_accepted.affected_user.email_intro;"Ihr Post ""%{resource_title}"" wurde angenommen. Sie können die Antwort auf dieser Seite lesen:"
+84592;de;decidim.events.proposals.proposal_accepted.affected_user.email_subject;Ihr Post wurde angenommen
+84593;de;decidim.events.proposals.proposal_accepted.affected_user.notification_title;"Ihr Post <a href=""%{resource_path}"">%{resource_title}</a> wurde angenommen."
+84594;de;decidim.events.proposals.proposal_accepted.follower.email_intro;"Das Post ""%{resource_title}"" wurde akzeptiert. Sie können die Antwort auf dieser Seite lesen:"
+84595;de;decidim.events.proposals.proposal_accepted.follower.email_subject;Ein Post, dem Sie folgen, wurde akzeptiert
+84596;de;decidim.events.proposals.proposal_accepted.follower.notification_title;"Das Post <a href=""%{resource_path}"">%{resource_title}</a> wurde angenommen."
+84597;de;decidim.events.proposals.proposal_evaluating.affected_user.email_intro;"Ihr Post ""%{resource_title}"" wird derzeit geprüft. Das Resultat wird auf dieser Seite aufgeschaltet werden:"
+84598;de;decidim.events.proposals.proposal_evaluating.affected_user.email_subject;Ihr Post wird evaluiert
+84599;de;decidim.events.proposals.proposal_evaluating.affected_user.notification_title;"Ihr Post <a href=""%{resource_path}"">%{resource_title}</a> wird evaluiert."
+84600;de;decidim.events.proposals.proposal_evaluating.follower.email_intro;"Das Post ""%{resource_title}"" wird derzeit geprüft. Das Resultat wird auf dieser Seite aufgeschaltet werden:"
+84601;de;decidim.events.proposals.proposal_evaluating.follower.email_subject;Ein Post, dem Sie folgen, wird evaluiert
+84602;de;decidim.events.proposals.proposal_evaluating.follower.notification_title;"Das Post <a href=""%{resource_path}"">%{resource_title}</a> wird evaluiert."
+84603;de;decidim.events.proposals.proposal_mentioned.email_intro;"Ihr Post ""%{mentioned_proposal_title}"" wurde <a href=""%{resource_url}"">hier</a> in den Kommentaren erwähnt."
+84604;de;decidim.events.proposals.proposal_mentioned.email_subject;"Ihr Post ""%{mentioned_proposal_title}"" wurde erwähnt"
+84605;de;decidim.events.proposals.proposal_mentioned.notification_title;"Ihr Post ""%{mentioned_proposal_title}"" wurde <a href=""%{resource_path}"">hier</a> in den Kommentaren erwähnt."
+84606;de;decidim.events.proposals.proposal_published.email_intro;"%{author_name} %{author_nickname}, dem Sie folgen, hat einen neuen Post mit dem Namen ""%{resource_title}"" veröffentlicht. Sehen Sie es sich an und reden Sie mit:"
+84607;de;decidim.events.proposals.proposal_published.email_subject;"Neuer Post ""%{resource_title}"" von %{author_nickname}"
+84608;de;decidim.events.proposals.proposal_published.notification_title;"Das Post <a href=""%{resource_path}"">%{resource_title}</a> wurde von <a href=""%{author_path}"">%{author_name} %{author_nickname}</a> veröffentlicht."
+84609;de;decidim.events.proposals.proposal_published_for_space.email_intro;"Das Post ""%{resource_title}"" wurde zu ""%{participatory_space_title}"" hinzugefügt, dem du folgst."
+84610;de;decidim.events.proposals.proposal_published_for_space.email_subject;"Neuer Post ""%{resource_title}"" zu %{participatory_space_title} hinzugefügt"
+84611;de;decidim.events.proposals.proposal_rejected.affected_user.email_intro;"Ihr Post ""%{resource_title}"" wurde abgelehnt. Sie können die Begründung auf dieser Seite lesen:"
+84612;de;decidim.events.proposals.proposal_rejected.affected_user.email_subject;Ihr Post wurde abgelehnt
+84613;de;decidim.events.proposals.proposal_rejected.affected_user.notification_title;"Ihr Post <a href=""%{resource_path}"">%{resource_title}</a> wurde abgelehnt."
+84614;de;decidim.events.proposals.proposal_rejected.follower.email_intro;"Das Post ""%{resource_title}"" wurde abgelehnt. Sie können die Antwort auf dieser Seite lesen:"
+84615;de;decidim.events.proposals.proposal_rejected.follower.email_subject;Ein Post, dem Sie folgen, wurde abgelehnt
+84616;de;decidim.events.proposals.proposal_rejected.follower.notification_title;"Das Post <a href=""%{resource_path}"">%{resource_title}</a> wurde abgelehnt."
+84617;de;decidim.events.proposals.proposal_update_category.email_intro;"Ein:e Administrator:in hat die Kategorie deines Post ""%{resource_title}"" aktualisiert. Schau dir die Änderungen hier an:"
+84618;de;decidim.events.proposals.proposal_update_category.email_subject;Die Postkategorie %{resource_title} wurde aktualisiert
+84619;de;decidim.events.proposals.proposal_update_category.notification_title;"Die Postkategorie <a href=""%{resource_path}"">%{resource_title}</a> wurde von einer Administrator:in aktualisiert."
+84620;de;decidim.events.proposals.proposal_update_scope.email_intro;Ein Administrator hat den Bereich Ihres Post „%{resource_title}“ aktualisiert, sehen es dir das auf dieser Seite an:
+84621;de;decidim.events.proposals.proposal_update_scope.email_subject;Der Bereich des Post %{resource_title} wurde aktualisiert
+84622;de;decidim.events.proposals.proposal_update_scope.notification_title;"Der Bereich des Post <a href=""%{resource_path}"">%{resource_title}</a> wurde von einem Administrator aktualisiert."
+84623;de;decidim.events.proposals.voting_enabled.email_intro;Sie können für Posts in %{participatory_space_title} abstimmen! Beteiligen Sie sich auf dieser Seite:
+84624;de;decidim.events.proposals.voting_enabled.email_subject;In %{participatory_space_title} ist es jetzt möglich, für Posts abzustimmen
+84625;de;decidim.events.proposals.voting_enabled.notification_title;"Sie können jetzt für Posts in <a href=""%{participatory_space_url}"">%{participatory_space_title}</a> <a href=""%{resource_path}"">abstimmen</a>"
+84626;de;decidim.gamification.badges.accepted_proposals.conditions.0;
+84627;de;decidim.gamification.badges.accepted_proposals.conditions.1;
+84628;de;decidim.gamification.badges.accepted_proposals.description;Dieses Abzeichen wird gewährt, wenn Sie neue Posts einbringen und diese angenommen werden.
+84629;de;decidim.gamification.badges.accepted_proposals.description_another;Dieser Benutzer hat %{score} Posts akzeptiert.
+84630;de;decidim.gamification.badges.accepted_proposals.description_own;Sie haben %{score} Posts angenommen.
+84631;de;decidim.gamification.badges.accepted_proposals.name;Akzeptierte Posts
+84632;de;decidim.gamification.badges.accepted_proposals.next_level_in;Erhalten Sie %{score} weitere Posts, um das nächste Level zu erreichen!
+84633;de;decidim.gamification.badges.accepted_proposals.unearned_another;Dieser Benutzer hat noch keine Posts erhalten.
+84634;de;decidim.gamification.badges.accepted_proposals.unearned_own;Sie haben noch keine Posts erhalten.
+84635;de;decidim.gamification.badges.proposal_votes.conditions.0;
+84636;de;decidim.gamification.badges.proposal_votes.conditions.1;
+84637;de;decidim.gamification.badges.proposal_votes.description;Dieses Abzeichen wird gewährt, wenn Sie Posts anderer Personen unterstützen.
+84638;de;decidim.gamification.badges.proposal_votes.description_another;Dieser Benutzer hat %{score} Posts unterstützt.
+84639;de;decidim.gamification.badges.proposal_votes.description_own;Sie haben %{score} Posts unterstützt.
+84640;de;decidim.gamification.badges.proposal_votes.name;Post unterstützt
+84641;de;decidim.gamification.badges.proposal_votes.next_level_in;Unterstütze %{score} weitere Posts, um das nächste Level zu erreichen!
+84642;de;decidim.gamification.badges.proposal_votes.unearned_another;Dieser Benutzer hat noch keine Posts unterstützt.
+84643;de;decidim.gamification.badges.proposal_votes.unearned_own;Sie haben noch keine Posts unterstützt.
+84644;de;decidim.gamification.badges.proposals.conditions.0;
+84645;de;decidim.gamification.badges.proposals.conditions.1;
+84646;de;decidim.gamification.badges.proposals.description;Dieses Abzeichen wird gewährt, wenn Sie aktiv an neuen Posts teilnehmen.
+84647;de;decidim.gamification.badges.proposals.description_another;Dieser Benutzer hat %{score} Posts erstellt.
+84648;de;decidim.gamification.badges.proposals.description_own;Sie haben %{score} Posts erstellt.
+84649;de;decidim.gamification.badges.proposals.next_level_in;Erstellen Sie %{score} weitere Posts, um das nächste Level zu erreichen!
+84650;de;decidim.gamification.badges.proposals.unearned_another;Dieser Benutzer hat noch keine Posts erstellt.
+84651;de;decidim.gamification.badges.proposals.unearned_own;Sie haben noch keine Posts erstellt.
+84652;de;decidim.metrics.accepted_proposals.description;Anzahl der von den Benutzern akzeptierten Posts
+84653;de;decidim.metrics.accepted_proposals.title;Akzeptierte Posts
+84654;de;decidim.metrics.endorsements.description;Anzahl der in Posts generierten Vermerke
+84655;de;decidim.metrics.endorsements.object;ÄnderungsPosts
+84656;de;decidim.metrics.proposals.description;Anzahl der Posts
+84657;de;decidim.metrics.votes.description;Anzahl der Unterstützungen zu Posts
+84658;de;decidim.proposals.actions.answer_proposal;Post beantworten
+84659;de;decidim.proposals.actions.edit_proposal;Post bearbeiten
+84660;de;decidim.proposals.actions.new;Neuer Post
+84661;de;decidim.proposals.actions.show;Post anzeigen
+84662;de;decidim.proposals.admin.participatory_texts.import.success;Herzlichen Glückwunsch, die folgenden Abschnitte wurden aus dem importierten Dokument analysiert, sie wurden in Posts konvertiert. Jetzt können Sie alles überprüfen und anpassen, bevor Sie es veröffentlichen.
+84663;de;decidim.proposals.admin.participatory_texts.index.info_1;Die folgenden Abschnitte wurden aus dem importierten Dokument analysiert, sie wurden in Posts konvertiert. Jetzt können Sie alles überprüfen und anpassen, bevor Sie es veröffentlichen.
+84664;de;decidim.proposals.admin.participatory_texts.new_import.document_legend;Fügen Sie ein Dokument hinzu, das kleiner als 2MB ist. Für alle Abschnitte bis 3 Ebenen tief werden Posts erstellt. Unterstützte Formate sind: %{valid_mime_types}
+84665;de;decidim.proposals.admin.participatory_texts.publish.invalid;Posts konnten nicht veröffentlicht werden
+84666;de;decidim.proposals.admin.participatory_texts.publish.success;Alle Posts wurden veröffentlicht
+84667;de;decidim.proposals.admin.proposal_answers.form.title;Antwort auf Post %{title}
+84668;de;decidim.proposals.admin.proposal_notes.create.error;Beim Erstellen dieser Postnotiz ist ein Fehler aufgetreten
+84669;de;decidim.proposals.admin.proposal_notes.create.success;Postnotiz erfolgreich erstellt
+84670;de;decidim.proposals.admin.proposals.answer.invalid;Es gab ein Problem bei der Beantwortung dieses Post
+84671;de;decidim.proposals.admin.proposals.answer.success;Das Post wurde erfolgreich beantwortet
+84672;de;decidim.proposals.admin.proposals.create.invalid;Beim Erstellen dieses Post ist ein Fehler aufgetreten
+84673;de;decidim.proposals.admin.proposals.create.success;Post erfolgreich erstellt
+84674;de;decidim.proposals.admin.proposals.edit.title;Post aktualisieren
+84675;de;decidim.proposals.admin.proposals.form.created_in_meeting;Dieses Post stammt von einer Veranstaltung
+84676;de;decidim.proposals.admin.proposals.index.assign_to_valuator;Einem Facilitator zuweisen
+84677;de;decidim.proposals.admin.proposals.index.split;Posts aufteilen
+84678;de;decidim.proposals.admin.proposals.index.unassign_from_valuator;Zuweisung an den Facilitator zurückziehen
+84679;de;decidim.proposals.admin.proposals.new.title;Post erstellen
+84680;de;decidim.proposals.admin.proposals.publish_answers.number_of_proposals;Die Antworten für %{number} Posts werden veröffentlicht.
+84681;de;decidim.proposals.admin.proposals.publish_answers.select_a_proposal;Bitte wähle ein Post
+84682;de;decidim.proposals.admin.proposals.show.assigned_valuators;Zugewiesene Facilitatoren
+84683;de;decidim.proposals.admin.proposals.show.remove_assignment_confirmation;Sind Sie sicher, diesen Facilitator von diesem Post zurückzuziehen?
+84684;de;decidim.proposals.admin.proposals.show.valuators;Facilitator
+84685;de;decidim.proposals.admin.proposals.update_category.invalid;Diese Posts gehörten bereits zur Kategorie %{subject_name}: %{proposals}.
+84686;de;decidim.proposals.admin.proposals.update_category.success;Bei folgendem Post %{proposals} /  %{subject_name}  wurde die Kategorie erfolgreich aktualisiert.
+84687;de;decidim.proposals.admin.proposals.update_scope.invalid;Diese Posts gehörten bereits zum Thema %{subject_name}: %{proposals}.
+84688;de;decidim.proposals.admin.proposals.update_scope.success;Die Posts %{proposals} wurden erfolgreich mit dem Thema «%{subject_name}» aktualisiert.
+84689;de;decidim.proposals.admin.proposals_imports.create.invalid;Beim Importieren der Posts ist ein Problem aufgetreten
+84690;de;decidim.proposals.admin.proposals_imports.create.success;%{number} Posts wurden erfolgreich importiert
+84691;de;decidim.proposals.admin.proposals_imports.new.create;Posts importieren
+84692;de;decidim.proposals.admin.proposals_imports.new.no_components;In diesem Mitwirkungsprozess gibt es keine weiteren Vorschlagskomponenten, aus denen die Posts importiert werden könnten.
+84693;de;decidim.proposals.admin.proposals_imports.new.select_states;Welche Kategorisierungen möchtens Sie übernehmen?
+84694;de;decidim.proposals.admin.proposals_merges.create.success;Erfolgreich die Posts in eine neue zusammengeführt.
+84695;de;decidim.proposals.admin.proposals_splits.create.success;Die Posts wurden erfolgreich in neue aufgeteilt.
+84696;de;decidim.proposals.admin.valuation_assignments.create.invalid;Bei der Zuweisung von Posts an einen Facilitator ist ein Fehler aufgetreten
+84697;de;decidim.proposals.admin.valuation_assignments.create.success;Die Posts wurden erfolgreich dem Facilitator zugewiesen
+84698;de;decidim.proposals.admin.valuation_assignments.delete.invalid;Beim Zurückziehen der Zuweisung von Posts an einen Facilitator ist ein Fehler aufgetreten
+84699;de;decidim.proposals.admin.valuation_assignments.delete.success;Die Zuweisung der Posts wurden erfolgreich von dem Facilitator zurückgezogen
+84700;de;decidim.proposals.admin_log.proposal.answer;%{user_name} beantwortete das Post %{resource_name} bei %{space_name} 
+84701;de;decidim.proposals.admin_log.proposal.create;%{user_name} hat das Post %{resource_name}  bei %{space_name}  als offizielles Post erstellt
+84702;de;decidim.proposals.admin_log.proposal.publish_answer;%{user_name} veröffentlichte die Antwort auf das Post %{resource_name} bei %{space_name}
+84703;de;decidim.proposals.admin_log.proposal.update;%{user_name} aktualisiert das offizielle Post %{resource_name} bei %{space_name} 
+84704;de;decidim.proposals.admin_log.proposal_note.create;%{user_name} hat eine private Notiz zum Post %{resource_name}  bei %{space_name}  hinterlassen
+84705;de;decidim.proposals.admin_log.valuation_assignment.create;%{user_name} hat das Post %{resource_name} einem Facilitator zugewiesen
+84706;de;decidim.proposals.admin_log.valuation_assignment.delete;%{user_name} hat die Zuweisung vom Post %{proposal_title} von einem Facilitator zurückgezogen
+84707;de;decidim.proposals.collaborative_drafts.collaborative_draft.publish.error;Bei der Veröffentlichung des öffentlichen Entwurfs sind Fehler aufgetreten.
+84708;de;decidim.proposals.collaborative_drafts.collaborative_draft.publish.irreversible_action_modal.body;Nachdem der Entwurf als Post veröffentlicht wird, startet die Prüfung durch die Stadt Winterthur. Als Post können Sie keine neuen Autor:innen akzeptieren.
+84709;de;decidim.proposals.collaborative_drafts.collaborative_draft.publish.irreversible_action_modal.ok;Als Post veröffentlichen
+84710;de;decidim.proposals.collaborative_drafts.collaborative_draft.publish.success;Öffentlicher Entwurf erfolgreich in einen Post umgewandelt.
+84711;de;decidim.proposals.collaborative_drafts.collaborative_draft.view_collaborative_draft;Öffentlicher Entwurf anzeigen
+84712;de;decidim.proposals.collaborative_drafts.collaborative_draft.withdraw.error;Es gab Fehler beim Schließen des öffentlichen Entwurfs.
+84713;de;decidim.proposals.collaborative_drafts.collaborative_draft.withdraw.irreversible_action_modal.body;Nachdem der Entwurf als Post veröffentlicht wird, startet die Prüfung durch die Stadt Winterthur. Als Post können Sie keine neuen Autor:innen akzeptieren.
+84714;de;decidim.proposals.collaborative_drafts.collaborative_draft.withdraw.irreversible_action_modal.ok;Ziehe den öffentlichen Entwurf zurück
+84715;de;decidim.proposals.collaborative_drafts.collaborative_draft.withdraw.success;Öffentlicher Entwurf erfolgreich zurückgezogen.
+84716;de;decidim.proposals.collaborative_drafts.create.error;Beim Erstellen dieses öffentlichen Entwurfs ist ein Problem aufgetreten
+84717;de;decidim.proposals.collaborative_drafts.create.success;Öffentlicher Entwurf wurde erfolgreich erstellt.
+84718;de;decidim.proposals.collaborative_drafts.edit.title;Öffentlichen Entwurf bearbeiten
+84719;de;decidim.proposals.collaborative_drafts.new_collaborative_draft_button.new_collaborative_draft;Neuer öffentlicher Entwurf
+84720;de;decidim.proposals.collaborative_drafts.requests.accepted_request.error;Könnte nicht als Mitwirkende:r akzeptiert werden, versuchen Sie es später erneut.
+84721;de;decidim.proposals.collaborative_drafts.requests.accepted_request.success;'@%{user} wurde erfolgreich als Mitwirkende:r akzeptiert
+84722;de;decidim.proposals.collaborative_drafts.requests.access_requested.success;Ihre Anfrage zur Mitwirkung wurde erfolgreich gesendet
+84723;de;decidim.proposals.collaborative_drafts.requests.collaboration_requests.title;Mitwirkungsanfragen
+84724;de;decidim.proposals.collaborative_drafts.requests.rejected_request.error;Konnte nicht als Mitwirkende:r abgelehnt werden, versuche es später erneut.
+84725;de;decidim.proposals.collaborative_drafts.requests.rejected_request.success;'@%{user} wurde als Mitwirkende:r abgelehnt
+84726;de;decidim.proposals.collaborative_drafts.show.edit;Öffentlicher Entwurf bearbeiten
+84727;de;decidim.proposals.collaborative_drafts.show.final_proposal;Endgültiger Entwurf
+84728;de;decidim.proposals.collaborative_drafts.show.final_proposal_help_text;Dieser Entwurf ist fertig. Sie können den endgültigen Entwurf anschauen, bevor Sie ihn in einen Post umwandeln
+84729;de;decidim.proposals.collaborative_drafts.show.info-message;Dies ist ein <strong>öffentlicher Post-Entwurf</strong>. Das bedeutet, dass Sie der Verfasser*innen helfen können, die Idee weiter zu entwickeln, indem Sie unten Kommentare hinzufügen oder direkt eine Anfrage zur Mitwirkung stellen. Sobald die Verfasser*innen Ihnen Zugriff gewährt, können Sie Änderungen direkt am Entwurf vornehmen.
+84730;de;decidim.proposals.collaborative_drafts.show.publish;Als Post veröffentlichen
+84731;de;decidim.proposals.collaborative_drafts.show.published_proposal;Veröffentlichter Post
+84732;de;decidim.proposals.collaborative_drafts.show.request_access;Zugriffsanfragen
+84733;de;decidim.proposals.collaborative_drafts.show.version_history;Änderungsverlauf für diesen Entwurf
+84734;de;decidim.proposals.collaborative_drafts.show.withdraw;ziehe den Entwurf zurück
+84735;de;decidim.proposals.collaborative_drafts.update.error;Beim Speichern des öffentlichen Entwurfs sind Fehler aufgetreten.
+84736;de;decidim.proposals.collaborative_drafts.update.success;Öffentlicher Entwurf wurde erfolgreich aktualisiert.
+84737;de;decidim.proposals.collaborative_drafts.wizard_aside.back_from_collaborative_draft;Zurück zu allen öffentlichen Entwürfen
+84738;de;decidim.proposals.collaborative_drafts.wizard_aside.info;Sie erstellen einen <strong>öffentlichen Entwurf</strong>.
+84739;de;decidim.proposals.collaborative_drafts.wizard_header.title;Erstellen Sie einen öffentlichen Entwurf
+84740;de;decidim.proposals.create.error;Beim Speichern des Post ist ein Fehler aufgetreten.
+84741;de;decidim.proposals.create.success;Das Post wurde erfolgreich erstellt. Vergleiche nun, ob bereits ähnliche Posts bestehen.
+84742;de;decidim.proposals.destroy_draft.error;Es gab Fehler beim Löschen des Postentwurfs.
+84743;de;decidim.proposals.destroy_draft.success;Der Postentwurf wurde erfolgreich gelöscht.
+84744;de;decidim.proposals.last_activity.new_proposal_at_html;<span>Neuer Post bei %{link}</span>
+84745;de;decidim.proposals.last_activity.proposal_updated_at_html;<span>Post aktualisiert unter %{link}</span>
+84746;de;decidim.proposals.models.proposal.fields.valuator;Facilitator
+84747;de;decidim.proposals.models.proposal.fields.valuators;Facilitator
+84748;de;decidim.proposals.new.limit_reached;Sie können keine neuen Posts erstellen, da Sie das Maximum erreicht haben.
+84749;de;decidim.proposals.proposal_votes.create.error;Es gab Fehler bei der Abstimmung zum Post.
+84750;de;decidim.proposals.proposals.compare.no_similars_found;Es konnten keine ähnliche Posts gefunden werden. Du kannst deinen Vorschlag nun veröffentlichen.
+84751;de;decidim.proposals.proposals.compare.title;Ähnliche Posts
+84752;de;decidim.proposals.proposals.complete.title;Post vervollständigen
+84753;de;decidim.proposals.proposals.edit.attachment_legend;Anhang (optional)
+84754;de;decidim.proposals.proposals.edit.gallery_legend;(Optional) Ein Vorschaubild zum Post hinzufügen
+84755;de;decidim.proposals.proposals.edit_draft.discard;Entwurf verwerfen
+84756;de;decidim.proposals.proposals.edit_draft.discard_confirmation;Möchten Sie diesen Postentwurf wirklich verwerfen?
+84757;de;decidim.proposals.proposals.edit_draft.title;Postentwurf bearbeiten
+84758;de;decidim.proposals.proposals.filters.my_proposals;Eigene Posts
+84759;de;decidim.proposals.proposals.filters.voted;Gewählte Posts
+84760;de;decidim.proposals.proposals.index.collaborative_drafts_list;Öffentliche Entwürfe
+84761;de;decidim.proposals.proposals.index.new_proposal;Neuer Post
+84762;de;decidim.proposals.proposals.index.see_all_withdrawn;Sehen Sie sich alle zurückgezogenen Posts an.
+84763;de;decidim.proposals.proposals.index.text_banner;Hier sehen Sie alle Posts, die von ihren Autor:innen zurückgezogen wurden.
+84764;de;decidim.proposals.proposals.new.title;Neuen Post erstellen
+84765;de;decidim.proposals.proposals.orders.label;Posts sortieren nach:
+84766;de;decidim.proposals.proposals.preview.announcement_body;Ihr Post wurde als Entwurf gespeichert. Er muss veröffentlicht werden, damit er auf der Seite erscheint.
+84767;de;decidim.proposals.proposals.preview.announcement_title;Ihr Post wurde noch nicht veröffentlicht
+84768;de;decidim.proposals.proposals.preview.modify;Post ändern
+84769;de;decidim.proposals.proposals.preview.title;Post veröffentlichen
+84770;de;decidim.proposals.proposals.proposals.empty;Es gibt noch keinen Post
+84771;de;decidim.proposals.proposals.proposals.empty_filters;Es gibt keine Posts mit diesem Kriterium
+84772;de;decidim.proposals.proposals.show.link_to_collaborative_draft_help_text;Dieser Post ist das Ergebnis eines öffentlichen Entwurfs. Vergleichen Sie die älteren Versionen.
+84773;de;decidim.proposals.proposals.show.link_to_promoted_emendation_help_text;Dieses Post hat eine markierte Berichtigung
+84774;de;decidim.proposals.proposals.show.link_to_proposal_from_emendation_text;Post ansehen
+84775;de;decidim.proposals.proposals.show.proposal_accepted_reason;Dieses Post wurde angenommen, weil:
+84776;de;decidim.proposals.proposals.show.proposal_in_evaluation_reason;Dieses Post wird evaluiert
+84777;de;decidim.proposals.proposals.show.proposal_rejected_reason;Dieses Post wurde abgelehnt, weil:
+84778;de;decidim.proposals.proposals.show.withdraw_btn_hint;Sie können Ihren Post zurückziehen, wenn Sie es sich anders überlegen, solange Sie keine Unterstützung erhalten haben. Der Post wird nicht gelöscht, er erscheint in der Liste der zurückgezogenen Posts.
+84779;de;decidim.proposals.proposals.show.withdraw_confirmation_html;Sind Sie sicher, dass Sie dieses Post zurückziehen möchten?<br><br><strong>Diese Aktion kann nicht abgebrochen werden!</strong>
+84780;de;decidim.proposals.proposals.show.withdraw_proposal;Post zurückziehen
+84781;de;decidim.proposals.proposals.votes_count.most_popular_proposal;Beliebteste Posts
+84782;de;decidim.proposals.proposals.voting_rules.can_accumulate_supports_beyond_threshold.description;Jedes Post kann mehr als %{limit} Unterstützungen sammeln
+84783;de;decidim.proposals.proposals.voting_rules.minimum_votes_per_user.description;Sie müssen mindestens %{votes} Stimmen auf verschiedene Posts verteilen.
+84784;de;decidim.proposals.proposals.voting_rules.minimum_votes_per_user.supports_remaining;Sie müssen %{remaining_votes} weitere Posts abgeben, damit Ihre Stimmen berücksichtigt werden.
+84785;de;decidim.proposals.proposals.voting_rules.proposal_limit.description;Sie können bis zu %{limit} Posts erstellen.
+84786;de;decidim.proposals.proposals.voting_rules.threshold_per_proposal.description;Um validiert zu werden, müssen die Posts %{limit} Unterstützungen erreichen
+84787;de;decidim.proposals.proposals.voting_rules.vote_limit.description;Sie können bis zu %{limit} Posts auswählen.
+84788;de;decidim.proposals.proposals.wizard_aside.back_from_step_1;Zurück zu Posts
+84789;de;decidim.proposals.proposals.wizard_aside.back_from_step_2;Zurück zu Posts
+84790;de;decidim.proposals.proposals.wizard_aside.back_from_step_3;Zurück zum Vergleich von Posts
+84791;de;decidim.proposals.proposals.wizard_aside.info;Sie erstellen einen Post.
+84792;de;decidim.proposals.proposals.wizard_steps.step_1;Post erstellen
+84793;de;decidim.proposals.proposals.wizard_steps.step_4;Post veröffentlichen
+84794;de;decidim.proposals.proposals.wizard_steps.title;Schritte
+84795;de;decidim.proposals.proposals_picker.choose_proposals;Posts auswählen
+84796;de;decidim.proposals.proposals_picker.more_proposals;Es gibt %{number} weitere Posts. Spezifizieren Sie Ihre Suche, um sie zu finden.
+84797;de;decidim.proposals.proposals_picker.no_proposals;Kein Post entspricht Ihren Suchkriterien oder es ist kein Post vorhanden.
+84798;de;decidim.proposals.publish.error;Beim Veröffentlichen des Post ist ein Fehler aufgetreten.
+84799;de;decidim.proposals.publish.success;Post erfolgreich veröffentlicht.
+84800;de;decidim.proposals.publish_answers.success;Postantworten wurden erfolgreich veröffentlicht.
+84801;de;decidim.proposals.update.error;Beim Speichern des Post ist ein Fehler aufgetreten.
+84802;de;decidim.proposals.update.success;Post wurde erfolgreich aktualisiert.
+84803;de;decidim.proposals.update_draft.error;Beim Speichern des Postentwurfs ist ein Fehler aufgetreten.
+84804;de;decidim.proposals.update_draft.success;Der Postentwurf wurde erfolgreich aktualisiert.
+84805;de;decidim.proposals.versions.collaborative_drafts.back_to_resource;Zum öffentlichen Entwurf zurückkehren
+84806;de;decidim.proposals.versions.proposals.back_to_resource;Gehe zurück zum Post
+84807;de;decidim.proposals.withdraw.errors.has_supports;Dieses Post kann nicht zurückgezogen werden, da es bereits Unterstützung hat.
+84808;de;decidim.resource_links.included_proposals.proposal_project;Post, der in diesen Umsetzungen erscheint:
+84809;de;decidim.resource_links.included_proposals.proposal_result;Post erscheint in diesen Ergebnissen:
+84810;de;activemodel.attributes.sortition.decidim_category_id;Kategorie (wenn Sie nur bestimmte Posts einer Komponente berücksichtigen möchten)
+84811;de;activemodel.attributes.sortition.decidim_proposals_component_id;Vorschlagskomponente
+84812;de;activemodel.attributes.sortition.target_items;Anzahl auszulosender Posts (d.h. wie viele Posts ausgewählt werden sollen)
+84813;de;decidim.sortitions.admin.models.sortition.fields.decidim_proposals_component;Postkomponente
+84814;de;decidim.sortitions.admin.sortitions.form.select_proposal_component;Wählen Sie die Posts aus
+84815;de;decidim.sortitions.admin.sortitions.form.title;Neue Sortierung für Posts
+84816;de;decidim.sortitions.admin.sortitions.show.selected_proposals;Posts für die Auslosung ausgewählt
+84817;de;decidim.sortitions.sortitions.linked_sortitions.selected_proposals;Ausgewählte Posts
+84818;de;decidim.sortitions.sortitions.show.candidate_proposal_ids;Reihenfolge der SortierungsPosts und IDs
+84819;de;decidim.sortitions.sortitions.show.candidate_proposals_info;Die Sortierung wurde unter den folgenden Posts (%{category_label}) durchgeführt, mit den folgenden IDs (in Fettschrift die ausgewählten Posts)  
+84820;de;decidim.sortitions.sortitions.show.introduction;"Diese Seite enthält die Ergebnisse der Sortierung %{reference}. Durch diese Sortierung wurde %{target_items} Anzahl von Ergebnissen zufällig und mit einer gleichen Wahrscheinlichkeitsverteilung aus dem unten angezeigten Satz von Posts ausgewählt. Zusammen mit den Ergebnissen bieten die auf dieser Seite angezeigten Informationen alle Informationen, die erforderlich sind, um die Garantien zu maximieren und die Ergebnisse zu reproduzieren. Der Schlüssel zur Qualität dieser Sortierung ist die doppelte Zufälligkeit, die durch das Rollen eines Würfels (verifiziert durch Zeugen) und den genauen Zeitpunkt der Sortierung bereitgestellt wird, der eine Eingabe für einen Algorithmus liefert, der eine zufällige Auswahl erzeugt. Der Zeitsaat für die Sortierung ist so genau (Sekunden), dass es unmöglich ist, von Menschen kontrolliert zu werden, wodurch eine doppelte ""unkontrollierbare"" Eingabe bereitgestellt wird, um ein faires Ergebnis zu garantieren.  "
+84821;de;decidim.sortitions.sortitions.show.proposals_selected_by_sortition;Posts nach der Sortierung ausgewählt
+84822;de;layouts.decidim.process_navigation.process_menu_item;Mitmachen!
+84823;de;decidim.proposals.proposals.count.proposals_count.one;%{count} Post
+84824;de;decidim.proposals.proposals.count.proposals_count.other;%{count} Posts
+84825;de;decidim.proposals.models.proposal.fields.official_proposal;Offizieller Post

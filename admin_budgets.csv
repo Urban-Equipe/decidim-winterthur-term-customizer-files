@@ -1,0 +1,7 @@
+id;locale;key;value
+86469;de;activerecord.models.decidim/proposals/proposal_vote.other;Stimmen
+86470;de;decidim.components.budgets.settings.step.votes;Stimmen
+86471;de;decidim.budgets.projects.project.votes.other;Stimmen
+86472;de;activerecord.models.decidim/proposals/proposal_vote.one;Stimme
+86473;de;decidim.budgets.projects.project.votes.one;Stimme
+86358;de;decidim.budgets.projects.select_projects;Wähle deine gewünschten Projekte aus!

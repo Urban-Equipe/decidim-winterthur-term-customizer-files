@@ -1,0 +1,118 @@
+id;locale;key;value
+84344;de;activemodel.attributes.assembly.assembly_type;Organisationstyp
+84345;de;activemodel.attributes.assembly.assembly_type_other;Sonstiger Organisationstyp
+84346;de;activemodel.attributes.assembly.decidim_assemblies_type_id;Organisationstyp
+84347;de;activemodel.attributes.assembly.parent_id;Hauptorganisation
+84348;de;decidim.admin.actions.new_assembly;Neue Organisation
+84349;de;decidim.admin.actions.new_assembly_type;Neuer Organisationstyp
+84350;de;decidim.admin.assemblies.create.error;Beim Erstellen einer neuen Organisation ist ein Fehler aufgetreten.
+84351;de;decidim.admin.assemblies.create.success;Die Organisation wurde erfolgreich erstellt.
+84352;de;decidim.admin.assemblies.new.title;Neue Organisation
+84353;de;decidim.admin.assemblies.update.error;Beim Aktualisieren dieser Organisation ist ein Fehler aufgetreten.
+84354;de;decidim.admin.assemblies.update.success;Die Organisation wurde erfolgreich aktualisiert.
+84355;de;decidim.admin.assemblies_copies.create.error;Beim Duplizieren dieser Organisation ist ein Fehler aufgetreten.
+84356;de;decidim.admin.assemblies_copies.create.success;Die Organisation wurde erfolgreich dupliziert.
+84357;de;decidim.admin.assemblies_types.create.error;Beim Erstellen eines neuen Organisationstyps ist ein Fehler aufgetreten.
+84358;de;decidim.admin.assemblies_types.create.success;Organisationstyp wurde erfolgreich erstellt.
+84359;de;decidim.admin.assemblies_types.destroy.success;Organisationstyp wurde erfolgreich gelöscht.
+84360;de;decidim.admin.assemblies_types.new.title;Neuer Organisationstyp
+84361;de;decidim.admin.assemblies_types.update.error;Beim Aktualisieren dieses Organisationstyps ist ein Fehler aufgetreten.
+84362;de;decidim.admin.assemblies_types.update.success;Organisationstyp wurde erfolgreich aktualisiert.
+84363;de;decidim.admin.assembly_imports.create.error;Beim Importieren dieser Organisation ist ein Fehler aufgetreten.
+84364;de;decidim.admin.assembly_imports.create.success;Organisation wurde erfolgreich importiert.
+84365;de;decidim.admin.assembly_imports.new.title;Organisation importieren
+84366;de;decidim.admin.assembly_members.create.error;Beim Hinzufügen eines Mitglieds zu dieser Organisation ist ein Fehler aufgetreten.
+84367;de;decidim.admin.assembly_members.create.success;Mitglied wurde dieser Organisation erfolgreich hinzugefügt.
+84368;de;decidim.admin.assembly_members.destroy.success;Mitglied wurde erfolgreich aus dieser Organisation entfernt.
+84369;de;decidim.admin.assembly_members.edit.title;Aktualisieren Sie die Organisationsmitglieder.
+84370;de;decidim.admin.assembly_members.new.title;Neues Organisationsmitglied.
+84371;de;decidim.admin.assembly_members.update.error;Beim Aktualisieren des Organisationsmitglieds ist ein Fehler aufgetreten.
+84372;de;decidim.admin.assembly_members.update.success;Mitglied dieser Organisation erfolgreich aktualisiert.
+84373;de;decidim.admin.assembly_publications.create.error;Beim Veröffentlichen dieser Organisation ist ein Fehler aufgetreten.
+84374;de;decidim.admin.assembly_publications.create.success;Organisation erfolgreich veröffentlicht.
+84375;de;decidim.admin.assembly_user_roles.create.success;Die*der Admin wurde dieser Organisation erfolgreich hinzugefügt.
+84376;de;decidim.admin.assembly_user_roles.index.assembly_admins_title;Organisationsadmins
+84377;de;decidim.admin.assembly_user_roles.new.title;Neue*r Organisationsadmin
+84378;de;decidim.admin.menu.assemblies;Organisationen
+84379;de;decidim.admin.menu.assemblies_submenu.assembly_admins;Organisationsadmins
+84380;de;decidim.admin.menu.assemblies_types;Organisationstypen
+84381;de;decidim.admin.models.assembly.name;Organisation
+84382;de;decidim.admin.models.assembly_user_role.name;Organisationsadmins
+84383;de;decidim.admin.titles.assemblies;Organisationen
+84384;de;decidim.admin.titles.assemblies_types;Organisationstypen
+84385;de;decidim.admin_log.assembly.create;%{user_name} hat die Organisation %{resource_name} erstellt
+84386;de;decidim.admin_log.assembly.publish;%{user_name} hat die Organisation %{resource_name} veröffentlicht
+84387;de;decidim.admin_log.assembly.unpublish;"%{user_name} hat die Organisation %{resource_name} auf ""unveröffentlicht"" gesetzt"
+84388;de;decidim.admin_log.assembly.update;%{user_name} hat die Organisation %{resource_name} aktualisiert
+84389;de;decidim.admin_log.assembly_member.create;%{user_name} hat das Mitglied %{resource_name} in der Organisation %{space_name} erstellt
+84390;de;decidim.admin_log.assembly_member.delete;%{user_name} hat das Mitglied %{resource_name} aus der Organisation %{space_name} entfernt
+84391;de;decidim.admin_log.assembly_member.update;%{user_name} hat das Mitglied %{resource_name} in der Organisation %{space_name} aktualisiert
+84392;de;decidim.admin_log.assembly_setting.update;%{user_name} hat die Organisationseinstellungen aktualisiert
+84393;de;decidim.admin_log.assembly_type.create;%{user_name} hat den Organisationstyp %{resource_name} erstellt
+84394;de;decidim.admin_log.assembly_type.delete;%{user_name} hat den Organisationstyp %{resource_name} entfernt
+84395;de;decidim.admin_log.assembly_type.publish;%{user_name} hat den Organisationstyp %{resource_name} veröffentlicht
+84396;de;decidim.admin_log.assembly_type.unpublish;"%{user_name} hat den Organisationstyp %{resource_name} auf ""unveröffentlicht"" gesetzt"
+84397;de;decidim.admin_log.assembly_type.update;%{user_name} hat den Organisationstyp %{resource_name} aktualisiert
+84398;de;decidim.admin_log.assembly_user_role.create;%{user_name} hat %{resource_name} zu der Organisation %{space_name} eingeladen
+84399;de;decidim.admin_log.assembly_user_role.delete;%{user_name} hat %{resource_name} aus der Organisation %{space_name} entfernt
+84400;de;decidim.admin_log.assembly_user_role.update;%{user_name} hat die Rolle von %{resource_name} in der Organisation %{space_name} geändert
+84401;de;decidim.assemblies.admin.assemblies.form.select_an_assembly_type;Wählen Sie einen Organisationstyp
+84402;de;decidim.assemblies.admin.assemblies_settings.form.title;Einstellungen für Organisationen
+84403;de;decidim.assemblies.admin.assembly_imports.form.slug_help;URL-Slugs werden zum Generieren der URLs verwendet, die auf diese Organisation verweisen. Akzeptiert nur Buchstaben, Zahlen und Bindestriche und muss mit einem Buchstaben beginnen. Beispiel: %{url}
+84404;de;decidim.assemblies.content_blocks.highlighted_assemblies.name;Hervorgehobene Organisationen
+84405;de;decidim.assemblies.filter.help;Organisationstyp:
+84406;de;decidim.assemblies.index.title;Organisationen
+84407;de;decidim.assemblies.last_activity.new_assembly;Neue Organisation
+84408;de;decidim.assemblies.pages.home.highlighted_assemblies.active_assemblies;Aktive Organisationen
+84409;de;decidim.assemblies.pages.home.highlighted_assemblies.assemblies_button_title;Verknüpfung zu der Organisationsseite mit einem Überblick aller Organisationen
+84410;de;decidim.assemblies.pages.home.highlighted_assemblies.see_all_assemblies;Alle Organisationen anzeigen
+84411;de;decidim.assemblies.show.assembly_type;Organisationstyp
+84412;de;decidim.assemblies.show.children;Organisationen
+84413;de;decidim.assemblies.show.private_space;Dies ist eine private Organisation
+84414;de;decidim.assemblies.show.social_networks_title;Diese Organisation aufteilen
+84415;de;decidim.events.assemblies.create_assembly_member.email_intro;"Ein Admin der Organisation <a href=""%{resource_url}"">%{resource_name}</a> hat Sie als Mitglied eingeladen."
+84416;de;decidim.events.assemblies.create_assembly_member.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie zu einer Organisation eingeladen wurden. Gehen Sie zur <a href=""%{resource_path}"">Organisationsseite</a>, um daran teilzunehmen!"
+84417;de;decidim.events.assemblies.create_assembly_member.email_subject;Sie wurden als Mitglied der Organisation %{resource_name} eingeladen!
+84418;de;decidim.events.assemblies.create_assembly_member.notification_title;"Sie wurden als Mitglied der Organisation <a href=""%{resource_path}"">%{resource_name}</a> registriert. Gehen Sie zur <a href=""%{resource_path}"">Organisationsseite</a>, um mitzuwirken!"
+84419;de;decidim.events.assembly.role_assigned.email_intro;"Sie wurden als %{role} für die Organisation ""%{resource_title}"" ausgewählt."
+84420;de;decidim.events.assembly.role_assigned.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie ein %{role} der Organisation ""%{resource_title}"" sind."
+84421;de;decidim.events.assembly.role_assigned.notification_title;"Sie wurden als %{role} für die Organisation <a href=""%{resource_url}"">%{resource_title}</a> ausgewählt."
+84422;de;decidim.help.participatory_spaces.assemblies.contextual;<p>Eine Versammlung ist eine Gruppe von Mitgliedern einer Organisation, die sich regelmässig treffen, um Entscheidungen über einen bestimmten Bereich ihrer Organisation zu treffen.</p> <p>Versammlungen halten Meetings ab. Einige sind privat und andere sind offen. Wenn sie offen sind, ist es möglich, an diesen Meetings teilzunehmen (z. B. Teilnahme, wenn die Kapazität es erlaubt, Punkte auf die Tagesordnung zu setzen oder Vorschläge und Entscheidungen dieses Organs kommentieren).</p> <p>Beispiele: Eine Generalversammlung (die einmal im Jahr zusammentritt, um die wichtigsten Aktionslinien der Organisation sowie ihre Exekutivorgane per Abstimmung festzulegen), ein Gleichstellungsbeirat (der alle zwei Monate zusammentritt, um Vorschläge zur Verbesserung der Geschlechterbeziehungen vorzulegen oder eine Evaluierungskommission, die sich jeden Monat zur Überwachung eines Prozesses trifft.</p>
+84423;de;decidim.help.participatory_spaces.assemblies.page;<p>Eine Versammlung ist eine Gruppe von Mitgliedern einer Organisation, die sich regelmässig treffen, um Entscheidungen über einen bestimmten Bereich ihrer Organisation zu treffen.</p> <p>Versammlungen halten Meetings ab. Einige sind privat und andere sind offen. Wenn sie offen sind, ist es möglich, an diesen Meetings teilzunehmen (z. B. Teilnahme, wenn die Kapazität es erlaubt, Punkte auf die Tagesordnung zu setzen oder Vorschläge und Entscheidungen dieses Organs kommentieren).</p> <p>Beispiele: Eine Generalversammlung (die einmal im Jahr zusammentritt, um die wichtigsten Aktionslinien der Organisation sowie ihre Exekutivorgane per Abstimmung festzulegen), ein Gleichstellungsbeirat (der alle zwei Monate zusammentritt, um Vorschläge zur Verbesserung der Geschlechterbeziehungen vorzulegen oder eine Evaluierungskommission, die sich jeden Monat zur Überwachung eines Prozesses trifft.</p>
+84424;de;decidim.help.participatory_spaces.assemblies.title;Was sind Organisationen?
+84425;de;decidim.log.value_types.assembly_presenter.not_found;Die Organisation wurde nicht in der Datenbank gefunden (ID: %{id})
+84426;de;decidim.log.value_types.assembly_type_presenter.not_found;Der Organisationstyp wurde nicht in der Datenbank gefunden (ID: %{id})
+84427;de;decidim.menu.assemblies;Organisationen
+84428;de;decidim.metrics.assemblies.description;Anzahl der erstellten Organisationen
+84429;de;decidim.metrics.assemblies.object;Organisationen
+84430;de;decidim.metrics.assemblies.title;Organisationen
+84431;de;decidim.participatory_processes.show.related_assemblies;Ähnliche Organisationen
+84432;de;layouts.decidim.assemblies.index.children;Organisationen:
+84433;de;layouts.decidim.assemblies.index.promoted_assemblies;Hervorgehobene Organisationen
+84434;de;layouts.decidim.assembly_navigation.assembly_menu_item;Die Organisation
+84435;de;decidim.admin.menu.conferences_submenu.conference_speakers;Sprecher*in
+84436;de;decidim.conference_speakers.index.title;Sprecher*in
+84437;de;decidim.conferences.conference_program.program_meeting.speakers;Sprecher*in
+84438;de;decidim.conferences.conference_speakers.index.speakers;Sprecher*in
+84439;de;layouts.decidim.conferences_nav.conference_speaker_menu_item;Sprecher*in
+84440;de;decidim.participatory_process.show.related_assemblies;Ähnliche Organisationen
+84441;de;decidim.help.main_topic.default_page.content;"<p>In %{organization} können Sie durch die Links im oberen Menü an verschiedenen Themen teilnehmen, Vorschläge erfassen, mitdiskutieren, abstimmen.</p>
+"
+84442;de;activerecord.models.decidim/assembly_member.other;Mitglieder der Versammlung
+84443;de;activerecord.models.decidim/assembly.one;Organisation
+84444;de;activerecord.models.decidim/assembly.other;Organisationen
+84445;de;decidim.admin.assembly_members.index.assembly_members_title;Organisationsmitglieder
+84446;de;activerecord.models.decidim/assembly_member.one;Organisationsmitglieder
+84447;de;decidim.admin.assembly_user_roles.edit.title;Organisationsadmin aktualisieren.
+84448;de;decidim.conferences.show.related_assemblies;Ähnliche Organisationen
+84449;de;decidim.statistics.assemblies_count;Organisationen
+84450;de;layouts.decidim.assemblies.order_by_assemblies.assemblies.one;%{count} Organisation
+84451;de;layouts.decidim.assemblies.order_by_assemblies.assemblies.other;%{count} Organisationen
+84452;de;decidim.admin_log.assembly.duplicate;%{user_name} hat die Organisation %{resource_name} aktualisiert
+84453;de;decidim.admin_log.assembly.export;%{user_name} hat die Organisation %{resource_name} exportiert
+84454;de;decidim.admin_log.assembly.import;%{user_name} hat die Organisation %{resource_name} importiert
+84455;de;decidim.assemblies.admin.assemblies.form.announcement_help;Der Text, den Sie hier eingeben, wird dem Benutzer direkt unter den Organisationsinformationen angezeigt.
+84456;de;decidim.assemblies.admin.assemblies.form.select_parent_assembly;Übergeordnete Organisation auswählen
+84457;de;decidim.assemblies.admin.assemblies.form.included_at_help;Wählen Sie das Datum aus, an dem diese Organisation zu Decidim hinzugefügt wurde. Es muss nicht unbedingt mit dem Erstellungsdatum identisch sein.
+84458;de;decidim.assemblies.admin.assemblies.form.slug_help;URL-Slugs werden zum Generieren der URLs verwendet, die auf diese Organsiation verweisen. Akzeptiert werden nur Buchstaben, Zahlen und Bindestriche und es muss mit einem Buchstaben beginnen. Beispiel: %{url}
+84459;de;decidim.assemblies.admin.assembly_copies.form.slug_help;URL-Slugs werden zum Generieren der URLs verwendet, die auf diese Organisation verweisen. Akzeptiert werden nur Buchstaben, Zahlen und Bindestriche und es muss mit einem Buchstaben beginnen. Beispiel: %{url}

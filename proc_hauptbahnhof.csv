@@ -1,0 +1,11 @@
+id;locale;key;value
+84460;de;decidim.conferences.show.related_assemblies;Zugehörige Gruppe
+84461;de;decidim.assemblies.content_blocks.related_assemblies.name;Zugehörige Gruppe
+83147;de;activemodel.attributes.conference.assemblies_ids;Zugehörige Gruppe
+83148;de;decidim.participatory_processes.show.developer_group;Kontakt
+83149;de;decidim.participatory_processes.show.local_area;Projektleitung
+83150;de;decidim.participatory_processes.show.target;Organisation
+83151;de;decidim.follows.create.button;Zum Newsletter anmelden
+83152;de;decidim.follows.destroy.button;Vom Newsletter abmelden
+83158;de;layouts.decidim.process_header_steps.view_steps;Ablauf Testplanung
+83159;de;decidim.participatory_process_steps.index.process_steps;Ablauf Testplanung

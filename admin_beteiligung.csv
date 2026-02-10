@@ -1,0 +1,100 @@
+id;locale;key;value
+84024;de;decidim.admin.actions.participatory_space_private_user.new;Neue*r private Benutzende
+84025;de;decidim.proposals.last_activity.new_proposal_at_html;<span>Neuer Vorschlag zum Mitwirkungsprozess «%{link}» hinzugefügt</span>
+84026;de;decidim.admin.models.participatory_space_private_user.name;Private Teilnehmende
+84027;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space;Sie haben für das Budget «%{budget_name}» im Mitwirkungsprozess «%{space_name}» abgestimmt.
+84028;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space_with_scope;Sie haben für das Budget «%{budget_name}» im Mitwirkungsprozess «%{space_name}» innerhalb des Bereichs «%{scope_name} (%{scope_type})» abgestimmt.
+84029;de;decidim.blogs.last_activity.new_post_at_html;<span>Neuer Blogbeitrag im Mitwirkungsprozess «%{link}»</span>
+84030;de;decidim.admin.participatory_space_private_users.create.success;Participatory Space Privater Benutzenderzugriff erfolgreich erstellt.
+84031;de;decidim.admin.participatory_space_private_users.destroy.success;Participatory Space Privater Benutzendenzugriff wurde erfolgreich zerstört.
+84032;de;decidim.admin.participatory_space_private_users.new.title;Private Teilnehmende hinzufügen
+84033;de;decidim.participatory_processes.show.private_space;Dies ist ein geschlossener Prozess
+84034;de;activemodel.attributes.assembly.private_space;Geschlossener Prozess
+84035;de;decidim.admin.participatory_process_user_roles.index.process_admins_title;Berechtigungen
+84036;de;decidim.admin.participatory_process_user_roles.new.title;Berechtigung erstellen
+84037;de;layouts.decidim.process_navigation.process_menu_item;Prozess
+84038;de;decidim.admin.models.participatory_process_user_role.name;Partizipative*r Prozessbenutzende*r
+84039;de;decidim.admin.actions.new_process_user_role;Neue Berechtigung
+84040;de;layouts.decidim.participatory_processes.participatory_process.take_part_in;Mitmachen!
+84041;de;layouts.decidim.participatory_processes.promoted_process.take_part_in;Mitmachen!
+84042;de;decidim.participatory_process_steps.index.title;Prozessschritte
+84044;de;decidim.events.participatory_process.step_activated.email_intro;Der Prozessschritt %{resource_title} wurde im Mitwirkungsprozess «%{participatory_space_title}» aktiviert. Jetzt ansehen:
+84045;de;decidim.admin.participatory_processes.create.success;Prozess erfolgreich erstellt. Konfigurieren Sie jetzt seine Schritte.
+84046;de;decidim.admin.participatory_process_steps.new.title;Neuer Prozessschritt
+84047;de;decidim.admin.participatory_process_steps.create.error;Beim Erstellen eines neuen Prozessschritts ist ein Fehler aufgetreten.
+84048;de;decidim.admin.participatory_process_step_activations.create.error;Beim Aktivieren dieses Prozessschritts ist ein Fehler aufgetreten.
+84049;de;decidim.admin.participatory_process_step_activations.create.success;Prozessschritt erfolgreich aktiviert
+84050;de;decidim.admin.participatory_process_steps.create.success;Prozessschritt erfolgreich erstellt
+84051;de;decidim.admin.participatory_process_steps.destroy.success;Prozessschritt erfolgreich gelöscht
+84052;de;decidim.admin.models.participatory_process_step.name;Prozessschritt
+84053;de;decidim.assemblies.show.related_participatory_processes;Ähnliche Mitwirkungsprozesse
+84054;de;decidim.admin.participatory_processes_copies.create.error;Beim Duplizieren dieses Mitwirkungsprozesses ist ein Fehler aufgetreten.
+84055;de;activemodel.attributes.assembly.participatory_processes_ids;Ähnliche Mitwirkungsprozesse
+84056;de;layouts.decidim.participatory_processes.index.promoted_processes;Hervorgehobene Mitwirkungsprozesse
+84057;de;layouts.decidim.participatory_process_groups.participatory_process_group.processes_count;Mitwirkungsprozesse:
+84058;de;decidim.participatory_processes.show.related_processes;Ähnliche Mitwirkungsprozesse
+84059;de;decidim.participatory_processes.index.title;Mitwirkungsprozesse
+84060;de;decidim.participatory_processes.admin.participatory_processes.form.related_processes;Ähnliche Mitwirkungsprozesse
+84061;de;decidim.metrics.participatory_processes.title;Mitwirkungsprozesse
+84062;de;decidim.metrics.participatory_processes.object;Mitwirkungsprozesse
+84063;de;decidim.metrics.participatory_processes.description;Anzahl der Mitwirkungsprozesse in dieser Organisation
+84064;de;decidim.events.participatory_process.role_assigned.notification_title;"Sie wurden als %{role} für den Mitwirkungsprozess <a href=""%{resource_url}"">%{resource_title}</a> ausgewählt."
+84065;de;decidim.events.participatory_process.role_assigned.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie %{role} im Mitwirkungsprozess «%{resource_title}» sind.
+84066;de;decidim.events.participatory_process.role_assigned.email_intro;Sie wurden als %{role} für den Mitwirkungsprozesse «%{resource_title}» ausgewählt.
+84067;de;decidim.admin.participatory_processes.update.error;Beim Aktualisieren dieses Mitwirkungsprozesses ist ein Fehler aufgetreten.
+84068;de;decidim.admin.participatory_processes.create.error;Beim Erstellen eines neuen Mitwirkungsprozesses ist ein Fehler aufgetreten.
+84069;de;decidim.participatory_processes.content_blocks.highlighted_processes.name;Aktuelles
+84070;de;decidim.participatory_processes.participatory_processes.filters.explanations.no_active_nor_upcoming_callout;Es gibt keine laufende oder geplante Mitwirkungsprozesse. Es werden Ihnen deshalb bereits abgeschlossene Prozesse angezeigt.
+84071;de;decidim.admin.participatory_process_user_roles.edit.title;Administrator des Mitwirkungsprozesses aktualisieren
+84072;de;decidim.admin.participatory_process_steps.edit.title;Prozessschritt bearbeiten
+84073;de;decidim.admin.participatory_process_steps.destroy.error.last_step;Der letzte Schritt eines Mitwirkungsprozesses kann nicht gelöscht werden.
+84074;de;decidim.admin.participatory_process_publications.destroy.error;Beim Aufheben der Veröffentlichung dieses Mitwirkungsprozesses ist ein Fehler aufgetreten.
+84075;de;decidim.admin.participatory_process_publications.create.error;Bei der Veröffentlichung dieses Mitwirkungsprozesses ist ein Fehler aufgetreten.
+84076;de;decidim.admin.participatory_process_imports.new.title;Mitwirkungsprozess importieren
+84077;de;decidim.admin.participatory_process_imports.create.success;Mitwirkungsprozess wurde erfolgreich importiert.
+84078;de;decidim.admin.actions.new_process;Neuer Mitwirkungsprozesse
+84079;de;decidim.admin.actions.import_process;Mitwirkungsprozess importieren
+84080;de;decidim.admin.models.participatory_process.name;Mitwirkungsprozesse
+84081;de;decidim.admin.menu.participatory_processes;Mitwirkungsprozesse
+84082;de;decidim.admin.participatory_process_imports.create.error;Beim Importieren dieses Mitwirkungsprozesses ist ein Fehler aufgetreten.
+84083;de;decidim.admin.participatory_process_groups.destroy.success;Mitwirkungsprozess erfolgreich gelöscht.
+84084;de;decidim.admin.participatory_process_groups.destroy.error;Beim Löschen der Mitwirkungsprozessgruppe ist ein Fehler aufgetreten.
+84085;de;decidim.admin.participatory_process_copies.new.title;Mitwirkungsprozess duplizieren
+84086;de;decidim.admin.titles.participatory_processes;Mitwirkungsprozesse
+84087;de;decidim.admin.actions.filter.all_processes;Alle Mitwirkungsprozesse anzeigen
+84088;de;activemodel.attributes.participatory_process_group.participatory_process_ids;Ähnliche Mitwirkungsprozesse
+84089;de;activemodel.attributes.participatory_process.related_process_ids;Ähnliche Mitwirkungsprozesse
+84090;de;decidim.participatory_processes.participatory_processes.filters.names.past;Vergangene
+84091;de;decidim.participatory_processes.admin.participatory_processes.form.announcement_help;Dieser Text wird dem Benutzer direkt unter den Prozessinformationen als Banner angezeigt.
+84092;de;decidim.participatory_processes.admin.participatory_process_steps.form.cta_text_help;Wenn nicht eingestellt, wird die Schaltfläche nicht angezeigt.
+84093;de;decidim.admin.menu.participatory_processes_submenu.process_admins;Berechtigungen
+84094;de;decidim.participatory_processes.participatory_processes.filters.names.active;Laufende
+84095;de;decidim.menu.processes;Mitwirkungsprozesse
+84096;de;layouts.decidim.participatory_processes.participatory_process.more_info_about;Mitmachen!
+84097;de;decidim.participatory_processes.participatory_processes.filters.explanations.no_active_nor_upcoming;Keine laufende oder geplante Mitwirkungsprozesse
+84098;de;decidim.participatory_processes.participatory_processes.filters.see;Mitwirkungsprozesse filtern
+84099;de;decidim.components.component_order_selector.order.all_types;Alle Dienstabteilungen
+84100;de;decidim.participatory_processes.participatory_processes.filters.all_types;Alle Dienstabteilungen
+84101;de;decidim.participatory_processes.pages.home.highlighted_processes.active_processes;Mitwirkungsprozesse
+84102;de;decidim.statistics.processes_count;Mitwirkungsprozesse
+84103;de;activerecord.models.decidim/participatory_process.other;Mitwirkungsprozesse
+84104;de;activemodel.attributes.constraint.subject_id;Beteiligungsbereich
+84105;de;decidim.admin.moderations.reports.index.participatory_space;Beteiligungsbereich
+84106;de;decidim.admin.participatory_space_private_users_csv_imports.new.explanation;"Laden Sie Ihre CSV-Datei hoch. Diese muss zwei Spalten haben ohne Kopfzeile, mit E-Mail in der ersten Spalte der Datei und Namen in der letzten Spalte der Datei (E-Mail, Name) in Bezug auf die Benutzer, die Sie dem Beteiligungsbereich hinzufügen möchten. Vermeiden sie ungültige Zeichen wie `<>?%&^*#@()[]=+:;""{}\|` im Namen des Nutzers zu verwenden."
+84107;de;decidim.admin.titles.participatory_process_types;Beteiligungsprozesstypen
+84108;de;activerecord.models.decidim/participatory_process.one;Mitwirkungsprozess
+84109;de;decidim.admin_log.participatory_process.duplicate;%{user_name} hat den Mitwirkungsprozess %{resource_name} dupliziert
+84110;de;decidim.admin_log.participatory_process.export;%{user_name} hat den Mitwirkungsprozess %{resource_name} exportiert
+84111;de;decidim.admin_log.participatory_process.import;%{user_name} hat den Mitwirkungsprozess %{resource_name} importiert
+84112;de;decidim.participatory_processes.participatory_processes.filters.counters.active.one;1 laufender Mitwirkungsprozess
+84113;de;activemodel.attributes.conference.participatory_processes_ids;Ähnliche Mitwirkungsprozesse
+84114;de;decidim.participatory_processes.participatory_processes.filters.counters.active.other;%{count} Mitwirkungsprozesse
+84115;de;decidim.participatory_processes.participatory_processes.filters.counters.all.one;1 Mitwirkungsprozess
+84116;de;decidim.participatory_processes.participatory_processes.filters.counters.all.other;%{count} Mitwirkungsprozesse
+84117;de;decidim.participatory_processes.participatory_processes.filters.counters.past.one;1 vergangener Mitwirkungsprozess
+84118;de;decidim.participatory_processes.participatory_processes.filters.counters.past.other;%{count} vergangene Mitwirkungsprozesse
+84119;de;decidim.participatory_process_groups.content_blocks.participatory_processes.name;Beteiligungsprozesse
+84120;de;decidim.participatory_processes.participatory_processes.filters.counters.upcoming.one;1 bevorstehender Mitwirkungsprozess
+84121;de;decidim.participatory_processes.participatory_processes.filters.counters.upcoming.other;%{count} bevorstehende Mitwirkungsprozesse
+84043;de;decidim.participatory_processes.admin.participatory_processes.form.visbility;Sichtbarkeitseinstellungen
+85237;de;decidim.pages.home.footer_sub_hero.footer_sub_hero_headline;Willkommen auf %{organization}!

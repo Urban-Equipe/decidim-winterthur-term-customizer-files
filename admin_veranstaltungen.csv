@@ -1,0 +1,223 @@
+id;locale;key;value
+84122;de;decidim.events.meetings.meeting_closed.follower.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie der Veranstaltung «%{resource_title}» folgen. Sie können in ihren Profileinstellungen den Erhalt von Nachrichten anpassen.
+84123;de;decidim.events.meetings.meeting_closed.affected_user.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie die Veranstaltung «%{resource_title}» (mit)organisiert haben.
+84124;de;decidim.meetings.type_of_meeting.in_person;Physisch
+84125;de;decidim.meetings.admin.agenda.agenda_item.up;Höher
+84126;de;decidim.meetings.admin.agenda.agenda_item_child.agenda_item_child;Untertraktandum
+84127;de;decidim.shared.public_participation.public_participation;Meine Teilnahme öffentlich anzeigen
+84128;de;decidim.meetings.meetings.index.see_all_withdrawn;Zurückgezogene Veranstaltungen anzeigen
+84129;de;decidim.meetings.meetings.meetings.no_meetings_warning;Es konnte keine Veranstaltung zu Ihren Suchkriterien gefunden werden.
+84130;de;decidim.meetings.meetings.index.text_banner;Hier sehen Sie eine Liste aller zurückgezogenen Veranstaltungen. %{go_back_link}.
+84131;de;decidim.meetings.meetings.index.click_here;Alle Veranstaltungen anzeigen
+84132;de;decidim.meetings.meetings.index.see_all;Alle Veranstaltungen anzeigen
+84133;de;decidim.meetings.registration_type.title;Anmeldeart
+84134;de;decidim.meetings.admin.meetings.form.available_slots_help;Belassen Sie den Wert auf 0, wenn Sie unbegrenzte Plätze zur Verfügung haben
+84135;de;activemodel.attributes.meeting.available_slots;Freie Plätze für diese Veranstaltung
+84136;de;decidim.meetings.admin.invites.index.invites;Einladen
+84137;de;decidim.meetings.admin.registrations.form.invites;Einladen
+84138;de;decidim.meetings.admin.minutes.new.title;Protokoll erstellen
+84139;de;decidim.components.meetings.settings.global.default_registration_terms;Standardbedingungen zur Teilnahme (Kann für jedes Anmeldeformular individuell angepasst werden)
+84140;de;decidim.components.meetings.settings.global.enable_pads_creation;Etherpad-Verknüpfung aktivieren (ermöglicht das kollaborative Erarbeiten von Texten, z.B. für das Protokoll)
+84141;de;decidim.meetings.admin.agenda.agenda_item.agenda_item;Traktandum
+84142;de;decidim.meetings.admin.agenda.new.title;Traktandeneinstellungen
+84143;de;decidim.meetings.actions.agenda;Traktanden
+84144;de;activemodel.errors.models.meeting_agenda.attributes.base.too_many_minutes_child;"Die Dauer der Item-Childs überschreitet den Tagesordnungspunkt ""%{parent_title}"" Elternzeit um %{count} Minute"
+84145;de;activemodel.errors.models.meeting_agenda.attributes.base.too_many_minutes;Die Dauer der Elemente überschreitet die Veranstaltungsdauer um %{count} Minuten
+84146;de;decidim.meetings.admin.agenda.agenda_item.add_agenda_item_child;Traktandum hinzufügen
+84147;de;decidim.meetings.admin.agenda.agenda_item.agenda_item_children;Untertraktanden
+84148;de;decidim.meetings.admin.agenda.agenda_item.down;Tiefer
+84149;de;decidim.meetings.admin.agenda.agenda_item_child.down;Tiefer
+84150;de;decidim.meetings.admin.agenda.agenda_item_child.up;Höher
+84151;de;decidim.meetings.admin.agenda.create.invalid;Beim Erstellen der Traktanden ist ein Problem aufgetreten
+84152;de;decidim.meetings.admin.agenda.create.success;Traktanden erfolgreich erstellt
+84153;de;decidim.meetings.admin.agenda.edit.title;Traktanden bearbeiten
+84154;de;decidim.meetings.admin.agenda.form.add_agenda_item;Traktandum hinzufügen
+84155;de;decidim.meetings.admin.agenda.form.agenda_items;Traktanden
+84156;de;decidim.meetings.admin.registrations.edit.validate_registration_code;Validiere den Registrierungscode
+84157;de;decidim.meetings.admin.registrations.form.available_slots_help;Belassen Sie den Wert auf 0, wenn Sie unbegrenzte Plätze zur Verfügung haben.
+84158;de;decidim.meetings.admin.registrations.form.reserved_slots_help;Belassen Sie den Wert auf 0, wenn Sie keine reservierten Plätze haben
+84159;de;decidim.meetings.admin.agenda.update.invalid;Beim Aktualisieren der Traktanden ist ein Problem aufgetreten
+84160;de;decidim.meetings.admin.agenda.update.success;Traktanden erfolgreich aktualisiert
+84161;de;decidim.meetings.admin.meetings.close.invalid;Beim Hinzufügen der Zusammenfassung bzw. des Schlussberichts ist es zu einem Fehler gekommen.
+84162;de;decidim.pad_iframe.explanation;Verwenden Sie dieses Pad, um während der Veranstaltung gemeinsam Notizen zu machen.
+84163;de;activerecord.models.decidim/meetings/meeting.other;Veranstaltungen
+84164;de;decidim.events.meetings.meeting_closed.follower.email_subject;«%{resource_title}»: Abschlussbericht / Zusammenfassung veröffentlicht
+84165;de;decidim.events.meetings.meeting_closed.affected_user.email_intro;Für die Veranstaltung «%{resource_title}» wurde eine Zusammenfassung bzw. ein Abschlussbericht veröffentlicht. Sie finden ihn hier:
+84166;de;decidim.events.meetings.meeting_closed.affected_user.email_subject;«%{resource_title}»: Abschlussbericht / Zusammenfassung veröffentlicht
+84167;de;decidim.events.meetings.registration_code_validated.notification_title;"Ihr Registrierungscode ""%{registration_code}"" für die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> wurde bestätigt."
+84168;de;decidim.events.meetings.meeting_closed.follower.email_intro;Für die Veranstaltung «%{resource_title}» wurde eine Zusammenfassung bzw. ein Abschlussbericht veröffentlicht. Sie finden ihn hier:
+84169;de;decidim.events.meetings.meeting_created.email_intro;Für «%{participatory_space_title}»  wurde eine neue Veranstaltung erstellt: «%{resource_title}»
+84170;de;decidim.events.meetings.meeting_created.email_subject;%{participatory_space_title}: Neue Veranstaltung
+84171;de;decidim.events.meetings.meeting_created.notification_title;"Die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> wurde zu %{participatory_space_title} hinzugefügt"
+84172;de;decidim.meetings.admin.invites.form.invite_explanation;Der Benutzende wird eingeladen, der Veranstaltung und dem Gremium beizutreten.
+84173;de;decidim.meetings.admin.invite_join_meeting_mailer.invite.invited_you_to_join_a_meeting;%{invited_by} hat Sie eingeladen, an einer Veranstaltung auf %{application} teilzunehmen.
+84174;de;activemodel.attributes.minutes.visible;Veröffentlichen (sichtbar für alle, die den Prozess sehen können)
+84175;de;decidim.meetings.actions.close;Abschluss
+84176;de;decidim.meetings.registrations.create.success;Sie sind der Veranstaltung erfolgreich beigetreten. Da sie sich angemeldet haben, werden Sie benachrichtigt, wenn sich an der Veranstaltung etwas ändert.
+84177;de;decidim.meetings.meetings.show.going;Sie nehmen teil
+84178;de;decidim.meetings.registration_mailer.confirmation.confirmed_html;"Ihre Registrierung für die Veranstaltung <a href=""%{url}"">%{title}</a> wurde bestätigt."
+84179;de;decidim.meetings.registration_mailer.confirmation.details;Sie finden die Details zur Veranstaltung im Anhang.
+84180;de;decidim.events.meetings.registration_code_validated.email_subject;"Ihr Registrierungscode ""%{registration_code}"" für die Veranstaltung ""%{resource_title}"" wurde bestätigt"
+84181;de;decidim.meetings.meetings.show.registration_code_help_text;Ihr Registrierungscode
+84182;de;decidim.meetings.registration_mailer.confirmation.registration_code;Ihr Registrierungscode ist %{code}.
+84183;de;decidim.events.meetings.registration_code_validated.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Ihr Registrierungscode für die Veranstaltung ""%{resource_title}"" validiert wurde."
+84184;de;decidim.events.meetings.registration_code_validated.email_intro;"Ihr Registrierungscode ""%{registration_code}"" für die Veranstaltung ""%{resource_title}"" wurde bestätigt."
+84185;de;decidim.meetings.meetings.show.meeting_report;Schlussbericht / Zusammenfassung
+84186;de;decidim.resource_links.proposals_from_meeting.meeting_proposal;Erarbeitete Vorschläge:
+84187;de;decidim.meetings.admin.meeting_closes.edit.title;Schlussbericht / Zusammenfassung erstellen
+84188;de;activemodel.attributes.close_meeting.closing_report;Bericht
+84189;de;decidim.meetings.admin.meeting_closes.edit.close;Abschliessen
+84190;de;decidim.events.meetings.meeting_registrations_over_percentage.notification_title;"Die Plätze der Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> sind zu über %{percentage}% belegt."
+84191;de;decidim.events.meetings.meeting_updated.email_intro;Die Veranstaltung «%{resource_title}» wurde aktualisiert. Weitere Informationen erfahren Sie auf der Veranstaltungs-Seite:
+84192;de;decidim.events.meetings.meeting_updated.email_subject;" ""%{resource_title}"": Veranstaltung aktualisiert"
+84193;de;decidim.meetings.types.transparent;Öffentlich sichtbar
+84194;de;activemodel.attributes.meeting.transparent;Öffentlich sichtbar
+84195;de;decidim.events.meetings.meeting_registration_confirmed.notification_title;"Herzlichen Dank für Ihre Anmeldung für die Veranstaltung <a href=""%{resource_url}"">«%{resource_title}»</a>. Ihr Registrierungscode ist %{registration_code}. Dieser Code dient dazu, Ihre Anmeldung durch uns zu bestätigen."
+84196;de;decidim.meetings.directory.meetings.index.meetings;Veranstaltungen
+84197;de;decidim.admin.meeting_copies.create.error;Es gab einen Fehler beim Duplizieren dieser Veranstaltung.
+84198;de;decidim.components.meetings.name;Veranstaltungen
+84199;de;decidim.filters.linked_classes.meeting;Veranstaltungen
+84200;de;decidim.metrics.meetings.description;Anzahl der Veranstaltungen
+84201;de;decidim.metrics.meetings.title;Veranstaltungen
+84202;de;decidim.pages.home.extended.meetings;Veranstaltungen
+84203;de;decidim.pages.home.statistics.meetings_count;Veranstaltungen
+84204;de;decidim.participatory_processes.statistics.meetings_count;Veranstaltungen
+84205;de;decidim.assemblies.statistics.meetings_count;Veranstaltungen
+84206;de;decidim.meetings.admin.meetings.create.invalid;Beim Erstellen dieses Schlussberichts / Zusammenfassung ist ein Problem aufgetreten
+84207;de;decidim.meetings.admin.meetings.index.title;Veranstaltungen
+84208;de;decidim.meetings.admin.meetings.update.invalid;Beim Aktualisieren dieser Veranstaltung ist ein Problem aufgetreten
+84209;de;decidim.meetings.registrations.destroy.invalid;Beim Rückzug der Anmeldung für diese Veranstaltung ist ein Problem aufgetreten.
+84210;de;decidim.accountability.results.show.stats.meetings;Veranstaltungen
+84211;de;layouts.decidim.decidim_awesome.awesome_config.meetings;Veranstaltungen
+84212;de;decidim.events.meetings.meeting_updated.notification_title;"Die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> wurde aktualisiert."
+84213;de;decidim.events.meetings.registrations_enabled.email_intro;Sie können sich nun für die Veranstaltung «%{resource_title}» anmelden. Besuchen Sie dazu folgende Seite:
+84214;de;decidim.events.meetings.registrations_enabled.email_subject; «%{resource_title}»: Registrierung möglich
+84215;de;decidim.events.meetings.registrations_enabled.notification_title;"Sie können sich nun für die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> anmelden."
+84216;de;decidim.events.meetings.upcoming_meeting.notification_title;"Die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> beginnt in weniger als 48 Stunden."
+84217;de;decidim.components.budgets.settings.global.resources_permissions_enabled;Aktionsberechtigungen können für jede Veranstaltung festgelegt werden
+84218;de;decidim.gamification.badges.attended_meetings.conditions.0;""
+84219;de;decidim.gamification.badges.attended_meetings.description_another;Diese Benutzende hat an %{score} Veranstaltungen teilgenommen.
+84220;de;decidim.gamification.badges.attended_meetings.unearned_another;Dieser Benutzende hat noch kein Veranstaltungen besucht.
+84221;de;decidim.gamification.badges.attended_meetings.unearned_own;Sie haben noch keine Veranstaltungen besucht.
+84222;de;decidim.meetings.meetings.update.success;Sie haben die Veranstaltung erfolgreich aktualisiert.
+84223;de;activerecord.models.decidim/meetings/meeting.one;Veranstaltung
+84224;de;decidim.meetings.admin.meetings.close.success;Schlussbericht für die Veranstaltung erfolgreich veröffentlicht
+84225;de;decidim.meetings.admin.meetings.update.success;Veranstaltung erfolgreich aktualisiert
+84226;de;decidim.meetings.admin.models.meeting.name;Veranstaltung
+84227;de;decidim.meetings.admin_log.invite.create;%{user_name} hat %{attendee_name} eingeladen, an der Veranstaltung %{resource_name} in %{space_name} teilzunehmen.
+84228;de;decidim.meetings.admin_log.invite.deleted;%{user_name} hat die Einladung für %{attendee_name} zur Teilnahme an der Veranstaltung %{resource_name} in %{space_name} zurückgezogen.
+84229;de;decidim.meetings.admin_log.invite.update;%{user_name} hat %{attendee_name} eingeladen, an der Veranstaltung %{resource_name} in %{space_name} teilzunehmen
+84230;de;decidim.meetings.admin_log.meeting.close;%{user_name} hat für die Veranstaltung %{resource_name} in %{space_name} einen Abschlussbericht veröffentlicht.
+84231;de;decidim.meetings.admin_log.meeting.create;%{user_name} hat die Veranstaltung %{resource_name} in %{space_name} erstellt
+84232;de;decidim.meetings.admin_log.meeting.delete;%{user_name} hat die Veranstaltung %{resource_name} in %{space_name} gelöscht
+84233;de;decidim.meetings.admin_log.meeting.export_registrations;%{user_name} hat die Anmeldungen der Veranstaltung %{resource_name} in %{space_name} exportiert
+84234;de;decidim.meetings.admin_log.meeting.update;%{user_name} hat die Veranstaltung %{resource_name} in %{space_name} aktualisiert
+84235;de;decidim.meetings.admin_log.minutes.create;%{user_name} hat ein Protokoll für die Veranstaltung %{resource_name} in %{space_name} erstellt
+84236;de;decidim.meetings.admin_log.minutes.update;%{user_name} hat das Protokoll der Veranstaltung %{resource_name} in %{space_name} aktualisiert
+84237;de;activemodel.models.decidim/meetings/update_meeting_event;Veranstaltung aktualisiert
+84238;de;decidim.admin.meeting_copies.new.title;Kopierte Veranstaltung
+84239;de;decidim.components.meetings.settings.global.creation_enabled_for_participants;Teilnehmende können Veranstaltungen erstellen
+84240;de;decidim.components.meetings.settings.step.creation_enabled_for_participants;Veranstaltungserstellung durch Teilnehmende aktiviert
+84241;de;decidim.components.meetings.settings.step.creation_enabled_for_user_groups;Veranstaltungserstellung durch Gruppen aktiviert
+84242;de;decidim.events.meetings.meeting_registrations_over_percentage.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie ein Administrator des Prozesses der Veranstaltung sind.
+84243;de;decidim.meetings.actions.invalid_destroy.proposals_count.one;Die Veranstaltung kann nicht gelöscht werden, da %{count} Vorschlag mit dieser verbunden ist:
+84244;de;decidim.meetings.actions.invalid_destroy.proposals_count.other;Die Veranstaltung kann nicht gelöscht werden, da %{count} Vorschläge mit dieser verbunden sind:
+84245;de;decidim.meetings.admin.meetings.create.success;Veranstaltung erfolgreich erstellt
+84246;de;decidim.meetings.admin.meetings.destroy.invalid.proposals_count.one;Die Veranstaltung kann nicht gelöscht werden, da %{count} Vorschlag mit dieser verbunden ist
+84247;de;decidim.meetings.admin.meetings.destroy.invalid.proposals_count.other;Die Veranstaltung kann nicht gelöscht werden, da %{count} Vorschläge mit dieser verbunden sind
+84248;de;decidim.meetings.admin.meetings.new.title;Veranstaltung erstellen
+84249;de;decidim.meetings.admin.registrations.form.recommendation_message;Aus Datenschutzgründen empfehlen wir, dass Sie dieses Einschreibeformular löschen, wenn es nicht länger benötigt wird. Standardmäßig ist das 3 Monate nachdem die Veranstaltung durchgeführt wurde.
+84250;de;decidim.meetings.meetings.count.meetings_count.one;%{count} Veranstaltung
+84251;de;decidim.meetings.meetings.count.meetings_count.other;%{count} Veranstaltungen
+84252;de;decidim.meetings.meetings.create.invalid;Beim Erstellen dieser Veranstaltung ist ein Problem aufgetreten.
+84253;de;decidim.meetings.meetings.create.success;Sie haben die Veranstaltung erfolgreich erstellt.
+84254;de;decidim.meetings.meetings.edit.title;Veranstaltung bearbeiten
+84255;de;decidim.meetings.meetings.form.create_as;Veranstaltung erstellen als
+84256;de;decidim.meetings.meetings.index.new_meeting;Neue Veranstaltung
+84257;de;decidim.meetings.meetings.meetings.upcoming_meetings_warning;Momentan gibt es keine geplanten Veranstaltungen. Es werden Ihnen vergangene Veranstaltungen angezeigt.
+84258;de;decidim.meetings.meetings.new.title;Veranstaltung erstellen
+84259;de;decidim.meetings.meetings.show.edit_meeting;Veranstaltung bearbeiten
+84260;de;decidim.meetings.meetings.update.invalid;Beim Aktualisieren der Veranstaltung ist ein Fehler aufgetreten.
+84261;de;decidim.meetings.meetings_map.view_meeting;Veranstaltung anzeigen
+84262;de;decidim.meetings.models.meeting.fields.official_meeting;Offizielle Veranstaltung
+84263;de;decidim.meetings.versions.back_to_resource;Zurück zur Veranstaltung
+84264;de;decidim.proposals.admin.proposals.form.created_in_meeting;Dieser Vorschlag stammt von einer Veranstaltung
+84265;de;decidim.proposals.admin.proposals.form.select_a_meeting;Veranstaltung auswählen
+84266;de;decidim.proposals.admin.proposals.show.related_meetings;Ähnliche Veranstaltungen
+84267;de;activemodel.attributes.meeting.private_meeting;Private Veranstaltung
+84268;de;activemodel.models.decidim/meetings/close_meeting_event;Veranstaltung abschliessen
+84269;de;activemodel.models.decidim/meetings/create_meeting_event;Veranstaltung
+84270;de;activemodel.models.decidim/meetings/upcoming_meeting_event;Kommende Veranstaltung
+84271;de;decidim.events.meetings.meeting_closed.affected_user.notification_title;"Für die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> wurde ein Abschlussbericht veröffentlicht."
+84272;de;decidim.events.meetings.meeting_closed.follower.notification_title;"Für die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> wurde ein Abschlussbericht veröffentlicht."
+84273;de;decidim.meetings.content_blocks.upcoming_events.name;Kommende Veranstaltungen
+84274;de;decidim.meetings.content_blocks.upcoming_events.upcoming_events;Kommende Veranstaltungen
+84275;de;activemodel.attributes.close_meeting.proposal_ids;Erarbeitete Vorschläge
+84276;de;decidim.gamification.badges.attended_meetings.description_own;Sie haben an %{score} Veranstaltungen teilgenommen.
+84277;de;decidim.gamification.badges.attended_meetings.name;Besuchte Veranstaltungen
+84278;de;decidim.gamification.badges.attended_meetings.next_level_in;Nehmen Sie an %{score} weiteren Veranstaltungen teil, um das nächste Level zu erreichen!
+84279;de;decidim.metrics.meetings.object;Veranstaltungen
+84280;de;decidim.participatory_processes.participatory_process_groups.highlighted_meetings.past_meetings_meetings;Vergangene Veranstaltungen
+84281;de;decidim.participatory_processes.participatory_process_groups.highlighted_meetings.upcoming_meetings;Nächste Veranstaltungen
+84282;de;decidim.meetings.actions.new;Neue Veranstaltung
+84283;de;decidim.meetings.admin.exports.meetings;Veranstaltungen
+84284;de;decidim.meetings.directory.meetings.index.past;Vergangene Veranstaltungen
+84285;de;decidim.meetings.directory.meetings.index.upcoming;Kommende Veranstaltungen
+84286;de;decidim.meetings.last_activity.new_meeting_at_html;<span>Neue Veranstaltung unter %{link}</span>
+84287;de;decidim.meetings.meetings.filters.past;Vergangene Veranstaltungen
+84288;de;decidim.meetings.meetings.filters.upcoming;Kommende Veranstaltungen
+84289;de;decidim.meetings.meetings.show.join;Anmelden
+84290;de;decidim.meetings.types.private_meeting;Private Veranstaltung
+84291;de;decidim.participatory_spaces.highlighted_meetings.upcoming_meetings;Nächste Veranstaltungen
+84292;de;decidim.participatory_spaces.highlighted_meetings.past_meetings_meetings;Vergangene Veranstaltungen
+84293;de;decidim.participatory_spaces.upcoming_meeting_for_card.upcoming_meeting;Zukünftige Veranstaltung
+84294;de;decidim.resource_links.meetings_through_proposals.result_meeting;Ähnliche Veranstaltungen:
+84295;de;decidim.resource_links.proposals_from_meeting.proposal_meeting;Ähnliche Veranstaltungen:
+84296;de;decidim.proposals.application_helper.filter_origin_values.meetings;Veranstaltungen
+84297;de;devise.mailer.join_meeting.subject;Einladung zu einer Veranstaltung
+84298;de;decidim.meetings.mailer.registration_mailer.confirmation.subject;Ihre Teilnahme wurde bestätigt
+84299;de;decidim.meetings.registration_type.registration_disabled;Keine Anmeldung benötigt
+84300;de;decidim.meetings.registration_type.on_this_platform;Anmeldung auf dieser Plattform
+84301;de;decidim.meetings.registration_type.on_different_platform;Anmeldung auf einer anderen Plattform
+84302;de;decidim.admin.models.registration_type.name;Anmeldeart
+84303;de;decidim.meetings.admin.meetings.form.select_a_registration_type;Wie sollen sich Teilnehmende anmelden?
+84304;de;decidim.meetings.meetings.form.select_a_registration_type;Wie sollen sich Teilnehmende anmelden?
+84305;de;decidim.meetings.meetings.form.available_slots_help;Belassen Sie den Wert auf 0, wenn Sie unbegrenzte Plätze zur Verfügung haben.
+84306;de;decidim.meetings.meetings.show.live_event;Laufende Veranstaltung
+84307;de;decidim.meetings.admin.meetings.form.registration_url_help;Fügen Sie hier den Link des externen Dienstleisters ein, über den die Anmeldungen durchgeführt werden sollen.
+84308;de;decidim.meetings.meetings.form.registration_url_help;Fügen Sie hier den Link des externen Dienstleisters ein, über den die Anmeldungen durchgeführt werden sollen.
+84309;de;activemodel.attributes.meeting.registration_type;Anmeldeart
+84310;de;decidim.meetings.admin.meetings.form.disclaimer;Haftungsausschluss: %{organization} übernimmt keine Verantwortung für die Daten, die von den Nutzenden im Rahmen einer externen Anmeldung zu einer Veranstaltung einem Drittanbieter zur Verfügung gestellt werden.
+84311;de;decidim.meetings.meetings.form.disclaimer;Haftungsausschluss: %{organization} übernimmt keine Verantwortung für die Daten, die von den Nutzenden im Rahmen einer externen Anmeldung zu einer Veranstaltung einem Drittanbieter zur Verfügung gestellt werden.
+84312;de;decidim.meetings.meetings.show.contributions;Beiträge
+84313;de;decidim.meetings.meetings.show.attendees;Teilnehmende
+84314;de;decidim.meetings.meetings.show.remaining_slots.other;Noch %{count} freie Plätze
+84315;de;decidim.meetings.meetings.show.remaining_slots.one;%{count} Slot bleibt übrig
+84316;de;decidim.meetings.meetings.calendar_modal.apple;Zum Apple Kalender hinzufügen
+84317;de;decidim.meetings.meetings.calendar_modal.google;Zum Google Kalender hinzufügen
+84318;de;decidim.meetings.meetings.show.organizations;Teilnehmende Organisationen
+84319;de;decidim.meetings.meetings.show.leave;Abmelden
+84320;de;decidim.meetings.meetings.show.leave_confirmation;Sind Sie sicher dass Sie Ihre Anmeldung für diese Veranstaltung zurückziehen möchten?
+84321;de;decidim.meetings.admin.meetings.unpublish.success;Veröffentlichung der Veranstaltung erfolgreich rückgängig gemacht
+84322;de;decidim.meetings.admin.meetings.publish.success;Veranstaltung erfolgreich veröffentlicht
+84323;de;decidim.meetings.admin.meetings.unpublish.invalid;Beim Zurückziehen der Veröffentlichung dieser Veranstaltung ist ein Fehler aufgetreten
+84324;de;decidim.meetings.admin.meetings.publish.invalid;Beim Veröffentlichen dieser Veranstaltung ist ein Fehler aufgetreten
+84325;de;decidim.meetings.admin.meetings.form.location_hints_help;Hinweise zum Standort: Zusätzliche Informationen. Beispiel: das Stockwerk im Gebäude wenn es eine Veranstaltung vor Ort ist, oder das Passwort wenn es eine Online-Veranstaltung mit eingeschränktem Zugriff ist.
+84326;de;decidim.statistics.meetings_count;Veranstaltungen
+84327;de;decidim.meetings.meeting_closes.edit.close;Veranstaltung beenden
+84328;de;decidim.meetings.meetings.filters.my_meetings;Meine Veranstaltungen
+84329;de;decidim.meetings.meetings.form.location_hints_help;Standorthinweise: Zusätzliche Informationen. Beispiel: die Etage des Gebäudes, wenn es sich um eine Veranstaltung vor Ort oder das Passwort, wenn es sich um eine Online-Veranstaltung mit eingeschränktem Zugriff handelt.
+84330;de;decidim.meetings.meetings.show.meeting_minutes;Protokolle
+84331;de;decidim.meetings.meetings.show.no_slots_available;Keine Steckplätze verfügbar
+84332;de;decidim.meetings.meetings.show.micro_camera_permissions_warning;Wenn Sie auf die unten stehende Schaltfläche klicken, werden Sie nach Mikrofon- und/oder Kamerazulassungen gefragt, und Sie nehmen an der Videokonferenz teil
+84333;de;decidim.meetings.polls.questions.closed_question.question_results;Antworten zur Frage
+84334;de;activemodel.attributes.agenda.title;Titel
+84335;de;activemodel.attributes.agenda.description;Beschreibung
+84336;de;activemodel.attributes.agenda.duration;Dauer
+84337;de;decidim.meetings.admin.agenda.agenda_item.remove;Löschen
+84338;de;decidim.meetings.admin.agenda.edit.update;Aktualisieren
+84339;de;decidim.meetings.admin.agenda.form.end_date;Ende
+84340;de;decidim.meetings.admin.agenda.form.start_date;Beginn
+84341;de;decidim.meetings.admin.agenda.new.create;Erstellen
+84342;de;decidim.meetings.content_blocks.upcoming_meetings.name;Veranstaltungen
+84343;de;decidim.meetings.content_blocks.upcoming_meetings.upcoming_meetings;Veranstaltungen

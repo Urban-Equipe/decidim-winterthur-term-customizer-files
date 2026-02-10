@@ -1,0 +1,35 @@
+id;locale;key;value
+86080;de;activemodel.attributes.participatory_process.target;Wer nimmt teil?
+86081;de;activemodel.attributes.participatory_process_group.target;Wer nimmt teil
+86082;de;activemodel.attributes.assembly.target;Wer nimmt teil?
+86083;de;decidim.participatory_process_groups.content_blocks.extra_data.target;Wer nimmt teil?
+86084;de;decidim.participatory_processes.participatory_processes.description.target;Wer nimmt teil?
+86085;de;decidim.assemblies.assemblies.description.target;Wer nimmt teil
+86086;de;activemodel.attributes.participatory_process_group.developer_group;Kontakt
+86087;de;decidim.participatory_processes.participatory_processes.description.developer_group;Kontakt
+86088;de;decidim.assemblies.assemblies.description.developer_group;Kontakt
+86072;de;activemodel.attributes.participatory_process.developer_group;Kontakt
+86073;de;activemodel.attributes.assembly.developer_group;Kontakt
+86074;de;activemodel.attributes.participatory_process.participatory_scope;Was wird entschieden?
+86075;de;activemodel.attributes.participatory_process_group.participatory_scope;Was wird entschieden
+86076;de;activemodel.attributes.assembly.participatory_scope;Was wird entschieden?
+86077;de;decidim.participatory_process_groups.content_blocks.extra_data.participatory_scope;Was wird entschieden?
+86078;de;decidim.participatory_processes.participatory_processes.description.participatory_scope;Was wird entschieden?
+86079;de;decidim.assemblies.assemblies.description.participatory_scope;Was wird entschieden
+86089;de;activemodel.attributes.participatory_process.participatory_structure;Wie wird es entschieden?
+86090;de;activemodel.attributes.participatory_process_group.participatory_structure;Wie wird es entschieden
+86091;de;activemodel.attributes.assembly.participatory_structure;Wie wird es entschieden?
+86092;de;decidim.participatory_process_groups.content_blocks.extra_data.participatory_structure;Wie wird es entschieden?
+86093;de;decidim.participatory_processes.participatory_processes.description.participatory_structure;Wie wird es entschieden?
+86094;de;decidim.assemblies.assemblies.description.participatory_structure;Wie wird es entschieden
+86095;de;decidim.participatory_processes.participatory_processes.description.local_area;Organisation
+86096;de;decidim.assemblies.assemblies.description.local_area;Organisation
+86097;de;activemodel.attributes.participatory_process.meta_scope;Projektleitung
+86098;de;activemodel.attributes.assembly.meta_scope;Projektleitung
+86099;de;activemodel.attributes.participatory_process.local_area;Organisation
+86100;de;activemodel.attributes.participatory_process_group.local_area;Organisation
+86101;de;activemodel.attributes.assembly.local_area;Organisation
+86356;de;activemodel.attributes.static_page.topic_id;Projektleitung
+86357;de;activemodel.attributes.initiative.decidim_scope_id;Projektleitung
+86359;de;activemodel.attributes.participatory_process.scope_id;Projektleitung
+86365;de;decidim.participatory_processes.participatory_processes.description.meta_scope;Projektleitung

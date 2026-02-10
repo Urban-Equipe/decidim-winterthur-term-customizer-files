@@ -1,0 +1,17 @@
+id;locale;key;value
+84011;de;time.pm;Uhr
+84012;de;decidim.components.comments.blocked_comments_warning;Derzeit ist die Kommentarerfassung deaktiviert.
+84013;de;decidim.meetings.actions.invalid_destroy.proposals_count.one;Die Veranstaltung kann nicht gelöscht werden, da %{count} Vorschlag mit dieser verbunden ist:
+84014;de;decidim.meetings.actions.invalid_destroy.proposals_count.other;Die Veranstaltung kann nicht gelöscht werden, da %{count} Vorschläge mit dieser verbunden sind:
+84015;de;decidim.meetings.meetings.create.invalid;Beim Erstellen dieser Veranstaltung ist ein Problem aufgetreten.
+84016;de;decidim.meetings.meetings.create.success;Sie haben die Veranstaltung erfolgreich erstellt.
+84017;de;decidim.meetings.meetings.edit.title;Veranstaltung bearbeiten
+84018;de;decidim.meetings.meetings.form.create_as;Veranstaltung erstellen als
+84019;de;decidim.participatory_spaces.highlighted_meetings.see_all;Alle anzeigen
+84020;de;decidim.searches.filters.jump_to;Menü
+84021;de;time.am;Uhr
+84022;de;time.formats.default;%a, %d. %b %Y %H:%M:%S
+84023;de;time.formats.tooltip;%d-%m-%Y %H:%M
+86466;de;decidim.proposals.proposals.compare.no_similars_found;Es wurden keine ähnlichen Vorschläge gefunden.
+86468;de;decidim.components.comment.alignment.against;Dagegen
+86464;de;decidim.proposals.proposals.filters.activity;Typ

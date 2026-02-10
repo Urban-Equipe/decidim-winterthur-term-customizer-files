@@ -1,0 +1,102 @@
+id;locale;key;value
+86427;de;decidim.reporting_proposals.admin.notification_answer_proposal_mailer.notify_proposal_author.email_body;"Der Status deiner Schwammstadt-Idee wurde aktualisiert.
+Aktualisierung anzeigen:<br>
+<a href=%{answer_url} target=""_blank"">%{proposal_title}</a>
+"
+86428;de;decidim.reporting_proposals.admin.notification_answer_proposal_mailer.notify_proposal_author.subject;Schwammstadt-Idee wurde aktualisiert
+86429;de;decidim.reporting_proposals.notification_publish_proposal_mailer.notify_proposal_author.email_body;"Deine Idee wurde veröffentlicht.
+Du kannst sie hier ansehen <a href=%{answer_url} target=""_blank"">%{proposal_title}</a>
+"
+86430;de;decidim.reporting_proposals.notification_publish_proposal_mailer.notify_proposal_author.subject;Idee veröffentlicht
+86431;de;decidim.meetings.admin.meetings.services.services;Dienstleistungen (nicht ausfüllen)
+86432;de;decidim.admin.menu.assemblies_submenu.private_users;Zugriff
+86433;de;decidim.admin.menu.participatory_processes_submenu.private_users;Zugriff
+86434;de;decidim.admin.actions.permissions;Rollen
+86435;de;decidim.admin.participatory_space_private_users_csv_imports.new.destroy.button;Alle Personen mit Zugriff auswählen
+86436;de;decidim.admin.participatory_space_private_users_csv_imports.new.destroy.confirm;Sind Sie sicher, dass Sie den Zugriff für alle Personen entfernen möchten? Diese Aktion kann nicht rückgängig gemacht werden. Sie werden sie nicht wiederherstellen können.
+86437;de;decidim.admin.participatory_space_private_users_csv_imports.new.destroy.empty;Sie haben keine Personen mit Zugriff.
+86438;de;decidim.admin.participatory_space_private_users_csv_imports.new.destroy.explanation;Sie haben %{count} Personen mit Zugriff.
+86439;de;decidim.admin.participatory_space_private_users_csv_imports.new.destroy.title;Alle Personen mit Zugriff entfernen
+86440;de;decidim.admin.attachments_privacy_warning.message;Seien Sie vorsichtig, wenn Sie mit Anhängen in einem geschlossenen Bereich arbeiten. Jeder Teilnehmer kann dieses Dokument mit anderen teilen.
+86441;de;decidim.admin.models.participatory_space_private_user.name;Personen mit Zugriff
+86442;de;decidim.admin.participatory_space_private_users.create.error;Beim Hinzufügen des Zugriffs zu diesem Bereich ist ein Fehler aufgetreten.
+86443;de;decidim.admin.participatory_space_private_users.create.success;Zugriff erfolgreich erstellt.
+86444;de;decidim.admin.participatory_space_private_users.destroy.error;Beim Löschen des Zugriffs für diesen Bereich ist ein Fehler aufgetreten.
+86445;de;decidim.admin.participatory_space_private_users.destroy.success;Zugriff wurde erfolgreich gelöscht.
+86446;de;decidim.admin.participatory_space_private_users.index.title;Personen mit Zugriff
+86447;de;decidim.admin.menu.authorization_workflows;Rollen
+86448;de;decidim.admin.actions.participatory_space_private_user.new;Neuer Zugriff erstellen
+86449;de;devise.mailer.invitation_instructions.invited_you_as_private_user;%{invited_by} hat Ihnen einen Zugriff auf %{application} gestattet.
+86450;de;devise.mailer.invitation_instructions.someone_invited_you_as_private_user;Jemand hat Ihnen Zugriff zu einem Bereich auf %{application} gegeben.
+86451;de;devise.mailer.invite_private_user.subject;Sie haben Zugriff zu einem Bereich auf %{organization} erhalten
+86452;de;decidim.proposals.proposals.show.estimated_cost;Einschätzung Eigentumsverhältnisse
+86453;de;number.currency.format.strip_insignificant_zeros;true
+86454;de;number.currency.format.format;EGID: %n
+86455;de;number.currency.format.significant;false
+86456;de;decidim.proposals.proposals.edit.add_documents;Bilder/Dokumente hinzufügen
+86457;de;decidim.proposals.proposals.edit.title;Idee bearbeiten
+86458;de;decidim.proposals.proposals.edit.send;Abschicken
+86459;de;decidim.proposals.proposals.edit.attachment_legend;(Optional) Fügen Sie einen Anhang hinzu
+86374;de;decidim.proposals.models.proposal.fields.title;Kurzbeschrieb
+86460;de;decidim.proposals.proposals.preview.title;Idee veröffentlichen
+86461;de;decidim.proposals.proposals.wizard_steps.step_2;Idee veröffentlichen
+86463;de;decidim.proposals.proposals.preview.modify;Idee anpassen
+86467;de;decidim.proposals.proposals.compare.no_similars_found;Es wurden keine ähnlichen Ideen in diesem Gebiet gefunden.
+86462;de;activemodel.attributes.proposal.title;Kurzbeschrieb
+86465;de;decidim.proposals.proposals.proposals.empty;Es gibt noch keine eingereichten Ideen.
+86370;de;number.currency.format.unit;€
+86371;de;number.currency.format.separator; -
+86372;de;number.currency.format.delimiter;"&nbsp;"
+86373;de;decidim.proposals.admin.proposal_notes.title;Vorabklärungen & Anforderungen
+86375;de;decidim.proposals.proposals.wizard_steps.step_1;Idee erfassen
+86376;de;decidim.proposals.proposals.wizard_steps.step_4;Idee einreichen
+86377;de;decidim.proposals.proposals.wizard_steps.title;Erfassungsschritte
+86378;de;decidim.proposals.proposals.wizard_aside.info;Danke für die Erfassung!
+86379;de;decidim.proposals.proposals.new.title;Idee erfassen
+86380;de;activemodel.attributes.proposal.user_group_id;Idee erfassen als
+86381;de;activemodel.attributes.proposal_answer.execution_period;Allfällige Anforderungen an die Umsetzung von Seiten der Eigentümer (optional)
+86382;de;decidim.admin.filters.proposals.state_eq.values.evaluating;Wird bearbeitet
+86383;de;decidim.admin.filters.proposals.state_eq.values.rejected;Nicht realisierbar
+86384;de;decidim.admin.filters.state_eq.values.rejected;Nicht realisierbar
+86385;de;decidim.admin.filters.suggestions.state_eq.values.rejected;Nicht realisierbar
+86386;de;decidim.admin.filters.suggestions.state_eq.values.accepted;Realisiert
+86387;de;decidim.admin.filters.proposals.state_eq.values.accepted;Realisiert
+86388;de;activemodel.attributes.proposal_answer.cost_report;Priorisierung (hoch, mittel, gering) (optional)
+86389;de;decidim.proposals.admin.proposal_answers.form.accepted;Realisiert
+86390;de;activemodel.attributes.proposal_answer.cost;Parzellennummer/EGID
+86391;de;decidim.admin.filters.suggestions.state_eq.values.evaluating;Wird bearbeitet
+86392;de;decidim.participatory_documents.suggestions.answers.evaluating;Wird bearbeitet
+86393;de;decidim.proposals.admin.proposal_answers.form.evaluating;Wird bearbeitet
+86394;de;decidim.proposals.answers.evaluating;Wird bearbeitet
+86395;de;decidim.proposals.application_helper.filter_state_values.evaluating;Wird bearbeitet
+86396;de;decidim.proposals.proposals.show.withdraw_btn_hint;Sie können diese Idee zurückziehen, wenn Sie es sich anders überlegen, solange Sie keine Unterstützung erhalten haben. Die Idee wird nicht gelöscht, er erscheint in der Liste der zurückgezogenen Ideen.
+86397;de;decidim.proposals.proposals.show.withdraw_confirmation_html;Sind Sie sicher, dass Sie diese Idee zurückziehen möchten?<br><br><strong>Diese Aktion kann nicht abgebrochen werden!</strong>
+86398;de;decidim.proposals.proposals.show.withdraw_proposal;Idee zurückziehen
+86399;de;decidim.components.awesome_map.settings.step.show_evaluating;In Bearbeitung befindliche Vorschläge anzeigen
+86400;de;decidim.proposals.proposals.show.proposal_in_evaluation_reason;Diese Idee wird bearbeitet
+86401;de;activemodel.attributes.proposal_answer.answer;Begründungen & Angaben (werden veröffentlicht)
+86402;de;decidim.events.amendments.amendment_accepted.affected_user.notification_title;"Die <a href=""%{emendation_path}"">Änderung</a> von <a href=""%{emendation_author_path}"">%{emendation_author_nickname}</a> für <a href=""%{amendable_path}"">%{amendable_title}</a> wurde angenommen."
+86403;de;decidim.events.proposals.collaborative_draft_access_accepted.notification_title;"<a href=""%{requester_path}"">%{requester_name} %{requester_nickname}</a> wurde zur Mitwirkung am kollaborativen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> <strong>angenommen</strong>."
+86404;de;decidim.events.proposals.collaborative_draft_access_requester_accepted.email_subject;Sie wurden als Mitwirkender von %{resource_title} angenommen.
+86405;de;decidim.events.proposals.proposal_accepted.affected_user.email_intro;"Ihr Vorschlag ""%{resource_title}"" wurde angenommen. Sie können die Antwort auf dieser Seite lesen:"
+86406;de;activemodel.models.decidim/proposals/accepted_proposal_event;Idee realisiert
+86407;de;decidim.components.awesome_map.settings.step.show_accepted;Realisierte Ideen anzeigen
+86408;de;decidim.events.proposals.proposal_accepted.affected_user.email_subject;Ihre Idee wurde realisiert
+86409;de;decidim.proposals.admin.proposal_answers.form.rejected;Nicht realisierbar
+86410;de;decidim.proposals.admin.proposal_answers.form.not_answered;Unbeantwortet
+86411;de;decidim.proposals.application_helper.filter_state_values.not_answered;Unbeantwortet
+86412;de;decidim.proposals.application_helper.filter_state_values.accepted;Realisiert
+86413;de;decidim.proposals.application_helper.filter_state_values.rejected;Nicht realisierbar
+86414;de;decidim.proposals.proposals.wizard_aside.back_from_step_1;Zur Ideensammlung
+86415;de;decidim.proposals.admin.proposal_answers.form.title;Erste Abklärungen zur Idee «%{title}»
+86416;de;decidim.proposals.proposals.wizard_aside.back_from_step_2;Zur Ideensammlung
+86417;de;decidim.proposals.proposals.count.proposals_count.one;%{count} Idee
+86418;de;decidim.proposals.proposals.count.proposals_count.other;%{count} Ideen
+86419;de;decidim.proposals.actions.new;Idee erfassen
+86420;de;decidim.proposals.proposals.index.see_all_withdrawn;Zurückgezogene Ideen anzeigen
+86421;de;decidim.proposals.proposals.index.new_proposal;Idee erfassen
+86422;de;decidim.proposals.proposals.orders.label;Ideen sortieren nach:
+86423;de;decidim.proposals.proposals.filters.my_proposals;Meine Ideen
+86424;de;decidim.proposals.actions.show;Idee anzeigen
+86425;de;decidim.proposals.proposals.index.view_proposal;Idee anzeigen
+86426;de;decidim.proposals.proposals.proposal.view_proposal;Idee anzeigen

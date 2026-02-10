@@ -1,0 +1,803 @@
+id;locale;key;value
+83215;de;decidim.scopes.picker.change;Ausgewähltes Thema ändern
+83216;de;decidim.scopes.picker.currently_selected;Aktuell ausgewähltes Thema
+83217;de;decidim.scopes.prompt;Wählen Sie ein Thema aus
+83218;de;activemodel.attributes.result.decidim_scope_id;Thema
+83219;de;decidim.accountability.import_mailer.import.success;Ergebnisse wurden erfolgreich importiert. Sie könne die Ergebnisse über die Administrationsoberfläche aufrufen.
+83220;de;decidim.accountability.last_activity.new_result_at_html;<span>Neues Ergebnis bei %{link}</span>
+83221;de;decidim.accountability.results.filters.scopes;Themen
+83222;de;decidim.accountability.results.show.stats.meetings;Veranstaltungen
+83223;de;decidim.components.accountability.settings.global.scopes_enabled;Themen aktiviert
+83224;de;decidim.events.accountability.proposal_linked.email_outro;"Diese Nachricht wurde automatisch versendet.Sie haben diese Benachrichtigung erhalten, weil Sie""%{proposal_title}"" folgen. <br><br>Falls Sie nicht mehr per Mail benachrichtigt werden möchten? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83225;de;decidim.events.accountability.result_progress_updated.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie ""%{proposal_title}"" folgen und dieser Vorschlag in das Ergebnis ""%{resource_title}"" aufgenommen wurde. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83226;de;activemodel.attributes.area.area_type;Gebietstyp
+83227;de;activemodel.attributes.organization.user_groups_enabled;Gruppen aktivieren
+83228;de;activemodel.attributes.scope.scope_type;Themenklassen
+83229;de;activemodel.attributes.scope.scope_type_id;Themenklassen
+83230;de;activemodel.attributes.settings.scope_id;Thema
+83231;de;decidim.admin.actions.new;%{name} erstellen
+83232;de;decidim.admin.actions.user.new;Neue:r Benutzer:in
+83233;de;decidim.admin.admin_terms_of_use.accept.success;Wunderbar! Sie haben die Admin-Nutzungsbedingungen akzeptiert.
+83234;de;decidim.admin.admin_terms_of_use.actions.are_you_sure;Sind Sie sicher, dass Sie die Nutzungsbedingungen ablehnen möchten?
+83235;de;decidim.scopes.scopes;Themen
+83236;de;decidim.admin.admin_terms_of_use.required_review.callout;Bitte nehmen Sie sich einen Moment Zeit, um sich die Nutzungsbedingungen anzusehen. Ansonsten können Sie die Plattform nicht administrieren.
+83237;de;decidim.admin.area_types.create.error;Beim Erstellen eines neuen Gebietstyps ist ein Fehler aufgetreten.
+83238;de;decidim.admin.area_types.create.success;Gebietstyp wurde erfolgreich erstellt.
+83239;de;decidim.admin.area_types.destroy.success;Der Gebietstyp wurde erfolgreich zerstört
+83240;de;decidim.admin.area_types.edit.title;Gebietstyp bearbeiten
+83241;de;decidim.admin.area_types.new.create;Gebietstyp erstellen
+83242;de;decidim.admin.area_types.new.title;Neuer Gebietstyp
+83243;de;decidim.admin.area_types.update.error;Beim Aktualisieren dieses Gebietstyps ist ein Fehler aufgetreten.
+83244;de;decidim.admin.area_types.update.success;Gebietstyp wurde erfolgreich aktualisiert
+83245;de;decidim.admin.areas.create.error;Beim Erstellen des neuen Gebiets ist ein Fehler aufgetreten.
+83246;de;decidim.admin.areas.create.success;Gebiet wurde erfolgreich erstellt.
+83247;de;decidim.admin.areas.destroy.has_spaces;Dieses Gebiet wird noch verwendet. Passen Sie zunächst die Mitwirkungsprozesse / Organisationen an, bevor Sie dieses Gebiet löschen können.
+83248;de;decidim.admin.areas.destroy.success;Gebiet wurde erfolgreich gelöscht
+83249;de;decidim.admin.areas.edit.title;Gebiet bearbeiten
+83250;de;decidim.admin.areas.new.create;Gebiet erstellen
+83251;de;decidim.admin.areas.no_areas;Keine Gebiete
+83252;de;decidim.admin.areas.update.error;Beim Aktualisieren dieses Gebiets ist ein Fehler aufgetreten.
+83253;de;decidim.admin.areas.update.success;Gebiet wurde erfolgreich aktualisiert
+83254;de;decidim.admin.filters.private_space_eq.label;Sichtbarkeit
+83255;de;decidim.admin.menu.area_types;Gebietstypen
+83256;de;decidim.admin.menu.areas;Gebiete
+83257;de;decidim.admin.menu.scope_types;Themenklassen
+83258;de;decidim.admin.menu.scopes;Themen
+83259;de;decidim.admin.menu.user_groups;Gruppen
+83260;de;decidim.admin.models.area.fields.area_type;Gebietstyp
+83261;de;decidim.admin.models.attachment.name;Anhang
+83262;de;decidim.admin.models.participatory_space_private_user.name;Private Teilnehmende
+83263;de;decidim.admin.models.scope.fields.scope_type;Themenklasse
+83264;de;decidim.admin.models.share_token.fields.created_at;Erstellungsdatum
+83265;de;decidim.admin.models.share_token.fields.expires_at;Ablaufdatum
+83266;de;decidim.admin.models.share_token.fields.token;Freigabe-Token
+83267;de;decidim.admin.newsletters.index.no_scopes;Kein Thema
+83268;de;decidim.admin.participatory_space_private_users.index.title;Private Teilnehmende
+83269;de;decidim.admin.participatory_space_private_users.new.title;Private Teilnehmende hinzufügen
+83270;de;decidim.admin.resource_permissions.edit.submit;Absenden
+83271;de;decidim.admin.scope_types.create.success;Der Thementyp wurde erfolgreich erstellt.
+83272;de;decidim.admin.scope_types.new.create;Thementyp erstellen
+83273;de;decidim.admin.scope_types.new.title;Neues Thema
+83274;de;decidim.admin.scopes.create.error;Beim Erstellen des neuen Themas ist ein Fehler aufgetreten.
+83275;de;decidim.admin.scopes.create.success;Thema erfolgreich erstellt
+83276;de;decidim.admin.scopes.edit.title;Thema bearbeiten
+83277;de;decidim.admin.scopes.new.create;Thema erstellen
+83278;de;decidim.admin.scopes.new.title;Neues Thema
+83279;de;decidim.admin.scopes.no_scopes;Keine Themen auf dieser Ebene.
+83280;de;decidim.admin.scopes.update.error;Beim Aktualisieren dieses Themas ist ein Fehler aufgetreten.
+83281;de;decidim.admin.scopes.update.success;Thema wurde erfolgreich aktualisiert
+83282;de;decidim.admin.share_tokens.actions.confirm_destroy;Sind Sie sicher, dass Sie diese Linkfreigabe löschen wollen?
+83283;de;decidim.admin.share_tokens.destroy.error;Beim Löschen der Linkfreigabe ist ein Fehler aufgetreten.
+83284;de;decidim.admin.share_tokens.destroy.success;Linkfreigabe wurde erfolgreich gelöscht.
+83285;de;decidim.admin.share_tokens.share_tokens.empty;"Es gibt keine aktive Linkfreigabe. Wählen Sie im Komponentenmenü die entsprechende Komponente und drücken Sie auf ""Teilen"" (Pfeil-Symbol). Die Komponente wird geöffnet und Sie können den Link aus der Browser-Adresszeile kopieren."
+83286;de;decidim.admin.share_tokens.share_tokens.help;Mit der Linkfreigabe können Sie einen geheimen Link erstellen, den Sie versenden können. Die Seite wird nicht veröffentlicht, sondern kann nur über den angegebenen Link angesehen werden. Die Linkfreigabe wird jeweils für 24 Stunden aktiviert, danach muss ein neuer Link erstellt werden.
+83287;de;decidim.admin.share_tokens.share_tokens.title;Linkfreigabe
+83288;de;decidim.admin.static_pages.form.slug_help;Bitte nur den Pfad ohne Domain angeben  (also alles nach https://cokreation.winterthur.ch/). Ihr Pfad wird folgendermassen an die Domain angehängt: %{url}
+83289;de;decidim.admin.titles.area_types;Gebietstypen
+83290;de;decidim.admin.titles.areas;Gebiete
+83291;de;decidim.admin.titles.scope_types;Thementypen
+83292;de;decidim.admin.titles.scopes;Themen
+83293;de;decidim.admin.titles.statistics;Kennzahlen
+83294;de;decidim.admin.titles.user_groups;Gruppen
+83295;de;decidim.admin.user_group.csv_verify.success;CSV-Datei wurde erfolgreich hochgeladen. Wir überprüfen, ob die Gruppen den Kriterien entsprechen. Das kann eine Weile dauern.
+83296;de;decidim.admin.user_group.reject.invalid;Beim Ablehnen dieser Gruppe ist ein Fehler aufgetreten.
+83297;de;decidim.admin.user_group.reject.success;Gruppe wurde erfolgreich abgelehnt
+83298;de;decidim.admin.user_group.verify.invalid;Beim Überprüfen dieser Gruppe ist ein Fehler aufgetreten.
+83299;de;decidim.admin.user_group.verify.success;Gruppe erfolgreich verifiziert
+83300;de;decidim.admin.user_groups_csv_verifications.new.explanation;Laden Sie eine CSV-Datei hoch. In der ersten Spalte der Datei müssen die offiziellen E-Mails der Gruppen in Ihrer Organisation enthalten sein, ohne Kopfzeilen. Nur Gruppen, die ihre E-Mail bestätigt haben und deren E-Mail in der CSV-Datei enthalten ist, werden überprüft.
+83301;de;decidim.admin.users_statistics.users_count.admins;Administrator:innen
+83302;de;decidim.admin.users_statistics.users_count.last_day;Gestern
+83303;de;decidim.admin.users_statistics.users_count.no_users_count_statistics_yet;Es gibt noch keine Kennzahlen
+83304;de;decidim.admin.users_statistics.users_count.participants;Mitwirkende
+83305;de;activemodel.attributes.assembly.area_id;Gebiet
+83306;de;activemodel.attributes.assembly.assembly_type;Organisationstyp
+83307;de;activemodel.attributes.assembly.assembly_type_other;Sonstiger Organisationstyp
+83308;de;activemodel.attributes.assembly.decidim_area_id;Gebiet
+83309;de;activemodel.attributes.assembly.decidim_assemblies_type_id;Organisationstyp
+83311;de;activemodel.attributes.assembly.parent_id;Hauptorganisation
+83313;de;activemodel.attributes.assembly.scopes_enabled;Themen aktiviert
+83314;de;activemodel.attributes.assembly.show_statistics;Kennzahlen anzeigen
+83315;de;decidim.admin.actions.new_assembly;Neue Organisation
+83316;de;decidim.admin.actions.new_assembly_type;Neuer Organisationstyp
+83317;de;decidim.admin.assemblies.create.error;Beim Erstellen einer neuen Organisation ist ein Fehler aufgetreten.
+83318;de;decidim.admin.assemblies.create.success;Die Organisation wurde erfolgreich erstellt.
+83319;de;decidim.admin.assemblies.new.title;Neue Organisation
+83320;de;decidim.admin.assemblies.update.error;Beim Aktualisieren dieser Organisation ist ein Fehler aufgetreten.
+83321;de;decidim.admin.assemblies.update.success;Die Organisation wurde erfolgreich aktualisiert.
+83322;de;decidim.admin.assemblies_copies.create.error;Beim Duplizieren dieser Organisation ist ein Fehler aufgetreten.
+83323;de;decidim.admin.assemblies_copies.create.success;Die Organisation wurde erfolgreich dupliziert.
+83324;de;decidim.admin.assemblies_types.create.error;Beim Erstellen eines neuen Organisationstyps ist ein Fehler aufgetreten.
+83325;de;decidim.admin.assemblies_types.create.success;Organisationstyp wurde erfolgreich erstellt.
+83326;de;decidim.admin.assemblies_types.destroy.success;Organisationstyp wurde erfolgreich gelöscht.
+83327;de;decidim.admin.assemblies_types.new.title;Neuer Organisationstyp
+83328;de;decidim.admin.assemblies_types.update.error;Beim Aktualisieren dieses Organisationstyps ist ein Fehler aufgetreten.
+83329;de;decidim.admin.assemblies_types.update.success;Organisationstyp wurde erfolgreich aktualisiert.
+83330;de;decidim.admin.assembly_imports.create.error;Beim Importieren dieser Organisation ist ein Fehler aufgetreten.
+83331;de;decidim.admin.assembly_imports.create.success;Organisation wurde erfolgreich importiert.
+83332;de;decidim.admin.assembly_imports.new.title;Organisation importieren
+83333;de;decidim.admin.assembly_members.create.error;Beim Hinzufügen eines Mitglieds zu dieser Organisation ist ein Fehler aufgetreten.
+83334;de;decidim.admin.assembly_members.create.success;Mitglied wurde dieser Organisation erfolgreich hinzugefügt.
+83335;de;decidim.admin.assembly_members.destroy.success;Mitglied wurde erfolgreich aus dieser Organisation entfernt.
+83336;de;decidim.admin.assembly_members.edit.title;Aktualisieren Sie die Organisationsmitglieder.
+83337;de;decidim.admin.assembly_members.new.title;Neues Organisationsmitglied.
+83338;de;decidim.admin.assembly_members.update.error;Beim Aktualisieren des Organisationsmitglieds ist ein Fehler aufgetreten.
+83339;de;decidim.admin.assembly_members.update.success;Mitglied dieser Organisation erfolgreich aktualisiert.
+83340;de;decidim.admin.assembly_publications.create.error;Beim Veröffentlichen dieser Organisation ist ein Fehler aufgetreten.
+83341;de;decidim.admin.assembly_publications.create.success;Organisation erfolgreich veröffentlicht.
+83342;de;decidim.admin.assembly_user_roles.create.success;Der:die Administrator:in wurde dieser Organisation erfolgreich hinzugefügt.
+83343;de;decidim.admin.assembly_user_roles.index.assembly_admins_title;Organisationsadmins
+83344;de;decidim.admin.assembly_user_roles.new.title;Neuer Organisationsadmin
+83345;de;decidim.admin.menu.assemblies;Organisationen
+83346;de;decidim.admin.menu.assemblies_submenu.assembly_admins;Organisationsadmins
+83347;de;decidim.admin.menu.assemblies_types;Organisationstypen
+83348;de;decidim.admin.models.assembly.fields.private;Sichtbarkeit
+83349;de;decidim.admin.models.assembly.name;Organisation
+83350;de;decidim.admin.models.assembly_user_role.name;Berechtigungen
+83351;de;decidim.admin.titles.assemblies;Organisationen
+83352;de;decidim.admin.titles.assemblies_types;Organisationstypen
+83353;de;decidim.admin_log.assembly.create;%{user_name} hat die Organisation %{resource_name} erstellt
+83354;de;decidim.admin_log.assembly.publish;%{user_name} hat die Organisation %{resource_name} veröffentlicht
+83355;de;decidim.admin_log.assembly.unpublish;"%{user_name} hat die Organisation %{resource_name} auf ""unveröffentlicht"" gesetzt"
+83356;de;decidim.admin_log.assembly.update;%{user_name} hat die Organisation %{resource_name} aktualisiert
+83357;de;decidim.admin_log.assembly_member.create;%{user_name} hat das Mitglied %{resource_name} in der Organisation %{space_name} erstellt
+83358;de;decidim.admin_log.assembly_member.delete;%{user_name} hat das Mitglied %{resource_name} aus der Organisation %{space_name} entfernt
+83359;de;decidim.admin_log.assembly_member.update;%{user_name} hat das Mitglied %{resource_name} in der Organisation %{space_name} aktualisiert
+83360;de;decidim.admin_log.assembly_setting.update;%{user_name} hat die Organisationseinstellungen aktualisiert
+83361;de;decidim.admin_log.assembly_type.create;%{user_name} hat den Organisationstyp %{resource_name} erstellt
+83362;de;decidim.admin_log.assembly_type.delete;%{user_name} hat den Organisationstyp %{resource_name} entfernt
+83363;de;decidim.admin_log.assembly_type.publish;%{user_name} hat den Organisationstyp %{resource_name} veröffentlicht
+83364;de;decidim.admin_log.assembly_type.unpublish;"%{user_name} hat den Organisationstyp %{resource_name} auf ""unveröffentlicht"" gesetzt"
+83365;de;decidim.admin_log.assembly_type.update;%{user_name} hat den Organisationstyp %{resource_name} aktualisiert
+83366;de;decidim.admin_log.assembly_user_role.create;%{user_name} hat %{resource_name} zu der Organisation %{space_name} eingeladen
+83367;de;decidim.admin_log.assembly_user_role.delete;%{user_name} hat %{resource_name} aus der Organisation %{space_name} entfernt
+83368;de;decidim.admin_log.assembly_user_role.update;%{user_name} hat die Rolle von %{resource_name} in der Organisation %{space_name} geändert
+83369;de;decidim.assemblies.admin.assemblies.form.select_an_area;Wählen Sie ein Gebiet
+83370;de;decidim.assemblies.admin.assemblies.form.select_an_assembly_type;Wählen Sie einen Organisationstyp
+83371;de;decidim.assemblies.admin.assemblies_settings.form.title;Einstellungen für Organisationen
+83372;de;decidim.assemblies.admin.assembly_imports.form.slug_help;URL-Slugs werden zum Generieren der URLs verwendet, die auf diese Organisation verweisen. Akzeptiert nur Buchstaben, Zahlen und Bindestriche und muss mit einem Buchstaben beginnen. Beispiel: %{url}
+83373;de;decidim.assemblies.content_blocks.highlighted_assemblies.name;Hervorgehobene Organisationen
+83374;de;decidim.assemblies.filter.help;Organisationstyp:
+83375;de;decidim.assemblies.index.title;Organisationen
+83376;de;decidim.assemblies.last_activity.new_assembly;Neue Organisation
+83377;de;decidim.assemblies.pages.home.highlighted_assemblies.active_assemblies;Aktive Organisationen
+83378;de;decidim.assemblies.pages.home.highlighted_assemblies.assemblies_button_title;Verknüpfung zu der Organisationsseite mit einem Überblick aller Organisationen
+83379;de;decidim.assemblies.pages.home.highlighted_assemblies.see_all_assemblies;Alle Organisationen anzeigen
+83380;de;decidim.assemblies.show.area;Gebiet
+83381;de;decidim.assemblies.show.assembly_type;Organisationstyp
+83382;de;decidim.assemblies.show.children;Organisationen
+83383;de;decidim.assemblies.show.private_space;Dies ist eine private Organisation
+83384;de;decidim.assemblies.show.scope;Thema
+83385;de;decidim.assemblies.show.social_networks_title;Diese Organisation aufteilen
+83386;de;decidim.events.assemblies.create_assembly_member.email_intro;"Ein:e Administrator:in der Organisation <a href=""%{resource_url}"">%{resource_name}</a> hat Sie als Mitglied eingeladen."
+83387;de;decidim.events.assemblies.create_assembly_member.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie zu einer Organisation eingeladen wurden. Gehen Sie zur <a href=""%{resource_path}"">Organisationsseite</a>, um daran teilzunehmen!"
+83388;de;decidim.events.assemblies.create_assembly_member.email_subject;Sie wurden als Mitglied der Organisation %{resource_name} eingeladen!
+83389;de;decidim.events.assemblies.create_assembly_member.notification_title;"Sie wurden als Mitglied der Organisation <a href=""%{resource_path}"">%{resource_name}</a> registriert. Gehen Sie zur <a href=""%{resource_path}"">Organisationsseite</a>, um mitzuwirken!"
+83390;de;decidim.events.assembly.role_assigned.email_intro;"Sie wurden als %{role} für die Organisation ""%{resource_title}"" ausgewählt."
+83391;de;decidim.events.assembly.role_assigned.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie ein %{role} der Organisation ""%{resource_title}"" sind."
+83392;de;decidim.events.assembly.role_assigned.notification_title;"Sie wurden als %{role} für die Organisation <a href=""%{resource_url}"">%{resource_title}</a> ausgewählt."
+83393;de;decidim.help.participatory_spaces.assemblies.contextual;<p>Eine Versammlung ist eine Gruppe von Mitgliedern einer Organisation, die sich regelmässig treffen, um Entscheidungen über einen bestimmten Bereich ihrer Organisation zu treffen.</p> <p>Versammlungen halten Meetings ab. Einige sind privat und andere sind offen. Wenn sie offen sind, ist es möglich, an diesen Meetings teilzunehmen (z. B. Teilnahme, wenn die Kapazität es erlaubt, Punkte auf die Tagesordnung zu setzen oder Vorschläge und Entscheidungen dieses Organs kommentieren).</p> <p>Beispiele: Eine Generalversammlung (die einmal im Jahr zusammentritt, um die wichtigsten Aktionslinien der Organisation sowie ihre Exekutivorgane per Abstimmung festzulegen), ein Gleichstellungsbeirat (der alle zwei Monate zusammentritt, um Vorschläge zur Verbesserung der Geschlechterbeziehungen vorzulegen oder eine Evaluierungskommission, die sich jeden Monat zur Überwachung eines Prozesses trifft.</p>
+83394;de;decidim.events.comments.reply_created.email_outro;"Diese Nachricht wurde automatisch versendet. Bitte antworten Sie direkt auf der Plattform. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83395;de;decidim.events.comments.user_group_mentioned.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie ein Mitglied der Gruppe %{group_name} sind, die in %{resource_title} erwähnt wurde. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83396;de;decidim.help.participatory_spaces.assemblies.page;<p>Eine Versammlung ist eine Gruppe von Mitgliedern einer Organisation, die sich regelmässig treffen, um Entscheidungen über einen bestimmten Bereich ihrer Organisation zu treffen.</p> <p>Versammlungen halten Meetings ab. Einige sind privat und andere sind offen. Wenn sie offen sind, ist es möglich, an diesen Meetings teilzunehmen (z. B. Teilnahme, wenn die Kapazität es erlaubt, Punkte auf die Tagesordnung zu setzen oder Vorschläge und Entscheidungen dieses Organs kommentieren).</p> <p>Beispiele: Eine Generalversammlung (die einmal im Jahr zusammentritt, um die wichtigsten Aktionslinien der Organisation sowie ihre Exekutivorgane per Abstimmung festzulegen), ein Gleichstellungsbeirat (der alle zwei Monate zusammentritt, um Vorschläge zur Verbesserung der Geschlechterbeziehungen vorzulegen oder eine Evaluierungskommission, die sich jeden Monat zur Überwachung eines Prozesses trifft.</p>
+83397;de;decidim.help.participatory_spaces.assemblies.title;Was sind Organisationen?
+83398;de;decidim.log.value_types.assembly_presenter.not_found;Die Organisation wurde nicht in der Datenbank gefunden (ID: %{id})
+83399;de;decidim.log.value_types.assembly_type_presenter.not_found;Der Organisationstyp wurde nicht in der Datenbank gefunden (ID: %{id})
+83400;de;decidim.menu.assemblies;Organisationen
+83401;de;decidim.metrics.assemblies.description;Anzahl der erstellten Organisationen
+83402;de;decidim.metrics.assemblies.object;Organisationen
+83403;de;decidim.metrics.assemblies.title;Organisationen
+83404;de;decidim.participatory_processes.show.related_assemblies;Ähnliche Organisationen
+83405;de;layouts.decidim.assemblies.index.children;Organisationen:
+83406;de;layouts.decidim.assemblies.index.promoted_assemblies;Hervorgehobene Organisationen
+83407;de;layouts.decidim.assembly_navigation.assembly_menu_item;Die Organisation
+83408;de;decidim.events.blogs.post_created.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie""%{participatory_space_title}"" folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83409;de;activemodel.attributes.project.decidim_scope_id;Projektleitung
+83410;de;decidim.budgets.budgets_list.cancel_order.more_than_one;löschen Sie Ihre Stimme am %{name} und beginnen Sie neu
+83411;de;decidim.budgets.order_summary_mailer.order_summary.subject;Sie haben hier abgestummen: %{space_name}
+83412;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space;Sie haben für das Budget «%{budget_name}» von %{space_name} abgestimmt.
+83413;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space_with_scope;Sie haben für das Budget «%{budget_name}» von %{space_name} im Rahmen des Themas %{scope_name} (%{scope_type}) abgestimmt.
+83414;de;decidim.budgets.projects.budget_confirm.are_you_sure;Wenn Sie Ihre Meinung ändern, können Sie Ihre Stimme nachträglich ändern.
+83415;de;decidim.budgets.projects.filters.scope;Thema
+83416;de;decidim.budgets.projects.project.remove;Projekt %{resource_name} aus Ihrer Stimme entfernen
+83417;de;decidim.budgets.projects.project.you_voted;Sie haben für dieses gestimmt
+83418;de;decidim.budgets.projects.project_budget_button.added;Ausgewählt
+83419;de;decidim.budgets.projects.project_budget_button.added_descriptive;Projekt %{resource_name} wurde zu Ihrer Abstimmung hinzugefügt
+83420;de;decidim.components.budgets.settings.global.resources_permissions_enabled;Aktionsberechtigungen können für jede Veranstaltung festgelegt werden
+83421;de;decidim.components.budgets.settings.global.scopes_enabled;Themen aktiviert
+83422;de;decidim.events.budgets.budget_published.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie%{participatory_space_title} folgst. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83423;de;decidim.components.add_comment_form.form.body.placeholder;Was meinen Sie dazu?
+83424;de;decidim.components.comment.confirm_destroy;Sind Sie sicher, dass Sie diesen Kommentar löschen möchten?
+83425;de;decidim.components.comment.report.action;Beitrag melden
+83426;de;decidim.components.comments.single_comment_warning;"<a href=""%{url}"">Hier</a> können Sie alle Kommentare ansehen."
+83427;de;decidim.events.comments.comment_by_followed_user.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie%{author_name} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83428;de;decidim.events.comments.comment_by_followed_user_group.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie%{author_name} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83429;de;decidim.events.comments.comment_created.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie ""%{resource_title}"" oder der verfassenden Person folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83430;de;decidim.events.comments.comment_downvoted.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in des Vorschlags sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83431;de;decidim.events.comments.comment_upvoted.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in dieses Vorschlags sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83432;de;decidim.messaging.conversation_mailer.comanagers_new_message.greeting;Hallo, %{recipient}!
+83433;de;decidim.events.comments.user_mentioned.email_outro;"Diese Nachricht wurde automatisch versendet. Bitte antworten Sie direkt auf der Plattform. Sie haben diese Benachrichtigung erhalten, weil Sie in %{resource_title} erwähnt wurden. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83434;de;decidim.admin.menu.conferences_submenu.conference_speakers;Sprecher:in
+83435;de;decidim.admin.models.registration_type.name;Anmeldeart
+83436;de;decidim.conference_speakers.index.title;Sprecher:in
+83437;de;decidim.conferences.admin.invite_join_conference_mailer.invite.decline;Einladung zu «%{conference_title}» ablehnen
+83438;de;decidim.conferences.admin.send_conference_diploma_mailer.diploma.diploma_html;"Die Teilnahmebestätigung für die Konferenz <a href=""%{url}"">%{title}</a> ist angehängt."
+83439;de;decidim.conferences.admin.send_conference_diploma_mailer.diploma_user.certificate_of_attendance_description;Hiermit wird bestätigt, dass <strong>%{user}</strong> an den <strong>%{title}</strong> teilgenommen hat, die am <strong>%{location}</strong> am <strong>%{start} - %{end}</strong>abgehalten wurden
+83440;de;decidim.conferences.conference_program.program_meeting.speakers;Sprecher:in
+83441;de;decidim.conferences.conference_registration_mailer.confirmation.details_1;Sie sind als %{registration_type} zur Konferenz angemeldet. Ihre Eintrittskosten betragen %{price}. Sie können an folgenden Veranstaltungen teilnehmen:
+83442;de;decidim.conferences.conference_registration_mailer.pending_validation.details;Sie haben sich als %{registration_type} zu einem Eintrittspreis von %{price} angemeldet und können an den folgenden Events teilnehmen:
+83443;de;decidim.conferences.conference_registration_mailer.pending_validation.pending_html;"Ihre Anmeldung zu <a href=""%{url}"">«%{title}»</a> ist noch offen."
+83444;de;decidim.conferences.conference_speakers.index.speakers;Sprecher:in
+83445;de;layouts.decidim.conferences_nav.conference_speaker_menu_item;Sprecher:in
+83446;de;activemodel.attributes.account.delete_reason;Optional: Wieso möchten Sie Ihr Konto löschen
+83447;de;activemodel.attributes.user.nickname;Mein Pseudonym
+83448;de;decidim.account.delete.alert;Diese Aktion kann nicht rückgängig gemacht werden. Wenn Sie Ihr Konto löschen, können Sie sich mit diesem Konto nicht mehr anmelden und Sie müssen sich neu registrieren.
+83449;de;decidim.account.delete.confirm.question;Sind Sie sicher, dass Sie Ihr Konto löschen möchten?
+83450;de;decidim.account.delete.explanation;Optional: Gerne würden wir wissen, wieso Sie Ihr Konto löschen möchten.
+83451;de;decidim.admin_log.area.create;%{user_name} hat das Gebiet %{resource_name} erstellt
+83452;de;decidim.admin_log.area.delete;%{user_name} hat das Gebiet %{resource_name} gelöscht
+83453;de;decidim.admin_log.area.update;%{user_name} hat das Gebiet %{resource_name} aktualisiert
+83454;de;decidim.application.photos.related_photos;Bilder
+83455;de;decidim.authorization_handlers.dummy_authorization_handler.fields.allowed_scope_id;Erlaubtes Thema
+83456;de;decidim.authorization_handlers.dummy_authorization_handler.fields.scope_id;Thema
+83457;de;decidim.authorization_modals.content.unconfirmed.title;Bestätigen Sie Ihre E-Mail
+83458;de;decidim.block_user_mailer.notify.body_1;Ihr Konto wurde gesperrt.
+83459;de;decidim.block_user_mailer.notify.greetings;"Hallo <br/>%{organization_name}<br/><a href=""%{organization_url}"">(%{organization_url})</a>,"
+83460;de;decidim.block_user_mailer.notify.hello;Hallo,
+83461;de;decidim.components.dummy.settings.global.scopes_enabled;Themen aktiviert
+83462;de;decidim.components.dummy.settings.step.amendment_promotion_enabled;Vorschlagsänderungen hervorheben
+83463;de;decidim.components.dummy.settings.step.amendments_visibility;Sichtbarkeit der Vorschlagsänderungen
+83464;de;decidim.devise.omniauth_registrations.new.nickname_help;"Ihr Benutzername auf ""%{organization}"" darf keine Abstände, Umlaute oder Sonderzeichen aufweisen."
+83465;de;decidim.devise.omniauth_registrations.new.username_help;Öffentlich sichtbarer Name, der in Ihren Beiträgen angezeigt wird. Wenn Sie lieber anonym bleiben, können Sie auch einen Namen erfinden.
+83466;de;decidim.devise.registrations.new.already_have_an_account?;Sie haben bereits ein Konto?
+83467;de;decidim.devise.registrations.new.nickname_help;"Ihr Benutzername auf ""%{organization}"" darf keine Abstände, Umlaute oder Sonderzeichen aufweisen."
+83468;de;decidim.devise.registrations.new.username_help;Öffentlich sichtbarer Name, der in Ihren Beiträgen angezeigt wird. Wenn Sie lieber anonym bleiben, können Sie auch einen Namen erfinden.
+83469;de;decidim.devise.shared.newsletter_modal.notice;"<p>Guten Tag, sind Sie sicher, dass Sie keinen Newsletter erhalten möchten?<br>
+Für uns ist es sehr wichtig, dass wir Sie gelegentlich kontaktieren können, um Ihnen wichtige Ankündigungen mitzuteilen - zum Beispiel, wenn wir grosses mit Ihren Inputs vorhaben.</p>
+<p>Falls Sie dennoch keine weiteren Newsletter möchten, verstehen wir diese Entscheidung natürlich auch. So oder so können Sie diese Entscheidung jederzeit in Ihren Kontoeinstellungen unter ""Benachrichtigungen"" wieder anpassen.</p>
+<p>Danke fürs Lesen!</p>"
+83470;de;decidim.doorkeeper.authorizations.new.connect_your_account_html;Verbinden Sie Ihr Konto, indem Sie sich bei <strong>%{organization}</strong> anmelden
+83471;de;decidim.editor_images.drag_and_drop_help;Sie können Bilder per Drag & Drop hinzufügen.
+83472;de;decidim.events.amendments.amendment_accepted.affected_user.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in von %{amendable_title} sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83473;de;decidim.messaging.conversation_mailer.comanagers_new_message.intro;%{manager} hat Nachrichten in einer Unterhaltung im Namen von %{group} gesendet. Klicken Sie hier, um diese anzuzeigen:
+83474;de;decidim.events.amendments.amendment_accepted.follower.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie%{amendable_title} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83475;de;decidim.events.amendments.amendment_created.affected_user.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in von %{amendable_title} sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83476;de;decidim.events.amendments.amendment_created.follower.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie%{amendable_title} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83477;de;decidim.events.amendments.amendment_promoted.affected_user.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in von %{amendable_title} sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83478;de;decidim.events.amendments.amendment_promoted.follower.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie%{amendable_title} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83479;de;decidim.events.amendments.amendment_rejected.affected_user.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in von %{amendable_title} sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83480;de;decidim.events.amendments.amendment_rejected.follower.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie%{amendable_title} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83481;de;decidim.events.attachments.attachment_created.email_intro;Ein neues Dokument wurde zu %{resource_title} hinzugefügt. Sie können es hier ansehen:
+83482;de;decidim.events.attachments.attachment_created.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie%{resource_title} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83483;de;decidim.events.attachments.attachment_created.notification_title;"Ein <a href=""%{resource_path}"">neues Dokument</a> wurde zum Mitwirkungsprozess <a href=""%{attached_to_url}"">«%{resource_title}»</a> hinzugefügt"
+83484;de;decidim.events.components.component_published.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie %{participatory_space_title} folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83485;de;decidim.events.email_event.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie ""%{resource_title}"" folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83486;de;decidim.events.gamification.badge_earned.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie auf unserer Website aktiv waren. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83487;de;decidim.events.gamification.level_up.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie auf unserer Website aktiv waren. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83488;de;decidim.events.groups.demoted_membership.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie Mitglied dieser Gruppe sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83489;de;decidim.events.groups.demoted_membership.email_subject;Sie sind kein:e Administrator:in der Gruppe %{user_group_name} mehr!
+83490;de;decidim.events.groups.invited_to_group.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie zu einer Gruppe eingeladen wurden. Überprüfen Sie den Tab ""Gruppen"" in Ihrem Profil, um die Einladung zu akzeptieren. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83491;de;decidim.events.groups.join_request_accepted.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Ihre Beitrittsanfrage aktualisiert wurde. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83492;de;decidim.events.groups.join_request_created.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie die Gruppe %{user_group_name} verwalten können. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83493;de;decidim.events.groups.join_request_rejected.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Ihre Beitrittsanfrage aktualisiert wurde. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83494;de;decidim.events.groups.promoted_to_admin.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie Mitglied dieser Gruppe sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83495;de;decidim.events.groups.promoted_to_admin.email_subject;Sie sind jetzt Admin der Gruppe %{user_group_name}!
+83496;de;decidim.events.groups.removed_from_group.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie Mitglied dieser Gruppe waren. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83497;de;decidim.events.groups.removed_from_group.email_subject;Sie wurden aus der Gruppe %{user_group_name} entfernt! 
+83498;de;decidim.events.groups.user_group_created.email_intro;"Eine neue Gruppe mit dem Namen %{user_group_name} wurde erstellt. Sie können sie über das <a href=""%{groups_admin_url}"">Admin-Panel</a> verifizieren."
+83499;de;decidim.events.groups.user_group_created.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie Administrator:in der Plattform sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83500;de;decidim.events.groups.user_group_created.email_subject;Eine neue Gruppe wurde erstellt
+83501;de;decidim.events.groups.user_group_created.notification_title;"Die Gruppe %{user_group_name} wurde erstellt. Sie können sie über das <a href=""%{groups_admin_url}"">Admin-Panel</a> verifizieren"
+83502;de;decidim.events.groups.user_group_updated.email_intro;"Die Gruppe mit dem Namen %{user_group_name} hat ihr Profil aktualisiert, wodurch diese erneut verifiziert werden muss. Sie können sie über das <a href=""%{groups_admin_url}"">Admin-Panel</a> verifizieren"
+83503;de;decidim.events.groups.user_group_updated.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie  Administrator:in der Plattform sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83504;de;decidim.events.groups.user_group_updated.email_subject;Eine Gruppe hat ihr Profil aktualisiert
+83505;de;decidim.events.groups.user_group_updated.notification_title;"Die Gruppe %{user_group_name} hat ihr Profil aktualisiert, wodurch diese erneut verifiziert werden muss. Sie können sie über das <a href=""%{groups_admin_url}"">Admin-Panel</a> verifizieren"
+83506;de;decidim.events.reports.resource_hidden.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in des entfernten Inhalts sind.
+83507;de;decidim.events.resource_endorsed.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie %{endorser_nickname} folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link.
+83508;de;decidim.events.users.profile_updated.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie %{nickname} folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link.
+83509;de;decidim.export_mailer.export.ready;Das beigelegt Zip-File enthält Ihre Daten.
+83510;de;decidim.filters.linked_classes.meeting;Veranstaltungen
+83511;de;decidim.follows.create.error;Beim Folgen dieses Themas ist ein Fehler aufgetreten.
+83512;de;decidim.follows.create.participatory_space;Sie folgen bereits %{space_name}
+83513;de;decidim.follows.destroy.button;Nicht mehr folgen
+83514;de;decidim.follows.destroy.error;Beim Entfolgen dieses Themas ist ein Fehler aufgetreten.
+83515;de;decidim.forms.file_help.file.message_2;Verwende vorzugsweise Landschaftsbilder. Die Plattform schneidet das Bild auf die richtige Grösse zu.
+83516;de;decidim.forms.file_help.image.explanation;Anweisungen:
+83517;de;decidim.forms.file_help.image.message_1;Querformat und ohne Text präferiert.
+83518;de;decidim.forms.file_help.image.message_2;Ihr Bild wird auf die richtige Grösse zugeschnitten
+83519;de;decidim.gamification.all_badges_link;Sehen Sie sich alle verfügbaren Abzeichen an.
+83520;de;decidim.gamification.badges.followers.description_own;%{score} Benutzer:innen folgen Ihnen.
+83521;de;decidim.gamification.badges.index.how;Wie können Sie es sich verdienen?
+83522;de;decidim.group_admins.actions.are_you_sure;Sind Sie sicher? Dies wird den oder die Benutzer:in nicht aus der Gruppe entfernen.
+83523;de;decidim.group_admins.index.manage_admins;Gruppenadmins verwalten
+83524;de;decidim.group_members.actions.promote_to_admin;Zu Admin ernennen
+83525;de;decidim.groups.new.subtitle;Erstellen Sie eine Gruppe und laden Sie andere dazu ein, Teil Ihrer Gruppe zu sein.
+83526;de;decidim.groups.roles.creator;Gruppengründer:in
+83527;de;decidim.help.main_topic.default_page.content;"<p>In %{organization} können Sie durch die Links im oberen Menü an verschiedenen Themen teilnehmen, Vorschläge erfassen, mitdiskutieren, abstimmen.</p>
+"
+83528;de;decidim.links.warning.body_1;Dieser Link führt auf eine externe Seite. Sind Sie sicher, dass Sie «Co-Kreation Winterthur» verlassen möchten?
+83529;de;decidim.links.warning.body_2;Bitte überprüfen Sie den folgenden Link, und vergewissern Sie sich, dass es sich um die gewünschte Website handelt, bevor Sie fortfahren.
+83530;de;decidim.links.warning.close_modal;Fenster schliessen
+83531;de;decidim.links.warning.title;Externe Weiterleitung
+83532;de;decidim.log.value_types.area_presenter.not_found;Das Gebiet wurde nicht in der Datenbank gefunden (ID: %{id})
+83533;de;decidim.log.value_types.area_type_presenter.not_found;Der Gebietstyp wurde nicht in der Datenbank gefunden (ID: %{id})
+83534;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.admin_in_group;Sie haben diese Benachrichtigung erhalten, weil Sie Administrator:in von %{group} sind.
+83535;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.greeting;Hallo, %{recipient}!
+83536;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.intro;%{manager} hat eine Unterhaltung im Namen von %{group} begonnen. Klicke hier, um diese anzuzeigen:
+83537;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, in dem Sie auf den angegeben Link klicken.
+83538;de;decidim.messaging.conversation_mailer.comanagers_new_message.admin_in_group;Sie haben diese Benachrichtigung erhalten, weil Sie Administrator:in von %{group} sind.
+83539;de;decidim.messaging.conversation_mailer.comanagers_new_message.outro;This message was sent automatically. Please do not reply by e-mail, but directly via the platform by clicking on the link provided.
+83540;de;decidim.messaging.conversation_mailer.new_conversation.greeting;Hallo, %{recipient}!
+83541;de;decidim.messaging.conversation_mailer.new_conversation.intro;%{sender} hat eine neue Unterhaltung mit Ihnen begonnen. Klicken Sie hier, um sie zu sehen:
+83542;de;decidim.messaging.conversation_mailer.new_conversation.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, in dem Sie auf den angegebenen Link klicken.
+83543;de;decidim.messaging.conversation_mailer.new_group_conversation.admin_in_group;Sie haben diese Benachrichtigung erhalten, weil Sie Administrator:in von %{group} sind.
+83544;de;decidim.messaging.conversation_mailer.new_group_conversation.greeting;Hallo, %{recipient}!
+83545;de;decidim.messaging.conversation_mailer.new_group_conversation.intro;%{sender} hat eine neue Unterhaltung mit der Gruppe %{group} begonnen. Klicken Sie hier, um diese anzuzeigen:
+83546;de;decidim.messaging.conversation_mailer.new_group_conversation.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, in dem Sie auf den angegebenen Link klicken.
+83547;de;decidim.messaging.conversation_mailer.new_group_message.admin_in_group;Sie haben diese Benachrichtigung erhalten, weil Sie Administrator:in von %{group} sind.
+83548;de;decidim.messaging.conversation_mailer.new_group_message.greeting;Hallo, %{recipient}!
+83549;de;decidim.messaging.conversation_mailer.new_group_message.intro;%{sender} hat neue Nachrichten in einer Unterhaltung mit der Gruppe %{group} gesendet. Klicken Sie hier, um diese anzuzeigen:
+83550;de;decidim.messaging.conversation_mailer.new_group_message.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, in dem Sie auf den angegebenen Link klicken.
+83551;de;decidim.messaging.conversation_mailer.new_message.greeting;Hallo, %{recipient}!
+83552;de;decidim.messaging.conversation_mailer.new_message.intro;%{sender} hat neue Nachrichten in Ihrer Konversation gepostet. Klicken Sie hier, um sie zu sehen:
+83553;de;decidim.messaging.conversation_mailer.new_message.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, in dem Sie auf den angegebenen Link klicken.
+83554;de;decidim.newsletter_mailer.newsletter.note;"Sie haben diese E-Mail erhalten, weil Sie den Newsletter auf «%{organization_name}» abonniert haben. Den Empfang von Benachrichtigungen können Sie bei Ihren<a href=""%{link}"">Benachrichtigungseinstellungen</a> anpassen."
+83555;de;decidim.newsletter_mailer.newsletter.see_on_website;"Kann diese E-Mail nicht korrekt angezeigt werden?  <a href=""%{link}"" target=""_blank"">Auf der Webseite anschauen.</a>"
+83556;de;decidim.newsletter_mailer.newsletter.unsubscribe;"Wenn Sie den Newsletter gar nicht mehr erhalten möchten, können Sie ihn hier <a href=""%{link}"" target=""_blank"" class=""unsubscribe"">abbestellen</a>."
+83557;de;decidim.newsletters_opt_in_mailer.notify.body_3;Mit dieser Zustimmung können Sie weiterhin Informationen über die Dienste der Plattform erhalten. Wenn wir im Gegenteil keine positive Bestätigung von Ihnen erhalten, werden wir Ihnen keine Nachrichten mehr senden. Wenn Sie bestätigen, dass Sie weiterhin informiert werden möchten, haben Sie jederzeit die Möglichkeit, den Vorgang abzubrechen.
+83558;de;decidim.newsletters_opt_in_mailer.notify.button;Ja, ich möchte weiterhin relevante Informationen erhalten
+83559;de;decidim.newsletters_opt_in_mailer.notify.greetings;"Liebe Grüsse,<br/>%{organization_name}<br/><a href=""%{organization_url}"">%{organization_url}</a>"
+83560;de;decidim.newsletters_opt_in_mailer.notify.hello;Hallo,
+83561;de;decidim.pad_iframe.explanation;Verwenden Sie dieses Pad, um während der Veranstaltung gemeinsam Notizen zu machen.
+83562;de;decidim.pages.home.extended.meetings;Veranstaltungen
+83563;de;decidim.pages.home.extended.meetings_explanation;Finden Sie heraus, wo und wann Sie an öffentlichen Events teilnehmen können.
+83564;de;decidim.pages.home.footer_sub_hero.footer_sub_hero_headline;%{organization} - Ihre lokale Beteiligungsplattform.
+83565;de;decidim.pages.home.statistics.headline;Kennzahlen über %{organization}
+83566;de;decidim.pages.index.subheading;Hier finden Sie Fragen und Antworten rund um %{name}.
+83567;de;decidim.pages.terms_and_conditions.refuse.modal_body;"Wenn Sie die Nutzungsbedingungen nicht akzeptieren, werden Sie automatisch abgemeldet und können die Plattform nicht mehr nutzen. Sie können <a href=""%{data_portability_path}"">Ihre persönlichen Daten herunterladen</a> und / oder <a href=""%{delete_path}"">Ihr Konto löschen</a>."
+83568;de;decidim.pages.terms_and_conditions.required_review.alert;Bitte akzeptieren Sie die aktualisierten Nutzungsbedingungen.
+83569;de;decidim.pages.terms_and_conditions.required_review.body;Bitte nehmen Sie sich einen Moment Zeit, um die aktualisierten Nutzungsbedingungen zu lesen und anzunehmen. Andernfalls können Sie die Plattform nicht mehr nutzen.
+83570;de;decidim.pages.terms_and_conditions.required_review.title;Nutzungsbedingungen: Annahme erforderlich
+83571;de;decidim.profiles.default_officialization_text_for_user_groups;Diese Gruppe wurde verifiziert.
+83572;de;decidim.profiles.user.edit_user_group;Informationen bearbeiten
+83573;de;decidim.profiles.user.invite_user;Mitglieder einladen
+83574;de;decidim.profiles.user.manage_user_group_admins;Gruppenadmins verwalten	
+83575;de;decidim.profiles.user.resend_email_confirmation_instructions;Bestätigungs-E-Mail erneut senden
+83576;de;decidim.reported_mailer.hide.hello;Hallo %{name},
+83577;de;decidim.reported_mailer.hide.subject;Ein Thema wurde automatisch ausgeblendet
+83578;de;decidim.reported_mailer.report.authors;Autoren/Autorinnen
+83579;de;decidim.reported_mailer.report.hello;Hallo %{name},
+83580;de;decidim.reported_mailer.report.subject;Ein Thema wurde gemeldet
+83581;de;decidim.scopes.global;Kein Thema / ganze Plattform
+83582;de;decidim.scopes.scopes_picker_input.select_scope;Wählen Sie ein Thema (aktuell: %{current})
+83583;de;decidim.security.selfxss_warning.description;Diese Browser-Funktion ist nur für Entwickler gedacht und Sie sollten hier keine Daten einfügen, wenn Sie darum gebeten wurden. Das Einfügen von Inhalten in dieses Fenster kann Ihre Privatsphäre beeinträchtigen und Hackern Zugriff auf Ihr Konto ermöglichen.
+83584;de;decidim.shared.flag_modal.report;Beitrag melden
+83585;de;decidim.shared.participatory_space_filters.filters.areas;Gebiete
+83586;de;decidim.shared.participatory_space_filters.filters.select_an_area;Wählen Sie ein Gebiet aus
+83587;de;decidim.user_interests.show.no_scopes;Diese Organisation hat noch kein zugewiesenes Thema!
+83588;de;decidim.user_interests.show.select_your_interests;Hier können Sie Themen auswählen, die Sie interessieren. Sie werden in der Zeitleiste in ihrem öffentlichen Profil über Neuigkeiten zu diesen Themen informiert.
+83589;de;decidim.user_report_mailer.notify.body_1;Benutzer:in %{user} wurde von %{token} gemeldet
+83590;de;decidim.user_report_mailer.notify.greetings;"Grüsse,<br/>%{organization_name}<br/><a href=""%{organization_url}"">%{organization_url}</a>"
+83591;de;decidim.user_report_mailer.notify.hello;Guten Tag %{admin},
+83592;de;decidim.user_report_mailer.notify.subject;Ein:e neue:r Benutzer:in wurde in %{organization_name} gemeldet
+83593;de;decidim.welcome_notification.default_subject;Danke, dass Sie {{organization}}beigetreten {{organization}} !
+83594;de;devise.failure.inactive;Ihr Konto ist noch nicht aktiviert.
+83595;de;devise.failure.last_attempt;Sie haben noch einen Versuch, bevor Ihr Konto gesperrt wird.
+83596;de;devise.failure.locked;Ihr Konto ist gesperrt.
+83597;de;devise.mailer.confirmation_instructions.action;Bestätige mein Konto
+83598;de;devise.mailer.confirmation_instructions.instruction;Bitte bestätigen Sie Ihre E-Mail-Adresse, indem Sie auf folgenden Link klicken:
+83599;de;devise.mailer.confirmation_instructions.subject;
+83600;de;devise.mailer.email_changed.greeting;Guten Tag %{recipient}!
+83601;de;devise.mailer.email_changed.message;Wir setzen uns mit Ihnen in Verbindung, um Sie darüber zu informieren, dass Ihre E-Mail-Adresse auf %{email} geändert wird.
+83602;de;devise.mailer.invitation_instructions.accept;Die Einladung annehmen
+83603;de;devise.mailer.invitation_instructions.accept_until;Diese Einladung ist bis zum %{due_date} gültig.
+83604;de;devise.mailer.invitation_instructions.hello;Guten Tag %{email},
+83605;de;devise.mailer.invitation_instructions.ignore;"Wenn Sie die Einladung nicht annehmen möchten, ignorieren Sie diese E-Mail.<br />
+Ihr Konto wird erst erstellt, wenn Sie auf den obigen Link zugreifen und Ihren Kontonamen und Ihr Passwort festlegen."
+83606;de;devise.mailer.invitation_instructions.invited_you_as_admin;%{invited_by} hat Sie als Admin von %{application} eingeladen.
+83607;de;devise.mailer.invitation_instructions.invited_you_as_private_user;%{invited_by} hat Sie als private:n Benutzer:in von %{application} eingeladen.
+83608;de;devise.mailer.invitation_instructions.someone_invited_you;Jemand hat Sie zu %{application} eingeladen. Sie können es über den folgenden Link akzeptieren.
+83609;de;devise.mailer.invitation_instructions.someone_invited_you_as_admin;Jemand hat Sie als Admin von %{application}eingeladen, Sie können es über den untenstehenden Link akzeptieren.
+83610;de;devise.mailer.invitation_instructions.someone_invited_you_as_private_user;Jemand hat Sie als Teilnehmende eines privaten Prozesses von %{application} eingeladen.
+83611;de;devise.mailer.invite_admin.subject;%{organization}: Einladung zur Teilnahme als Administrator:in
+83612;de;devise.mailer.invite_collaborator.subject;Sie wurden zu %{organization} eingeladen!
+83613;de;devise.mailer.invite_private_user.subject;Sie wurden zu einem privaten Partizipationsprozess auf %{organization} eingeladen
+83614;de;devise.mailer.organization_admin_invitation_instructions.subject;Sie wurden eingeladen, %{organization} mitzuverwalten
+83615;de;devise.mailer.password_change.greeting;Guten Tag %{recipient}!
+83616;de;devise.mailer.password_change.message;Wir kontaktieren Sie, um Sie darüber zu informieren, dass Ihr Passwort geändert wurde.
+83617;de;devise.mailer.reset_password_instructions.greeting;Guten Tag %{recipient}!
+83618;de;devise.mailer.reset_password_instructions.instruction;Jemand hat einen Link angefordert, um Ihr Passwort zu ändern. Falls Sie das selbst waren, dann folgen Sie bitte diesem Link:
+83619;de;devise.mailer.reset_password_instructions.instruction_2;Falls Sie das nicht selbst waren, können Sie diese E-Mail ignorieren.
+83620;de;devise.mailer.reset_password_instructions.instruction_3;Ihr Passwort ändert sich erst, wenn Sie auf den obigen Link zugreifen und ein neues Passwort erstellen.
+83621;de;devise.mailer.unlock_instructions.action;Entsperren Sie mein Konto
+83622;de;devise.mailer.unlock_instructions.greeting;Guten Tag %{recipient}!
+83623;de;devise.mailer.unlock_instructions.instruction;Klicken Sie auf den folgenden Link, um Ihr Konto zu entsperren:
+83624;de;devise.mailer.unlock_instructions.message;Ihr Konto wurde aufgrund einer übermässigen Anzahl fehlgeschlagener Anmeldeversuche gesperrt.
+83625;de;devise.mailer.unlock_instructions.subject;Entsperrungsanweisungen
+83626;de;devise.passwords.send_instructions;Wir stellen Ihnen innert wenigen Minuten einen Link zum Zurücksetzen Ihres Passworts zu.
+83627;de;devise.registrations.destroyed;Tschüss! Ihr Konto wurde gelöscht. Wir hoffen, Sie bald wieder zu sehen.
+83628;de;devise.registrations.signed_up_but_inactive;Sie haben sich erfolgreich angemeldet. Wir konnten Sie jedoch nicht anmelden, weil Ihr Konto noch nicht aktiviert ist.
+83629;de;devise.registrations.signed_up_but_locked;Sie haben sich erfolgreich angemeldet. Wir konnten Sie jedoch nicht anmelden, weil Ihr Konto gesperrt ist.
+83630;de;devise.registrations.signed_up_but_unconfirmed;Eine Nachricht mit einem Bestätigungslink wurde an Ihre E-Mail-Adresse gesendet. Bitte folgen Sie dem Link, um Ihr Konto zu aktivieren.
+83631;de;devise.registrations.update_needs_confirmation;Sie haben Ihr Konto erfolgreich aktualisiert. Nun müssen wir Ihre neue E-Mail-Adresse bestätigen. Bitte überprüfen Sie ihren E-Mail-Account und folgen Sie dem Bestätigungslink, um Ihre neue E-Mail-Adresse zu bestätigen.
+83632;de;devise.shared.links.didn_t_receive_confirmation_instructions;Haben Sie keine Bestätigungsmail erhalten?
+83633;de;devise.unlocks.send_paranoid_instructions;Wenn Ihr Konto existiert, erhalten Sie eine E-Mail mit Anweisungen, wie Sie es in wenigen Minuten entsperren können.
+83634;de;devise.unlocks.unlocked;Ihr Konto wurde erfolgreich entsperrt. Bitte melde Sie sich an, um fortzufahren.
+83635;de;forms.required_explanation;* Pflichtfelder
+83636;de;layouts.decidim.header.user_menu;Kontomenü
+83637;de;layouts.decidim.user_menu.account;Konto: %{name}
+83638;de;layouts.decidim.user_menu.profile;Einstellungen
+83639;de;layouts.decidim.user_menu.public_profile;Mein Profil
+83640;de;layouts.decidim.user_profile.title;Kontoeinstellungen
+83641;de;time.formats.default;%a, %d. %b %Y %H:%M:%S %z
+83642;de;activemodel.attributes.debate.user_group_id;Unter welchem Namen möchten Sie Ihre Debatte veröffentlichen?
+83643;de;decidim.components.debates.settings.global.scopes_enabled;Themen aktiviert
+83644;de;decidim.components.debates.settings.step.endorsements_blocked;Unterstützungen blockiert
+83645;de;decidim.components.debates.settings.step.endorsements_enabled;Unterstützungen aktiviert
+83646;de;decidim.debates.last_activity.new_debate_at_html;<span>Neue Debatte bei %{link}</span>
+83647;de;decidim.events.debates.create_debate_event.space_followers.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie %{space_title} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83648;de;decidim.events.debates.create_debate_event.user_followers.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie %{author_nickname} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83649;de;decidim.events.debates.creation_disabled.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie %{participatory_space_title} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83650;de;decidim.events.debates.creation_enabled.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie %{participatory_space_title} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83651;de;decidim.events.debates.debate_closed.affected_user.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie der Debatte ""%{resource_title}"" folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83652;de;decidim.events.debates.debate_closed.follower.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie der Debatte ""%{resource_title}"" folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83653;de;activemodel.attributes.answer.selected_choices;Frage
+83654;de;decidim.forms.errors.answer.body;Bitte fülle dieses Feld aus
+83655;de;decidim.forms.question_types.sorting;Auslosung
+83656;de;decidim.forms.questionnaires.show.tos_agreement;Mit der Teilnahme stimmen Sie folgenden Nutzungsbedingungen zu:
+83657;de;decidim.forms.step_navigation.show.are_you_sure;Diese Aktion kann nicht rückgängig gemacht werden und Sie können Ihre Antworten nicht mehr bearbeiten.
+83658;de;decidim.forms.step_navigation.show.submit;Absenden
+83659;de;decidim.initiatives.events.create_initiative_event.email_intro;%{author_name} %{author_nickname}, dem Sie folgen, hat eine neue Initiative erstellt, sehen Sie es sich an und reden Sie mit:
+83660;de;decidim.initiatives.initiatives.committee_members.confirm_revoke;Sind Sie sich sicher?
+83661;de;activemodel.attributes.close_meeting.closing_report;Bericht
+83662;de;activemodel.attributes.close_meeting.proposal_ids;Erarbeitete Vorschläge
+83663;de;activemodel.attributes.meeting.available_slots;Freie Plätze für diese Veranstaltung
+83665;de;activemodel.attributes.meeting.decidim_user_group_id;Gruppe
+83666;de;activemodel.attributes.meeting.private_meeting;Private Veranstaltung
+83667;de;activemodel.attributes.meeting.registration_type;Anmeldeart
+83668;de;activemodel.attributes.meeting.transparent;Öffentlich sichtbar
+83669;de;activemodel.errors.models.meeting_agenda.attributes.base.too_many_minutes;Die Dauer der Elemente überschreitet die Veranstaltungsdauer um %{count} Minuten
+83670;de;activemodel.models.decidim/meetings/close_meeting_event;Veranstaltung abschliessen
+83671;de;activemodel.models.decidim/meetings/create_meeting_event;Veranstaltung
+83672;de;activemodel.models.decidim/meetings/upcoming_meeting_event;Kommende Veranstaltung
+83673;de;activemodel.models.decidim/meetings/update_meeting_event;Veranstaltung aktualisiert
+83674;de;decidim.admin.meeting_copies.create.error;Es gab einen Fehler beim Duplizieren dieser Veranstaltung.
+83675;de;decidim.admin.meeting_copies.new.title;Kopierte Veranstaltung
+83676;de;decidim.components.meetings.name;Veranstaltungen
+83677;de;decidim.components.meetings.settings.global.creation_enabled_for_participants;Teilnehmende können Veranstaltungen erstellen
+83678;de;decidim.components.meetings.settings.global.default_registration_terms;Standardbedingungen zur Teilnahme (Kann für jedes Anmeldeformular individuell angepasst werden)
+83679;de;decidim.components.meetings.settings.global.enable_pads_creation;Etherpad-Verknüpfung aktivieren (ermöglicht das kollaborative Erarbeiten von Texten, z.B. für das Protokoll)
+83680;de;decidim.components.meetings.settings.global.scopes_enabled;Themen aktiviert
+83681;de;decidim.components.meetings.settings.step.creation_enabled_for_participants;Veranstaltungserstellung durch Teilnehmende aktiviert
+83682;de;decidim.components.meetings.settings.step.creation_enabled_for_user_groups;Veranstaltungserstellung durch Gruppen aktiviert
+83683;de;decidim.events.meetings.meeting_closed.affected_user.email_intro;Für die Veranstaltung «%{resource_title}» wurde eine Zusammenfassung bzw. ein Abschlussbericht veröffentlicht. Sie finden ihn hier:
+83684;de;decidim.events.meetings.meeting_closed.affected_user.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie die Veranstaltung «%{resource_title}» (mit)organisiert haben. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83685;de;decidim.events.meetings.meeting_closed.affected_user.email_subject;«%{resource_title}»: Abschlussbericht / Zusammenfassung veröffentlicht
+83686;de;decidim.events.meetings.meeting_closed.affected_user.notification_title;"Für die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> wurde ein Abschlussbericht veröffentlicht."
+83687;de;decidim.events.meetings.meeting_closed.follower.email_intro;Für die Veranstaltung «%{resource_title}» wurde eine Zusammenfassung bzw. ein Abschlussbericht veröffentlicht. Sie finden ihn hier:
+83688;de;decidim.events.meetings.meeting_closed.follower.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie der Veranstaltung «%{resource_title}» folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83689;de;decidim.events.meetings.meeting_closed.follower.email_subject;«%{resource_title}»: Abschlussbericht / Zusammenfassung veröffentlicht
+83690;de;decidim.events.meetings.meeting_closed.follower.notification_title;"Für die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> wurde ein Abschlussbericht veröffentlicht."
+83691;de;decidim.events.meetings.meeting_created.button_text;Anmeldung
+83692;de;decidim.events.meetings.meeting_created.email_intro;Für «%{participatory_space_title}»  wurde eine neue Veranstaltung erstellt: «%{resource_title}»
+83693;de;decidim.events.meetings.meeting_created.email_outro;"SIe haben diese Benachrichtigung erhalten, weil Sie ""%{participatory_space_title}"" folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83694;de;decidim.events.meetings.meeting_created.email_subject;%{participatory_space_title}: Neue Veranstaltung
+83695;de;decidim.events.meetings.meeting_created.notification_title;"Die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> wurde zu %{participatory_space_title} hinzugefügt"
+83696;de;decidim.events.meetings.meeting_registration_confirmed.notification_title;"Herzlichen Dank für Ihre Anmeldung für die Veranstaltung <a href=""%{resource_url}"">«%{resource_title}»</a>. Ihr Registrierungscode ist %{registration_code}. Dieser Code dient dazu, Ihre Anmeldung durch uns zu bestätigen."
+83697;de;decidim.events.meetings.meeting_registrations_over_percentage.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie Administrator:in der Veranstaltung sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83698;de;decidim.events.meetings.meeting_registrations_over_percentage.notification_title;"Die Plätze der Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> sind zu über %{percentage}% belegt."
+83699;de;decidim.events.meetings.meeting_updated.email_intro;Die Veranstaltung «%{resource_title}» wurde aktualisiert. Weitere Informationen erfähren Sie auf der Veranstaltungs-Seite:
+83700;de;decidim.events.meetings.meeting_updated.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie der Veranstaltung ""%{resource_title}"" folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83701;de;decidim.events.meetings.meeting_updated.email_subject;" ""%{resource_title}"": Veranstaltung aktualisiert"
+83702;de;decidim.events.meetings.meeting_updated.notification_title;"Die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> wurde aktualisiert."
+83703;de;decidim.events.meetings.registration_code_validated.email_intro;"Ihr Registrierungscode ""%{registration_code}"" für die Veranstaltung ""%{resource_title}"" wurde bestätigt."
+83704;de;decidim.events.meetings.registration_code_validated.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Ihr Registrierungscode für die Veranstaltung ""%{resource_title}"" validiert wurde. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83705;de;decidim.events.meetings.registration_code_validated.email_subject;"Ihr Registrierungscode ""%{registration_code}"" für die Veranstaltung ""%{resource_title}"" wurde bestätigt"
+83706;de;decidim.events.meetings.registration_code_validated.notification_title;"Ihr Registrierungscode ""%{registration_code}"" für die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> wurde bestätigt."
+83707;de;decidim.events.meetings.registrations_enabled.email_intro;Sie können sich nun für die Veranstaltung «%{resource_title}» anmelden:
+83708;de;decidim.events.meetings.registrations_enabled.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie der Veranstaltung ""%{resource_title}"" folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83709;de;decidim.events.meetings.registrations_enabled.email_subject; «%{resource_title}»: Registrierung möglich
+83710;de;decidim.meetings.admin.meetings.unpublish.success;Veröffentlichung der Veranstaltung erfolgreich rückgängig gemacht
+83711;de;decidim.events.meetings.registrations_enabled.notification_title;"Sie können sich nun für die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> anmelden."
+83712;de;decidim.events.meetings.upcoming_meeting.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie der Veranstaltung ""%{resource_title}"" folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83713;de;decidim.events.meetings.upcoming_meeting.notification_title;"Die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> beginnt in weniger als 48 Stunden."
+83714;de;decidim.gamification.badges.attended_meetings.conditions.0;
+83715;de;decidim.gamification.badges.attended_meetings.description_another;Diese:r Benutzer:in hat an %{score} Veranstaltungen teilgenommen.
+83716;de;decidim.gamification.badges.attended_meetings.description_own;Sie haben an %{score} Veranstaltungen teilgenommen.
+83717;de;decidim.gamification.badges.attended_meetings.name;Besuchte Veranstaltungen
+83718;de;decidim.gamification.badges.attended_meetings.next_level_in;Nehmen Sie an %{score} weiteren Veranstaltungen teil, um das nächste Level zu erreichen!
+83719;de;decidim.gamification.badges.attended_meetings.unearned_another;Diese:r Benutzende hat noch kein Veranstaltungen besucht.
+83720;de;decidim.gamification.badges.attended_meetings.unearned_own;Sie haben noch keine Veranstaltungen besucht.
+83721;de;decidim.meetings.actions.agenda;Traktanden
+83722;de;decidim.meetings.actions.close;Abschluss
+83723;de;decidim.meetings.actions.new;Neue Veranstaltung
+83724;de;decidim.meetings.admin.agenda.agenda_item.add_agenda_item_child;Traktandum hinzufügen
+83725;de;decidim.meetings.admin.agenda.agenda_item.agenda_item;Traktandum
+83726;de;decidim.meetings.admin.agenda.agenda_item.agenda_item_children;Untertraktanden
+83727;de;decidim.meetings.admin.agenda.agenda_item.down;Tiefer
+83728;de;decidim.meetings.admin.agenda.agenda_item.up;Höher
+83729;de;decidim.meetings.admin.agenda.agenda_item_child.agenda_item_child;Untertraktandum
+83730;de;decidim.meetings.admin.agenda.agenda_item_child.down;Tiefer
+83731;de;decidim.meetings.admin.agenda.agenda_item_child.up;Höher
+83732;de;decidim.meetings.admin.agenda.create.invalid;Beim Erstellen der Traktanden ist ein Problem aufgetreten
+83733;de;decidim.meetings.admin.agenda.create.success;Traktanden erfolgreich erstellt
+83734;de;decidim.meetings.admin.agenda.edit.title;Traktanden bearbeiten
+83735;de;decidim.meetings.admin.agenda.form.add_agenda_item;Traktandum hinzufügen
+83736;de;decidim.meetings.admin.agenda.form.agenda_items;Traktanden
+83737;de;decidim.meetings.admin.agenda.form.end_date;Ende
+83738;de;decidim.meetings.admin.agenda.form.start_date;Beginn
+83739;de;decidim.meetings.admin.agenda.new.title;Traktandeneinstellungen
+83740;de;decidim.meetings.admin.agenda.update.invalid;Beim Aktualisieren der Traktanden ist ein Problem aufgetreten
+83741;de;decidim.meetings.admin.agenda.update.success;Traktanden erfolgreich aktualisiert
+83742;de;decidim.meetings.admin.exports.meetings;Veranstaltungen
+83743;de;decidim.meetings.admin.invite_join_meeting_mailer.invite.invited_you_to_join_a_meeting;%{invited_by} hat Sie eingeladen, an einer Veranstaltung auf %{application} teilzunehmen.
+83744;de;decidim.meetings.admin.invite_join_meeting_mailer.invite.join;Treten Sie dem Meeting '%{meeting_title}' bei
+83745;de;decidim.meetings.admin.invites.form.invite_explanation;Der oder die Benutzende wird eingeladen, der Veranstaltung und der Organisation beizutreten.
+83746;de;decidim.meetings.admin.invites.index.invites;Einladen
+83747;de;decidim.meetings.admin.meeting_closes.edit.close;Abschliessen
+83748;de;decidim.meetings.admin.meeting_closes.edit.title;Schlussbericht / Zusammenfassung erstellen
+83749;de;decidim.meetings.admin.meetings.close.invalid;Beim Hinzufügen der Zusammenfassung bzw. des Schlussberichts ist es zu einem Fehler gekommen.
+83750;de;decidim.meetings.admin.meetings.close.success;Schlussbericht für die Veranstaltung erfolgreich veröffentlicht
+83751;de;decidim.meetings.admin.meetings.create.invalid;Beim Erstellen dieses Schlussberichts / Zusammenfassung ist ein Problem aufgetreten
+83752;de;decidim.meetings.admin.meetings.create.success;Veranstaltung erfolgreich erstellt
+83753;de;decidim.meetings.admin.meetings.form.address_help;"Bitte geben Sie hier nur die Adresse an (Strasse, PLZ, Gemeinde). Verwenden Sie keine Ortsbezeichnungen (z.B. ""Stadthaus"")."
+83754;de;decidim.meetings.admin.meetings.form.disclaimer;Haftungsausschluss: %{organization} übernimmt keine Verantwortung für die Daten, die von den Nutzenden im Rahmen einer externen Anmeldung zu einer Veranstaltung einem Drittanbieter zur Verfügung gestellt werden.
+83755;de;decidim.meetings.admin.meetings.form.location_hints_help;Hinweise zum Standort: Zusätzliche Informationen. Beispiel: das Stockwerk im Gebäude wenn es eine Veranstaltung vor Ort ist, oder das Passwort wenn es eine Online-Veranstaltung mit eingeschränktem Zugriff ist.
+83756;de;decidim.meetings.admin.meetings.form.registration_url_help;Fügen Sie hier den Link des externen Dienstleisters ein, über den die Anmeldungen durchgeführt werden sollen.
+83757;de;decidim.meetings.admin.meetings.form.select_a_registration_type;Wie sollen sich Teilnehmende anmelden?
+83758;de;decidim.meetings.admin.meetings.index.title;Veranstaltungen
+83759;de;decidim.meetings.admin.meetings.new.title;Veranstaltung erstellen
+83760;de;decidim.meetings.admin.meetings.publish.invalid;Beim Veröffentlichen dieser Veranstaltung ist ein Fehler aufgetreten
+83761;de;decidim.meetings.admin.meetings.publish.success;Veranstaltung erfolgreich veröffentlicht
+83762;de;decidim.meetings.admin.meetings.unpublish.invalid;Beim Zurückziehen der Veröffentlichung dieser Veranstaltung ist ein Fehler aufgetreten
+83763;de;decidim.meetings.admin.meetings.update.invalid;Beim Aktualisieren dieser Veranstaltung ist ein Problem aufgetreten
+83764;de;decidim.meetings.admin.meetings.update.success;Veranstaltung erfolgreich aktualisiert
+83765;de;decidim.meetings.admin.models.meeting.name;Veranstaltung
+83766;de;decidim.meetings.admin.registrations.form.available_slots_help;Belassen Sie den Wert auf 0, wenn Sie unbegrenzte Plätze zur Verfügung haben.
+83767;de;decidim.meetings.admin.registrations.form.invites;Einladen
+83768;de;decidim.meetings.admin.registrations.form.recommendation_message;Aus Datenschutzgründen empfehlen wir, dass Sie dieses Einschreibeformular löschen, wenn es nicht länger benötigt wird. Standardmäßig ist das 3 Monate nachdem die Veranstaltung durchgeführt wurde.
+83769;de;decidim.meetings.admin.registrations.form.reserved_slots_help;Belassen Sie den Wert auf 0, wenn Sie keine reservierten Plätze haben
+83770;de;decidim.meetings.admin_log.invite.create;%{user_name} hat %{attendee_name} eingeladen, an der Veranstaltung %{resource_name} in %{space_name} teilzunehmen.
+83771;de;decidim.meetings.admin_log.invite.deleted;%{user_name} hat die Einladung für %{attendee_name} zur Teilnahme an der Veranstaltung %{resource_name} in %{space_name} zurückgezogen.
+83772;de;decidim.meetings.admin_log.invite.update;%{user_name} hat %{attendee_name} eingeladen, an der Veranstaltung %{resource_name} in %{space_name} teilzunehmen
+83773;de;decidim.meetings.admin_log.meeting.close;%{user_name} hat für die Veranstaltung %{resource_name} in %{space_name} einen Abschlussbericht veröffentlicht.
+83774;de;decidim.meetings.admin_log.meeting.create;%{user_name} hat die Veranstaltung %{resource_name} in %{space_name} erstellt
+83775;de;decidim.meetings.admin_log.meeting.delete;%{user_name} hat die Veranstaltung %{resource_name} in %{space_name} gelöscht
+83776;de;decidim.meetings.admin_log.meeting.export_registrations;%{user_name} hat die Anmeldungen der Veranstaltung %{resource_name} in %{space_name} exportiert
+83777;de;decidim.meetings.admin_log.meeting.update;%{user_name} hat die Veranstaltung %{resource_name} in %{space_name} aktualisiert
+83778;de;decidim.meetings.content_blocks.upcoming_meetings.name;Hier findet was statt…
+83779;de;decidim.meetings.content_blocks.upcoming_meetings.upcoming_meetings;Hier findet was statt…
+83780;de;decidim.meetings.directory.meetings.index.meetings;Veranstaltungen
+83781;de;decidim.meetings.mailer.invite_join_meeting_mailer.invite.subject;Einladung, an einem Meeting teilzunehmen
+83782;de;decidim.meetings.mailer.registration_mailer.confirmation.subject;Ihre Teilnahme wurde bestätigt
+83783;de;decidim.meetings.meeting_closes.edit.close;Veranstaltung beenden
+83784;de;decidim.meetings.meetings.calendar_modal.apple;Zum Apple Kalender hinzufügen
+83785;de;decidim.meetings.meetings.calendar_modal.google;Zum Google Kalender hinzufügen
+83786;de;decidim.meetings.meetings.create.invalid;Beim Erstellen dieser Veranstaltung ist ein Problem aufgetreten.
+83787;de;decidim.meetings.meetings.create.success;Sie haben die Veranstaltung erfolgreich erstellt.
+83788;de;decidim.meetings.meetings.edit.title;Veranstaltung bearbeiten
+83789;de;decidim.meetings.meetings.filters.my_meetings;Meine Veranstaltungen
+83790;de;decidim.meetings.meetings.filters.scope;Thema
+83791;de;decidim.meetings.meetings.form.address_help;"Bitte geben Sie hier nur die Adresse an (Strasse, PLZ, Gemeinde). Verwenden Sie keine Ortsbezeichnungen (z.B. ""Stadthaus"")."
+83792;de;decidim.meetings.meetings.form.available_slots_help;Belassen Sie den Wert auf 0, wenn Sie unbegrenzte Plätze zur Verfügung haben.
+83793;de;decidim.meetings.meetings.form.create_as;Veranstaltung erstellen als
+83794;de;decidim.meetings.meetings.form.disclaimer;Haftungsausschluss: %{organization} übernimmt keine Verantwortung für die Daten, die von den Nutzenden im Rahmen einer externen Anmeldung zu einer Veranstaltung einem Drittanbieter zur Verfügung gestellt werden.
+83795;de;decidim.meetings.meetings.form.location_hints_help;Standorthinweise: Zusätzliche Informationen. Beispiel: die Etage des Gebäudes, wenn es sich um eine Veranstaltung vor Ort oder das Passwort, wenn es sich um eine Online-Veranstaltung mit eingeschränktem Zugriff handelt.
+83796;de;decidim.meetings.meetings.form.registration_url_help;Fügen Sie hier den Link des externen Dienstleisters ein, über den die Anmeldungen durchgeführt werden sollen.
+83797;de;decidim.meetings.meetings.form.select_a_registration_type;Wie sollen sich Teilnehmende anmelden?
+83798;de;decidim.meetings.meetings.index.click_here;Alle Veranstaltungen anzeigen
+83799;de;decidim.meetings.meetings.index.new_meeting;Neue Veranstaltung
+83800;de;decidim.meetings.meetings.index.see_all;Alle Veranstaltungen anzeigen
+83801;de;decidim.meetings.meetings.index.see_all_withdrawn;Zurückgezogene Veranstaltungen anzeigen
+83802;de;decidim.meetings.meetings.index.text_banner;Hier sehen Sie eine Liste aller zurückgezogenen Veranstaltungen. %{go_back_link}.
+83803;de;decidim.meetings.meetings.meetings.no_meetings_warning;Es konnte keine Veranstaltung zu Ihren Suchkriterien gefunden werden.
+83804;de;decidim.meetings.meetings.meetings.upcoming_meetings_warning;Momentan gibt es keine geplanten Veranstaltungen. Es werden Ihnen vergangene Veranstaltungen angezeigt.
+83805;de;decidim.meetings.meetings.new.title;Veranstaltung erstellen
+83806;de;decidim.meetings.meetings.show.attendees;Teilnehmende
+83807;de;decidim.meetings.meetings.show.contributions;Beiträge
+83808;de;decidim.meetings.meetings.show.edit_meeting;Veranstaltung bearbeiten
+83809;de;decidim.meetings.meetings.show.join;Anmelden
+83810;de;decidim.meetings.meetings.show.leave;Abmelden
+83811;de;decidim.meetings.meetings.show.leave_confirmation;Sind Sie sicher, dass Sie Ihre Anmeldung für diese Veranstaltung zurückziehen möchten?
+83812;de;decidim.meetings.meetings.show.live_event;Laufende Veranstaltung
+83813;de;decidim.meetings.meetings.show.meeting_minutes;Protokolle
+83814;de;decidim.meetings.meetings.show.micro_camera_permissions_warning;Wenn Sie auf die unten stehende Schaltfläche klicken, werden Sie nach Mikrofon- und/oder Kamerazulassungen gefragt, und Sie nehmen an der Videokonferenz teil
+83815;de;decidim.meetings.meetings.show.organizations;Teilnehmende Organisationen
+83816;de;decidim.meetings.meetings.update.invalid;Beim Aktualisieren der Veranstaltung ist ein Fehler aufgetreten.
+83817;de;decidim.meetings.meetings.update.success;Sie haben die Veranstaltung erfolgreich aktualisiert.
+83818;de;decidim.meetings.meetings_map.view_meeting;Veranstaltung anzeigen
+83819;de;decidim.meetings.models.meeting.fields.official_meeting;Offizielle Veranstaltung
+83820;de;decidim.meetings.polls.questions.closed_question.question_results;Antworten zur Frage
+83821;de;decidim.meetings.registration_mailer.confirmation.confirmed_html;"Ihre Registrierung für die Veranstaltung <a href=""%{url}"">%{title}</a> wurde bestätigt."
+83822;de;decidim.meetings.registration_mailer.confirmation.details;Sie finden die Details zur Veranstaltung im Anhang.
+83823;de;decidim.meetings.registration_type.on_different_platform;Anmeldung auf einer anderen Plattform
+83824;de;decidim.meetings.registration_type.on_this_platform;Anmeldung auf dieser Plattform
+83825;de;decidim.meetings.registration_type.registration_disabled;Keine Anmeldung benötigt
+83826;de;decidim.meetings.registrations.create.success;Sie sind der Veranstaltung erfolgreich beigetreten. Da Sie sich angemeldet haben, werden Sie benachrichtigt, wenn sich an der Veranstaltung etwas ändert.
+83827;de;decidim.meetings.registrations.destroy.invalid;Beim Rückzug der Anmeldung für diese Veranstaltung ist ein Problem aufgetreten.
+83828;de;decidim.meetings.type_of_meeting.in_person;Physisch
+83829;de;decidim.meetings.types.private_meeting;Private Veranstaltung
+83830;de;decidim.meetings.types.transparent;Öffentlich sichtbar
+83831;de;decidim.meetings.versions.back_to_resource;Zurück zur Veranstaltung
+83832;de;decidim.metrics.meetings.description;Anzahl der Veranstaltungen
+83833;de;decidim.metrics.meetings.object;Veranstaltungen
+83834;de;decidim.metrics.meetings.title;Veranstaltungen
+83835;de;decidim.participatory_spaces.highlighted_meetings.upcoming_meetings;Nächste Veranstaltungen
+83836;de;decidim.participatory_spaces.upcoming_meeting_for_card.upcoming_meeting;Zukünftige Veranstaltung
+83837;de;decidim.resource_links.meetings_through_proposals.result_meeting;Ähnliche Veranstaltungen:
+83838;de;decidim.resource_links.proposals_from_meeting.meeting_proposal;Erarbeitete Vorschläge:
+83839;de;decidim.resource_links.proposals_from_meeting.proposal_meeting;Ähnliche Veranstaltungen:
+83840;de;decidim.statistics.meetings_count;Veranstaltungen
+83841;de;devise.mailer.join_meeting.subject;Einladung zu einer Veranstaltung
+83842;de;decidim.pages.admin.models.components.body;Beschreibung
+83843;de;activemodel.attributes.participatory_process.area_id;Gebiet
+83844;de;activemodel.attributes.participatory_process.decidim_area_id;Gebiet
+83845;de;activemodel.attributes.participatory_process.scope_type_max_depth_id;Thema-Filtertiefe
+83846;de;activemodel.attributes.participatory_process.scopes_enabled;Themen aktiviert
+83847;de;activemodel.attributes.participatory_process.show_statistics;Kennzahlen anzeigen
+83848;de;decidim.admin.menu.participatory_processes_submenu.info;Informationen
+83849;de;decidim.admin.models.participatory_process.fields.private;Sichtbarkeit
+83850;de;decidim.events.participatory_process.role_assigned.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie %{role} im Mitwirkungsprozess «%{resource_title}» sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83851;de;decidim.events.participatory_process.step_activated.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie %{participatory_space_title} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83852;de;decidim.events.participatory_process.step_changed.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie %{participatory_space_title} folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83853;de;decidim.participatory_process.show.related_assemblies;Ähnliche Organisationen
+83854;de;decidim.participatory_processes.admin.participatory_processes.form.select_an_area;Wählen Sie ein Gebiet aus
+83855;de;decidim.participatory_processes.admin.participatory_processes.form.title;Allgemeine Informationen
+83856;de;decidim.participatory_processes.show.area;Gebiet
+83857;de;decidim.participatory_processes.show.scope;Thema
+83859;de;activemodel.attributes.collaborative_draft.user_group_id;Unter welchem Namen möchten Sie Ihren kollaborativen Entwurf veröffentlichen?
+83860;de;activemodel.attributes.proposal.automatic_hashtags;Wählen Sie die relevanten Themen aus
+83861;de;activemodel.attributes.proposal.decidim_scope_id;Projektleitung
+83862;de;activemodel.attributes.proposal.suggested_hashtags;Wählen Sie die relevanten Themen aus 
+83863;de;activemodel.attributes.proposals_import.keep_authors;Ursprüngliche Autoren und Autorinnen beibehalten
+83864;de;activemodel.models.decidim/proposals/admin/update_proposal_scope_event;Themenumfang geändert
+83865;de;decidim.admin.filters.proposals.scope_id_eq.label;Thema
+83866;de;decidim.components.proposals.settings.global.amendments_enabled_help;Sie können die Einzelheiten der Vorschlagsänderungen in den einzelnen Phaseneinstellungen (unten) konfigurieren.
+83867;de;decidim.components.proposals.settings.global.can_accumulate_supports_beyond_threshold;Stimmen werden nach dem Stimmschwellenwert weitergezählt
+83868;de;decidim.components.proposals.settings.global.default_sort_order;Vorschlagssortierung
+83869;de;decidim.components.proposals.settings.global.default_sort_order_help;«Standardmässig» bedeutet, dass die Vorschläge nach dem Zufallsprinzip sortiert werden, wenn eine Abstimmungen aktiviert ist. Wenn die Stimmabgabe ausgeschaltet ist, werden sie nach den meistgewählten Vorschlägen sortiert.
+83870;de;decidim.components.proposals.settings.global.default_sort_order_options.default;Standardmässig
+83871;de;decidim.components.proposals.settings.global.default_sort_order_options.most_commented;Meist kommentierte
+83872;de;decidim.components.proposals.settings.global.default_sort_order_options.most_endorsed;Meist unterstützte
+83873;de;decidim.components.proposals.settings.global.default_sort_order_options.most_followed;Meist gefolgte
+83874;de;decidim.components.proposals.settings.global.default_sort_order_options.most_voted;Meiste Stimmen
+83875;de;decidim.components.proposals.settings.global.default_sort_order_options.with_more_authors;Anzahl Autoren und Autorinnen
+83876;de;decidim.components.proposals.settings.global.geocoding_enabled;Lokalisierung aktiviert: Vorschläge können verortet werden
+83877;de;decidim.components.proposals.settings.global.participatory_texts_enabled_readonly;Sie können diese Funktion nicht aktivieren, wenn bereits Vorschläge in dieser Komponente erstellt wurden. Erstellen SIe eine neues Vorschlagsmodul in den Komponenteneinstellungen.
+83878;de;decidim.components.proposals.settings.global.proposal_answering_enabled;Vorschlagsbeantwortung aktiviert
+83879;de;decidim.components.proposals.settings.global.proposal_edit_before_minutes;Vorschläge können von Autor:innen innerhalb dieser Anzahl Minuten bearbeitet werden. Danach müssen sie per Änderungsvorschlag (siehe unten) angepasst werden.
+83880;de;decidim.components.proposals.settings.global.proposal_length;Maximale Anzahl Zeichen im Beschreibungstext
+83881;de;decidim.components.proposals.settings.global.proposal_limit;Maximale Anzahl Vorschläge pro Benutzende
+83882;de;decidim.components.proposals.settings.global.scopes_enabled;Themen aktiviert
+83883;de;decidim.components.proposals.settings.global.threshold_per_proposal;Stimmschwellenwert: Maximale Anzahl Stimmen, die ein Vorschlag erreichen kann
+83884;de;decidim.components.proposals.settings.global.vote_limit;Maximale Anzahl Stimmen pro Benutzende
+83885;de;decidim.components.proposals.settings.step.amendment_creation_enabled_help;Teilnehmende können Vorschläge ergänzen.
+83886;de;decidim.components.proposals.settings.step.amendment_promotion_enabled_help;Berichtigungsautoren und Berichtigungsautorinnen können die abgelehnten Berichtigungen im Vorschlag hervorheben.
+83887;de;decidim.components.proposals.settings.step.amendment_reaction_enabled_help;Vorschlagsautoren und Vorschlagsautorinnen können die Berichtigungen von Teilnehmenden akzeptieren oder ablehnen.
+83888;de;decidim.components.proposals.settings.step.amendments_visibility_choices.participants;Ergänzungen sind nur für ihre Autoren und Autorinnen sichtbar
+83889;de;decidim.components.proposals.settings.step.amendments_visibility_help;Wenn die Option „Ergänzungen sind nur für ihre Autoren und Autorinnen sichtbar“ ausgewählt ist, müssen Teilnehmende eingeloggt sein, um die vorgenommenen Ergänzungen zu sehen.
+83890;de;decidim.components.proposals.settings.step.automatic_hashtags;Diese Hashtags werden allen Vorschlägen automatisch hinzugefügt (1 Hashtag pro Zeile)
+83891;de;decidim.components.proposals.settings.step.creation_enabled;Nutzende können Vorschläge einreichen
+83892;de;decidim.components.proposals.settings.step.default_sort_order;Vorschlagssortierung
+83893;de;decidim.components.proposals.settings.step.default_sort_order_help;	«Standardmässig» bedeutet, dass die Vorschläge nach dem Zufallsprinzip sortiert werden, wenn eine Abstimmungen aktiviert ist. Wenn die Stimmabgabe ausgeschaltet ist, werden sie nach den meistgewählten Vorschlägen sortiert.
+83894;de;decidim.components.proposals.settings.step.endorsements_blocked;Unterstützungen blockiert
+83895;de;decidim.components.proposals.settings.step.endorsements_enabled;Unterstützungen aktiviert
+83896;de;decidim.components.proposals.settings.step.proposal_answering_enabled;Vorschlagsbeantwortung aktiviert
+83897;de;decidim.components.proposals.settings.step.suggested_hashtags;Folgende Hashtags werden den Benutzenden zur Auswahl gestellt:
+83898;de;decidim.components.proposals.settings.step.votes_blocked;Stimmabgabe ausschalten
+83899;de;decidim.components.proposals.settings.step.votes_enabled;Abstimmungsfunktion aktiviert
+83900;de;decidim.components.proposals.settings.step.votes_hidden;Stimmen nicht anzeigen
+83901;de;decidim.events.proposals.admin.proposal_note_created.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie diesen Vorschlag bewerten können. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83902;de;decidim.events.proposals.collaborative_draft_access_accepted.email_outro;"Sie haben diese Mitteilung erhalten, weil Sie zum Bearbeiten von <a href=""%{resource_path}"">%{resource_title}</a> berechtigt sind."
+83903;de;decidim.events.proposals.collaborative_draft_access_rejected.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie zum Bearbeiten von <a href=""%{resource_path}"">%{resource_title}</a> berechtigt sind."
+83904;de;decidim.events.proposals.collaborative_draft_access_requested.email_intro;"%{requester_name} hat um Zugriff auf Ihren kollaborativen Entwurf angefragt. Sie können den Antrag direkt auf der Entwurfsseite <a href=""%{resource_path}"">%{resource_title}</a> <strong>annehmen oder ablehnen</strong>."
+83905;de;decidim.events.proposals.collaborative_draft_access_requested.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie zum Bearbeiten von <a href=""%{resource_path}"">%{resource_title}</a> berechtigt sind."
+83906;de;decidim.events.proposals.collaborative_draft_access_requester_accepted.email_intro;"Sie wurden als Mitwirkende:r beim kollaborativen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> akzeptiert."
+83907;de;decidim.events.proposals.collaborative_draft_access_requester_accepted.email_outro;"Sie haben diese Mitteilung erhalten, weil Sie angefordert haben, beim kollaborativen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> mitzuwirken."
+83908;de;decidim.events.proposals.collaborative_draft_access_requester_accepted.notification_title;"Sie wurden <strong>als Mitwirkende:r</strong> beim kollaborativen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> akzeptiert."
+83909;de;decidim.events.proposals.collaborative_draft_access_requester_rejected.email_intro;"Sie wurden als Mitwirkende:r beim kollaborativen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> abgelehnt."
+83910;de;decidim.events.proposals.collaborative_draft_access_requester_rejected.email_outro;"Sie haben diese Mitteilung erhalten, weil Sie angefordert haben, beim kollaborativen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> mitzuwirken."
+83911;de;decidim.events.proposals.collaborative_draft_access_requester_rejected.notification_title;"Sie wurden <strong>als Mitwirkende:r</strong> beim kollaborativen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> <strong>abgelehnt</strong>."
+83912;de;decidim.events.proposals.collaborative_draft_withdrawn.email_outro;"Sie haben diese Mitteilung erhalten, weil Sie zum Bearbeiten von <a href=""%{resource_path}"">%{resource_title}</a> berechtigt sind."
+83913;de;decidim.events.proposals.creation_enabled.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie %{participatory_space_title} folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link.
+83914;de;decidim.events.proposals.endorsing_enabled.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie %{participatory_space_title} folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link.
+83915;de;decidim.events.proposals.proposal_accepted.affected_user.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in von ""%{resource_title}"" sind."
+83916;de;decidim.events.proposals.proposal_accepted.follower.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie ""%{resource_title}"" folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link."
+83917;de;decidim.events.proposals.proposal_evaluating.affected_user.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in von ""%{resource_title}"" sind."
+83918;de;decidim.events.proposals.proposal_evaluating.follower.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie ""%{resource_title}"" folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link."
+83919;de;decidim.events.proposals.proposal_mentioned.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in von ""%{resource_title}"" sind."
+83920;de;decidim.events.proposals.proposal_published.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie %{author_nickname} folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link.
+83921;de;decidim.events.proposals.proposal_published_for_space.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie ""%{participatory_space_title}"" folgen. Sie können den Erhalt von Benachrichtigungen über den vorherigen Link beenden."
+83922;de;decidim.events.proposals.proposal_rejected.affected_user.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in von ""%{resource_title}"" sind."
+83923;de;decidim.events.proposals.proposal_rejected.follower.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie ""%{resource_title}"" folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link."
+83924;de;decidim.events.proposals.proposal_update_category.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in des Vorschlags sind.
+83925;de;decidim.events.proposals.proposal_update_scope.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie Autor:in des Vorschlags sind.
+83926;de;decidim.events.proposals.voting_enabled.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie %{participatory_space_title} folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link.
+83927;de;decidim.proposals.admin.proposals.form.created_in_meeting;Dieser Vorschlag stammt von einer Veranstaltung
+83928;de;decidim.proposals.admin.proposals.form.select_a_meeting;Veranstaltung auswählen
+83929;de;decidim.proposals.admin.proposals.index.change_scope;Thema ändern
+83930;de;decidim.proposals.admin.proposals.index.update_scope_button;Thema aktualisieren
+83931;de;decidim.proposals.admin.proposals.show.related_meetings;Ähnliche Veranstaltungen
+83932;de;decidim.proposals.admin.proposals.update_scope.invalid;Diese Vorschläge gehörten bereits zum Thema %{subject_name}: %{proposals}.
+83933;de;decidim.proposals.admin.proposals.update_scope.select_a_scope;Bitte wählen Sie ein Thema
+83934;de;decidim.proposals.admin.proposals.update_scope.success;Die Vorschläge %{proposals} wurden erfolgreich mit dem Thema «%{subject_name}» aktualisiert.
+83935;de;decidim.proposals.admin.proposals_imports.new.no_components;In diesem Mitwirkungsprozess gibt es keine weiteren Vorschlagskomponenten, aus denen die Vorschläge importiert werden könnten.
+83936;de;decidim.proposals.admin.proposals_imports.new.select_states;Welche Kategorisierungen möchten Sie übernehmen?
+83937;de;decidim.proposals.application_helper.filter_origin_values.meetings;Veranstaltungen
+83938;de;decidim.proposals.collaborative_drafts.collaborative_draft.withdraw.success;Gemeinsamer Entwurf erfolgreich zurückgezogen.
+83939;de;decidim.proposals.collaborative_drafts.create.error;Beim Erstellen dieses gemeinsamen Entwurfs ist ein Problem aufgetreten
+83940;de;decidim.proposals.collaborative_drafts.edit.attachment_legend;(Optional) Sie können einen Anhang hinzufügen
+83941;de;decidim.proposals.collaborative_drafts.filters.scope;Thema
+83942;de;decidim.proposals.collaborative_drafts.show.info-message;Dies ist ein <strong>kollaborativer Vorschlags-Entwurf</strong>. Das bedeutet, dass Sie den Verfassenden helfen können, die Idee weiter zu entwickeln, indem Sie unten Kommentare hinzufügen oder direkt Zugriff auf den Entwurf anfordern. Sobald die Verfassenden Ihnen Zugriff gewähren, können Sie Änderungen direkt am Entwurf vornehmen.
+83943;de;decidim.proposals.collaborative_drafts.wizard_aside.info;Sie erstellen einen <strong>kollaborativen Entwurf</strong>.
+83944;de;decidim.proposals.create.success;Der Vorschlag wurde erfolgreich erstellt. Vergleichen Sie nun, ob bereits ähnliche Vorschläge bestehen.
+83945;de;decidim.proposals.models.proposal.fields.scope;Thema
+83946;de;decidim.proposals.proposals.compare.no_similars_found;Es konnten keine ähnliche Vorschläge gefunden werden. Sie können Ihren Vorschlag nun veröffentlichen.
+83947;de;decidim.proposals.proposals.dynamic_map_instructions.description;"Die Koordinaten werden aktualisiert, sobald Sie auf ""Vorschau"" klicken. Die angezeigte Adresse ändert sich jedoch nicht."
+83948;de;decidim.proposals.proposals.filters.scope;Thema
+83949;de;decidim.proposals.proposals.index.see_all_withdrawn;Sehen Sie sich alle zurückgezogenen Vorschläge an.
+83951;de;decidim.proposals.proposals.show.endorsements_list;Liste der Unterstützenden
+83952;de;decidim.proposals.proposals.vote_button.maximum_votes_reached;Maximale Anzahl Stimmen vergeben
+83953;de;decidim.proposals.proposals.voting_rules.minimum_votes_per_user.given_enough_votes;Sie haben genug Unterstützung gegeben.
+83954;de;decidim.proposals.proposals.voting_rules.vote_limit.description;Sie können bis zu %{limit} Vorschläge auswählen.
+83955;de;decidim.proposals.proposals.wizard_aside.info;Sie erstellen einen Vorschlag
+83956;de;decidim.proposals.proposals.wizard_steps.step_3;Abschliessen
+83957;de;activemodel.attributes.sortition.additional_info;Informationen zur Auslosung
+83958;de;activemodel.attributes.sortition.decidim_category_id;Kategorie (wenn Sie nur bestimmte Vorschläge einer Komponente berücksichtigen möchten)
+83959;de;activemodel.attributes.sortition.decidim_proposals_component_id;Vorschlagskomponente
+83960;de;activemodel.attributes.sortition.dice;Ergebnis des Würfelwurfs. Werfen Sie einen sechsseitigen Würfel vor eine:r Zeug:in und geben Sie die resultierende Zahl ein. Der Würfelwurf schafft nebst dem zufälligen Startwert eine weitere Zufallsdimension.
+83961;de;activemodel.attributes.sortition.target_items;Anzahl auszulosender Vorschläge (d.h. wie viele Vorschläge ausgewählt werden sollen)
+83962;de;activemodel.models.decidim/sortitions/create_sortition_event;Auslosung
+83963;de;decidim.components.sortitions.name;Auslosungen
+83964;de;decidim.events.sortitions.sortition_created.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie ""%{participatory_space_title}"" folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link."
+83965;de;decidim.events.sortitions.sortition_created.email_subject;Neue Auslosungs-Komponente wurde zu %{participatory_space_title} hinzugefügt
+83966;de;decidim.sortitions.admin.actions.destroy;Auslosung abbrechen
+83967;de;decidim.sortitions.admin.actions.new;Neue Auslosung
+83968;de;decidim.sortitions.admin.sortitions.confirm_destroy.confirm_destroy;Möchten Sie diese Auslosung wirklich abbrechen?
+83969;de;decidim.sortitions.admin.sortitions.confirm_destroy.destroy;Auslosung abbrechen
+83970;de;decidim.sortitions.admin.sortitions.confirm_destroy.title;Stornierung der Auslosung
+83971;de;decidim.sortitions.admin.sortitions.create.success;Die Auslosung wurde erfolgreich durchgeführt
+83972;de;decidim.sortitions.admin.sortitions.destroy.error;Die Auslosung kann nicht abgebrochen werden.
+83973;de;decidim.sortitions.admin.sortitions.destroy.success;Die Auslosung wurde erfolgreich abgebrochen
+83974;de;decidim.sortitions.admin.sortitions.edit.title;Aktualisieren Sie die Informationen zur Auslosung
+83975;de;decidim.sortitions.admin.sortitions.form.select_proposal_component;Wählen Sie die Komponenten aus, aus denen sie die Vorschläge losen möchten
+83976;de;decidim.sortitions.admin.sortitions.form.title;Neue Auslosung für Vorschläge
+83977;de;decidim.sortitions.admin.sortitions.index.title;Auslosungen
+83978;de;decidim.sortitions.admin.sortitions.new.title;Neue Auslosung
+83979;de;decidim.sortitions.admin.sortitions.update.error;Beim Aktualisieren der Auslosung ist ein Fehler aufgetreten.
+83980;de;decidim.sortitions.admin.sortitions.update.success;Die Auslosung wurde erfolgreich aktualisiert
+83981;de;decidim.sortitions.admin_log.sortition.create;%{user_name} erstellt die Auslosung «%{resource_name}» in %{space_name}
+83982;de;decidim.sortitions.admin_log.sortition.delete;%{user_name} hat die Auslosung «%{resource_name}» in «%{space_name}» abgebrochen
+83983;de;decidim.sortitions.admin_log.sortition.update;%{user_name} hat die Auslosung «%{resource_name}» in «%{space_name}» aktualisiert
+83984;de;decidim.sortitions.sortitions.show.cancelled;Abgebrochene Auslosungen
+83985;de;decidim.sortitions.sortitions.show.candidate_proposal_ids;Reihenfolge der auszulosenden Vorschläge und IDs
+83986;de;decidim.sortitions.sortitions.show.candidate_proposals_info;Die Auslosung wurde mit folgenden Vorschlägen (%{category_label}) durchgeführt, mit den folgenden IDs (in Fettschrift die ausgewählten Vorschläge)  
+83987;de;decidim.sortitions.sortitions.show.introduction;"Diese Seite enthält die Ergebnisse der Auslosung «%{reference}». Durch diese Auslosung wurden %{target_items} Vorschläge mit einer gleichen Wahrscheinlichkeitsverteilung aus dem unten angezeigten Satz von Vorschlägen ausgewählt. Auf dieser Seite finden Sie alle Informationen, die erforderlich sind, um die Ergebnisse zu reproduzieren und eine faire Auslosung zu garantieren. Der Qualitätsschlüssel der Auslösung liegt in der doppelten Zufälligkeit:  das Rollen eines Würfels (verifiziert durch Zeugen/Zeuginnen) und den genauen Zeitpunkt der Auslosung liefern Eingangswerte für einen Algorithmus, der einen zufälligen Startwert erzeugt. Der Startwert für die Sortierung ist so genau (generiert innert Millisekunden), dass er unmöglich von Menschen beeinflusst werden kann, wodurch eine doppelte ""unkontrollierbare"" Eingabe bereitgestellt wird, um ein faires Ergebnis zu garantieren.  "
+83988;de;decidim.sortitions.sortitions.show.proposals_selected_by_sortition;Von der Auslosung ausgewählten Vorschläge
+83989;de;decidim.sortitions.sortitions.sortition.random_seed;Zufälliger Startwert
+83990;de;decidim.components.surveys.settings.global.scopes_enabled;Themen aktiviert
+83991;de;decidim.events.surveys.survey_closed.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie %{participatory_space_title} folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link.
+83992;de;decidim.events.surveys.survey_opened.email_intro;Die Umfrage %{resource_title} in %{participatory_space_title} ist jetzt geöffnet. Hier können Sie teilnehmen:
+83993;de;decidim.events.surveys.survey_opened.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie %{participatory_space_title} folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link.
+83994;de;decidim.metrics.survey_answers.description;Anzahl der Umfragen, die von den Benutzenden beantwortet wurden
+83995;de;decidim.surveys.admin.exports.survey_user_answers;Antworten
+83996;de;decidim.surveys.admin.surveys.update.invalid;Die Umfrage konnte nicht gespeichert werden. Überprüfen Sie, ob Sie alle Pflichtfelder ausgefüllt haben.
+83997;de;decidim.surveys.last_activity.new_survey_at_html;<span>Neue Umfrage: %{link}</span>
+83998;de;decidim.surveys.surveys.answer.invalid;Die Umfrage konnte nicht abgeschickt werden. Eine Ihrer Antworten ist ungültig, weil Sie z.B. eine Pflichtfrage nicht beantwortet haben. Sie finden eine detailliertere Begründung bei der betroffenen Frage.
+83999;de;decidim.surveys.surveys.answer.spam_detected;Die Umfrage konnte nicht abgeschickt werden. Möglicherweise waren Sie zu schnell und wurden deshalb von unserem Spam-Filter abgefangen. Bitte versuchen Sie es erneut.
+84000;de;decidim.surveys.surveys.answer.success;Herzlichen Dank für Ihre Teilnahme!
+84001;de;activemodel.attributes.organization.user_name;Anmeldename
+84002;de;decidim.system.organizations.smtp_settings.instructions.from_label;"E-Mail-Absender lautet: ""Dein-Organisationsname <your-organization@example.org>"". Leer lassen um 'from_email' als Absender zu verwenden"
+84003;de;activemodel.attributes.offline_confirmation.email;Email-Adresse
+84004;de;decidim.verifications.csv_census.authorizations.new.error;Wir konnten Ihr Konto nicht bestätigen oder Sie befinden sich nicht in der Zählung der Organisation.
+84005;de;layouts.decidim.process_navigation.process_menu_item;Informationen
+84006;de;layouts.decidim.participatory_processes.participatory_process.take_part_in;Mehr
+84007;de;layouts.decidim.participatory_processes.promoted_process.take_part_in;Mehr
+84008;de;layouts.decidim.participatory_process_groups.participatory_process_group.browse;Mehr
+84009;de;activemodel.attributes.proposal.answer;Antwort
+84010;de;activemodel.attributes.proposal_answer.answer;Begründung
+86474;de;decidim_ocl.reply_to.winterthur;Winterthur
+83950;de;decidim.proposals.proposals.placeholder.address;Stadthausstrasse 204, 8400 Winterthur
+85655;de;decidim.menu.help;Informationen
+86062;de;decidim.budgets.projects.budget_summary.vote;Abstimmen!
+86065;de;decidim.budgets.projects.order_progress.vote_threshold_percent_rule.description;Teilen Sie mindestens %{minimum_budget} den Projekten zu, die Sie unterstützen möchten, und stimmen Sie dafür ab, um ihr Budget zu gestalten.
+86063;de;decidim.budgets.projects.project_budget_button.add;Auswählen

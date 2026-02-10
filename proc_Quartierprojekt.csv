@@ -1,0 +1,264 @@
+id;locale;key;value
+86172;de;activerecord.models.decidim/proposals/proposal.other;Eingaben
+86108;de;decidim.endorsement_buttons_cell.already_endorsed;Sie machen mit!
+86109;de;decidim.endorsement_buttons_cell.endorse;Mitmachen
+86110;de;decidim.events.amendments.amendment_created.affected_user.email_subject;Das Quartierprojekt %{amendable_title} wurde angepasst
+86111;de;decidim.events.amendments.amendment_created.follower.email_subject;Das Quartierprojekt %{amendable_title} wurde angepasst
+86112;de;decidim.events.amendments.amendment_rejected.affected_user.email_subject;Die Anpassung des Quartierprojekts %{amendable_title} wurde von %{emendation_author_nickname} nicht akzeptiert.
+86113;de;activemodel.attributes.proposals_copy.origin_component_id;Komponente zum Kopieren der Projekte aus
+86114;de;decidim.notifications_settings.show.own_activity;wenn mich etwas direkt betrifft, also wenn mich z.B. jemand erwähnt oder meinen Vorschlag kommentiert
+86115;de;decidim.pages.home.extended.proposals_explanation;Machen Sie Vorschläge, unterstützen Sie bestehende und fördern Sie die Änderungen, die Sie sehen möchten.
+86116;de;decidim.shared.filter_form_help.help;Quartierprojekte durchsuchen
+86117;de;decidim.welcome_notification.default_body;"<p>Hallo {{name}}, Dank für die Verbindung {{organization}} und willkommen!</p><ul><li>Wenn Sie sich schnell ein Bild machen möchten, was Sie hier tun können, sehen Sie sich den Abschnitt <a href=""{{help_url}}"">Hilfe</a> .</li><li>Sobald Sie es gelesen haben, erhalten Sie Ihr erstes Abzeichen. Hier ist eine <a href=""{{badges_url}}"">Liste aller Abzeichen</a> Sie erhalten können, wenn Sie an {{organization}}</li><li>teilnehmen. Schließen Sie sich anderen Personen an, und teilen Sie mit ihnen die Erfahrung, an {{organization}}teilzunehmen. Machen Sie Vorschläge, kommentieren Sie, diskutieren Sie, wie Sie einen Beitrag zum Gemeinwohl leisten können, geben Sie Argumente an, die überzeugen, zuhören und lesen, um überzeugt zu sein, drücken Sie Ihre Projekte konkret und direkt aus, reagieren Sie mit Geduld und Entscheidung, verteidigen Sie Ihre Projekte und halten Sie sie Offenheit, um zusammenzuarbeiten und sich den Projekten anderer anzuschließen.</li></ul>"
+86118;de;versions.directions.left;Gelöschter Text
+86119;de;versions.directions.right;Hinzugefügter Text
+86120;de;decidim.components.debates.settings.step.endorsements_blocked;Unterstützungen blockiert
+86121;de;decidim.components.debates.settings.step.endorsements_enabled;Unterstützungen aktiviert
+86122;de;decidim.forms.questionnaires.show.tos_agreement;Mit der Teilnahme stimmst du den Nutzungsbedingungen zu
+86123;de;decidim.forms.step_navigation.show.submit;Absenden
+86124;de;decidim.events.proposals.endorsing_enabled.email_subject;In %{participatory_space_title} ist es jetzt möglich, Vorschläge zu unterstützen
+86125;de;decidim.events.proposals.proposal_accepted.affected_user.email_intro;"Dein Quartierprojekt ""%{resource_title}"" wurde zur Abstimmung zugelassen!"
+86126;de;decidim.proposals.admin.proposals.new.title;Quartierprojekt einreichen
+86127;de;decidim.help.participatory_spaces.initiatives.contextual;"<p>Eine Initiative ist ein Vorschlag, der von jedermann aus eigener Initiative (unabhängig von anderen Kanälen oder Beteiligungsräumen) durch die Sammlung von (digitalen) Unterschriften für die Organisation zur Durchführung einer bestimmten Aktion (Änderung einer Verordnung, Initiierung eines Projekts) gefördert werden kann , ändern Sie den Namen einer Abteilung oder einer Straße usw.).</p> <p>Die Initiatoren einer Initiative können ihre Ziele festlegen, Unterstützung sammeln, diskutieren, verbreiten und Treffpunkte definieren, an denen Unterschriften der Teilnehmer oder Debatten gesammelt werden können, die für andere Teilnehmer offen sind.</p> <p>Beispiele: Eine Initiative kann Unterschriften sammeln, um eine Konsultation unter allen Mitarbeitern einer Organisation einzuberufen, eine Versammlung zu gründen oder einzuberufen oder einen Prozess zur Aufstockung des Budgets für ein Gebiet oder einen Bereich der Organisation einzuleiten. Während des Sammelns von Unterschriften können mehr Personen zu diesem Bedarf beitragen und ihn in der Organisation vorantreiben.</p>
+"
+86128;de;activemodel.attributes.close_meeting.proposal_ids;Im Event entstandene Projekte
+86129;de;decidim.meetings.admin.invite_join_meeting_mailer.invite.join;Anmeldung für '%{meeting_title}'
+86130;de;decidim.meetings.mailer.registration_mailer.confirmation.subject;Deine Terminvorschläge wurden abgeschickt. 
+86131;de;decidim.meetings.meetings.show.join;Sprechstunde anmelden
+86132;de;decidim.meetings.meetings.show.leave;Abmelden
+86133;de;decidim.meetings.registration_mailer.confirmation.confirmed_html;"Guten Tag! <br> Vielen Dank für deine Terminvorschläge zur <a href=""%{url}"">Projekt-Sprechstunde</a>!"
+86134;de;decidim.meetings.registration_mailer.confirmation.details;P.S.: Bitte ignoriere den angehängten Terminvorschlag. Wir schicken dir bei der Bestätigung einen neuen, inkl. Link zum Online-Meeting.
+86135;de;decidim.meetings.registrations.create.success;Die Terminvorschläge wurden erfolgreich übermittelt. Wir setzen uns per E-Mail mit dir in Verbindung. Du kannst dich jederzeit über die Veranstaltungsseite wieder abmelden.
+86136;de;decidim.resource_links.meetings_through_proposals.meeting_result;Projektumsetzung
+86137;de;decidim.resource_links.meetings_through_proposals.result_meeting;Durchgeführte Veranstaltungen
+86138;de;decidim.resource_links.proposals_from_meeting.meeting_proposal;Zum eingegebenen Quartierprojekt
+86139;de;decidim.resource_links.proposals_from_meeting.proposal_meeting;Veranstaltungen dieses Quartierprojekts
+86140;de;decidim.events.proposals.proposal_evaluating.follower.notification_title;"Das Quartierprojekt «<a href=""%{resource_path}"">%{resource_title}</a>» wurde geprüft."
+86141;de;decidim.events.proposals.proposal_rejected.affected_user.email_intro;"Dein Quartierprojekt ""%{resource_title}"" kann leider nicht zur Abstimmung zugelassen werden. "
+86142;de;decidim.events.proposals.proposal_rejected.affected_user.email_outro;Es würde uns freuen, wenn du trotzdem an der Abstimmung teilnimmst und vom 29. Januar bis 18. Februar 2024 für deine Lieblings-Quartierprojekte für Winterthur stimmst. 
+86143;de;decidim.events.proposals.proposal_rejected.affected_user.email_subject;Dein Quartierprojekt kann leider nicht zur Abstimmung zugelassen werden.
+86144;de;decidim.proposals.proposals.preview.modify;Quartierprojekt anpassen
+86145;de;decidim.proposals.proposals.preview.publish;Quartierprojekt veröffentlichen
+86192;de;decidim.components.budgets.actions.vote;Abstimmung abschliessen
+86146;de;decidim.proposals.proposals.preview.title;Quartierprojekt veröffentlichen
+86147;de;decidim.proposals.proposals.proposal.view_proposal;Quartierprojekt anzeigen
+86148;de;decidim.proposals.proposals.proposals.empty;Es wurde noch kein Quartierprojekt eingereicht
+86149;de;decidim.proposals.proposals.show.endorsements_list;Liste der Mitmachenden
+86150;de;decidim.proposals.proposals.show.proposal_accepted_reason;Dieses Quartierprojekt wurde für die Abstimmung angenommen.
+86151;de;decidim.proposals.proposals.show.proposal_in_evaluation_reason;Dieses Quartierprojekt muss noch konkretisiert werden
+86152;de;decidim.proposals.proposals.show.proposal_rejected_reason;Dieses Quartierprojekt wurde abgelehnt, weil:
+86153;de;decidim.proposals.proposals.wizard_aside.back_from_step_1;Zurück zu allen Quartierprojekten
+86154;de;decidim.proposals.proposals.wizard_aside.back_from_step_2;Zurück zu allen Quartierprojekten
+86155;de;decidim.proposals.proposals.wizard_aside.back_from_step_3;Zurück zum Vergleich der Quartierprojekte
+86156;de;decidim.proposals.proposals.wizard_aside.info;Du erstellst ein Quartierprojekt.
+86157;de;decidim.proposals.proposals.wizard_steps.step_1;Quartierprojekt beschreiben
+86158;de;decidim.proposals.proposals.wizard_steps.step_2;Quartierprojekt vergleichen
+86159;de;decidim.proposals.proposals.wizard_steps.step_3;Quartierprojekt vervollständigen
+86160;de;decidim.proposals.proposals.wizard_steps.step_4;Quartierprojekt veröffentlichen
+86161;de;decidim.proposals.proposals.wizard_steps.title;In 4 Schritten zu deinem Quartierprojekt. 
+86162;de;decidim.proposals.publish.success;Dein Projekt wurde erfolgreich veröffentlicht! Jetzt kannst du dir noch andere Projekte anschauen und kommentieren. 
+86163;de;decidim.resource_links.copied_from_component.proposal_proposal;Ähnliche Quartierprojekte
+86164;de;decidim.resource_links.included_projects.project_result;Umsetzung
+86165;de;decidim.resource_links.included_proposals.proposal_project;Abstimmung
+86166;de;decidim.resource_links.included_proposals.proposal_result;Schlussbericht
+86167;de;activemodel.attributes.sortition.decidim_category_id;Kategorien der Vorschläge, in denen Sie die Auslosung anwenden möchten
+86168;de;activemodel.attributes.sortition.target_items;Anzahl der auszuwählenden Vorschläge (gibt die Anzahl der Vorschläge an, die Sie auswählen möchten, indem Sie viele der Vorschläge auswählen, die Sie zuvor ausgewählt haben)
+86169;de;decidim.components.proposals.name;Projekte
+86170;de;decidim.proposals.proposals.count.proposals_count.one;"%{count} Projekt
+"
+86171;de;decidim.proposals.proposals.count.proposals_count.other;%{count} Projekte
+86173;de;activerecord.models.decidim/proposals/proposal.one;Vorschlag
+86174;de;decidim.proposals.destroy_draft.success;Der Vorschlagsentwurf wurde erfolgreich gelöscht.
+86175;de;decidim.proposals.update_draft.success;Prüfe dein Projekt und schicke es ab, wenn du zufrieden bist. 
+86176;de;decidim.participatory_processes.show.developer_group;Kontakt
+86177;de;activemodel.attributes.participatory_process.local_area;Gebiet
+86178;de;decidim.participatory_processes.show.local_area;Gebiet 
+86179;de;decidim.forms.questionnaires.show.questionnaire_answered.title;Herzlichen Dank!
+86180;de;decidim.forms.questionnaires.show.questionnaire_answered.body;Du hast dein Konzept erfolgreich eingereicht.
+86181;de;decidim.budgets.projects.order_progress.dynamic_help.minimum_reached;Du hast genügend Projekte ausgewählt, um abstimmen zu können
+86182;de;decidim.budgets.projects.project_filter.added;Ausgewählte Projekte
+86183;de;decidim.budgets.projects.order_progress.vote_threshold_percent_rule.description;Wähle Projekte im Wert von mindestens %{minimum_budget} aus, um abstimmen zu können.
+86184;de;decidim.budgets.projects.project_budget_button.added;Ausgewählt
+86185;de;decidim.budgets.projects.order_progress.dynamic_help.start_adding_projects;Beginne mit dem Auswählen der Projekte
+86186;de;decidim.amendments.review.send;Anpassung akzeptieren
+86187;de;decidim.budgets.projects.orders.label;Quartierprojekte sortieren nach
+86188;de;decidim.budgets.projects.project.selected;Wird finanziert
+86189;de;decidim.budgets.projects.project_budget_button.add;Auswählen
+86190;de;decidim.budgets.projects.project_budget_button.add_descriptive;Füge das Quartierprojekt «%{resource_name}» zu deiner Auswahl hinzu
+86191;de;decidim.budgets.projects.project_budget_button.added_descriptive;Das Quartierprojekt «%{resource_name}» wurde zu deiner Auswahl hinzugefügt
+86193;de;decidim.orders.checkout.success;Du hast erfolgreich abgestimmt
+86194;de;decidim.events.resource_endorsed.email_intro;"%{endorser_name} %{endorser_nickname}, dem Sie folgen, hat gerade ""%{resource_title}"" unterstützt, und wir denken, das könnte interessant für Sie sein. Schauen Sie es sich an und reden Sie mit:"
+86195;de;decidim.accountability.results.nav_breadcrumb.global;Umsetzungen
+86196;de;decidim.events.accountability.result_progress_updated.email_intro;"Das Ergebnis ""%{resource_title}"", das den Vorschlag ""%{proposal_title}"" enthält, ist jetzt zu %{progress}% abgeschlossen. Sie können das auf dieser Seite sehen:"
+86197;de;decidim.events.accountability.result_progress_updated.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie ""%{proposal_title}"" folgen und dieser Vorschlag in das Ergebnis ""%{resource_title}"" aufgenommen wurde. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link."
+86198;de;decidim.events.accountability.result_progress_updated.notification_title;"Das Ergebnis <a href=""%{resource_path}"">%{resource_title}</a>, das den Vorschlag <a href=""%{proposal_path}"">%{proposal_title}</a> enthält, ist jetzt zu %{progress}% abgeschlossen."
+86199;de;decidim.resource_links.included_projects.result_project;Abstimmung
+86200;de;decidim.resource_links.included_proposals.result_proposal;Projekteingabe
+86201;de;decidim.admin.user_groups.index.state.rejected;Quartierprojekt nicht zur Abstimmung zugelassen
+86202;de;decidim.orders.destroy.success;Deine Stimmen wurden erfolgreich zurückgezogen.
+86203;de;decidim.resource_links.included_proposals.project_proposal;Ursprünglich eingereichtes Quartierprojekt
+86204;de;decidim.help.participatory_spaces.assemblies.contextual;"<p>Eine Versammlung ist eine Gruppe von Mitgliedern einer Organisation, die sich regelmäßig treffen, um Entscheidungen über einen bestimmten Bereich oder einen bestimmten Bereich der Organisation zu treffen.</p> <p>Versammlungen halten Meetings ab, einige sind privat und andere sind offen. Wenn sie offen sind, ist es möglich, an ihnen teilzunehmen (z. B. Teilnahme, wenn die Kapazität es erlaubt, Punkte auf die Tagesordnung setzen oder Vorschläge und Entscheidungen dieses Organs kommentieren).</p> <p>Beispiele: Eine Generalversammlung (die einmal im Jahr zusammentritt, um die wichtigsten Aktionslinien der Organisation sowie ihre Exekutivorgane per Abstimmung festzulegen), ein Gleichstellungsbeirat (der alle zwei Monate zusammentritt, um Vorschläge zur Verbesserung der Geschlechterbeziehungen vorzulegen In der Organisation sind eine Evaluierungskommission (die sich jeden Monat zur Überwachung eines Prozesses trifft) oder eine Garantieeinrichtung (die Vorfälle, Missbräuche oder Vorschläge zur Verbesserung der Entscheidungsverfahren sammelt) Beispiele für Versammlungen.</p>
+"
+86205;de;activemodel.attributes.project.proposal_ids;Ähnliche Projekte
+86206;de;decidim.budgets.budgets_list.cancel_order.only_one;Stimmen löschen und neu abstimmen
+86207;de;decidim.budgets.budgets_list.finished_message;Du hast erfolgreich abgestimmt. Herzlichen Dank für deine Teilnahme!
+86208;de;decidim.budgets.budgets_list.if_change_opinion;Du hast für das falsche Budget abgestimmt oder möchtest deine Auswahl anpassen?
+86209;de;decidim.budgets.budgets_list.voted_on;Du hast für das Budget «%{links}» abgestimmt.
+86210;de;decidim.budgets.limit_announcement.limit_reached;"Du hast bereits in %{links} abgestimmt. Um über dieses Budget abstimmen zu können, musst du zunächste <a href=""%{landing_path}"">deine Stimmen löschen</a>."
+86211;de;decidim.budgets.order_summary_mailer.order_summary.selected_projects;Herzlichen Dank! Folgende Projekte freuen sich über deine Stimme:
+86212;de;decidim.meetings.registrations.destroy.success;Du hast dich erfolgreich abgemeldet.
+86213;de;decidim.budgets.order_summary_mailer.order_summary.subject;Du hast auf %{space_name} abgestimmt
+86214;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space;Du hast für an der %{budget_name} der %{space_name} teilgenommen.
+86215;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space_with_scope;Du hast für an der %{budget_name} der %{space_name} teilgenommen.
+86216;de;decidim.budgets.projects.budget_confirm.are_you_sure;Möchtest du für die ausgewählten Quartierprojekte abstimmen?
+86217;de;decidim.budgets.projects.budget_confirm.cancel;Nein, ich möchte Anpassungen vornehmen.
+86218;de;decidim.budgets.projects.budget_confirm.confirm;Ja, ich möchte abstimmen.
+86219;de;decidim.budgets.projects.budget_confirm.description;Folgende Quartierprojekte hast du ausgewählt.
+86220;de;decidim.budgets.projects.budget_confirm.title;Auswahl bestätigen
+86221;de;decidim.devise.registrations.new.subtitle;Registriere dich, um an Diskussionen teilzunehmen und Vorschläge zu unterstützen.
+86222;de;decidim.budgets.projects.budget_excess.budget_excess.description;Mit diesem Projekt überschreitest du das zur Verfügung stehende Budget. Es kann deshalb nicht hinzugefügt werden. Entferne ein bereits ausgewähltes Projekt um diesem Projekt deine Stimme zu geben.
+86223;de;decidim.budgets.projects.budget_excess.description;Mit diesem Projekt überschreitest du das zur Verfügung stehende Budget. Es kann deshalb nicht hinzugefügt werden. Entferne ein bereits ausgewähltes Projekt um diesem Projekt deine Stimme zu geben.
+86224;de;decidim.budgets.projects.budget_summary.are_you_sure;Bist du sicher, dass du deine Stimmen zurückziehen möchtest?
+86225;de;decidim.budgets.projects.budget_summary.assigned;Von dir ausgewählt:
+86226;de;decidim.budgets.projects.budget_summary.checked_out.description;Wenn du für das falsche Budget abgestimmt hast, kannst du auf der Übersichtsseite «Abstimmung» deine Stimmen löschen und erneut abstimmen.
+86227;de;decidim.budgets.projects.budget_summary.checked_out.title;Abstimmung abgeschlossen
+86228;de;decidim.budgets.projects.budget_summary.minimum_projects_rule.description;Hier siehst du, wie viel Budget du bereits verteilt hast. Wähle mindestens %{minimum_number} Quartierprojekte aus, ohne das Gesamtbudget zu überschreiten. Wenn du mit deiner Auswahl zufrieden bist, wähle «Abstimmung abschliessen», um die Stimmabgabe abzuschliessen.
+86229;de;layouts.decidim.process_navigation.process_menu_item;Start
+86230;de;decidim.events.resource_endorsed.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie %{endorser_nickname} folgen. Falls Sie keine solchen Benachrichtigungen mehr erhalten möchten, besuchen Sie den obigen Link.
+86231;de;decidim.help.main_topic.default_page.content;"<p>In %{organization} kannst du durch die Links im oberen Menü an verschiedenen Themen teilnehmen, Vorschläge erfassen, mitdiskutieren, abstimmen.</p>
+"
+86232;de;activemodel.attributes.proposals_import.import_proposals;Projekte importieren
+86233;de;decidim.budgets.projects.budget_summary.minimum_projects_rule.instruction;"<ol><li><b>Auf DeinKlima.ch </b><a href=""https://deinklima.ch/users/sign_up""><b>registrieren</b></a><br>
+Falls du bereits ein Konto besitzt, wirst du in den nächsten Schritten zur Anmeldung aufgefordert.</li>
+<li><b>Kontoverifizierung per SMS</b><br>
+Um Mehrfachteilnahmen auszuschliessen, musst du dein Konto bestätigen. Wir schicken dir dazu einen Code per SMS. Wähle dazu unten eine erste Projekt aus oder besuche <a href=""https://deinklima.ch/sms"">diesen Link.</a></li>
+<li><b>Klima-Projekte auswählen</b><br>
+Nun bist du bereit, um abzustimmen! Du kannst nun %{minimum_number} oder mehr Projekte auswählen, die umgesetzt werden sollen. Du darfst das Budget von 60’000 CHF nicht überschreiten, musst es aber nicht vollständig ausnutzen. Sobald du mit deiner Auswahl glücklich bist, wähle «Abstimmung abschliessen».</li>
+</ol>
+Weitere Informationen zur Abstimmung findest du im <a href=""https://deinklima.ch/processes/klimaProjektWinterthur/f/535/"">FAQ</a>."
+86234;de;decidim.budgets.projects.budget_summary.rules.title;Ablauf
+86235;de;decidim.budgets.projects.budget_summary.title;Innovatives Quartierbudget Abstimmung
+86236;de;decidim.budgets.projects.budget_summary.total_budget;Gesamtbudget Innovatives Quartierbudget:
+86237;de;decidim.budgets.projects.exit_modal.title;Du hast noch nicht abgestimmt
+86238;de;decidim.budgets.projects.filters.category;Quartier
+86239;de;decidim.amendments.created.error;Beim Anpassen des Quartierprojekts ist ein Fehler aufgetreten.
+86240;de;decidim.amendments.created.success;Das Quartierprojekt wurde erfolgreich angepasst.
+86241;de;decidim.amendments.destroy_draft.error;Das Quartierprojekt konnte aufgrund eines Fehlers nicht angepasst werden.
+86242;de;decidim.amendments.destroy_draft.success;Das Quartierprojekt wurde nicht angepasst.
+86243;de;decidim.amendments.edit_draft.discard;Anpassung abbrechen
+86244;de;decidim.amendments.edit_draft.discard_confirmation;Sind Sie sicher, dass Sie die Anpassung abbrechen möchten?
+86245;de;decidim.amendments.edit_draft.title;Anpassung bearbeiten
+86246;de;decidim.amendments.emendation.actions.help_text;Überprüfe das angepasste Quartierprojekt und akzeptiere es zur Abstimmung oder nicht. Es wird eine Benachrichtigung an der/die VerfasserIn geschickt.
+86247;de;decidim.amendments.emendation.announcement.accepted;Deine Anpassung für das Quartierprojekt %{proposal_link} wurde am <strong>%{date}</strong> akzeptiert und ist somit zur Abstimmung zugelassen.
+86248;de;decidim.amendments.emendation.announcement.evaluating;Deine Anpassung für %{proposal_link} wird von uns überprüft.
+86249;de;decidim.amendments.emendation.announcement.rejected;Deine Anpassung für %{proposal_link} wurde am <strong>%{date}</strong> abgelehnt.
+86250;de;decidim.amendments.emendation.announcement.withdrawn;Die Anpassung für das Quartierprojekt %{proposal_link} wurde zurückgezogen.
+86251;de;decidim.amendments.new.title;Quartierprojekt anpassen
+86252;de;decidim.amendments.preview_draft.title;Anpassung veröffentlichen
+86253;de;decidim.amendments.publish_draft.error;Es gab ein Problem bei der Veröffentlichung der Anpassung.
+86254;de;decidim.amendments.publish_draft.success;Das Quartierprojekt wurde erfolgreich angepasst.
+86255;de;decidim.amendments.update_draft.error;Beim Aktualisierung der Anpassung ist ein Fehler aufgetreten.
+86256;de;decidim.amendments.update_draft.success;Quartierprojekt wurde erfolgreich aktualisiert.
+86257;de;decidim.amendments.withdraw.error;Die Anpassung konnte nicht zurückgezogen werden.
+86258;de;decidim.amendments.withdraw.success;Die Anpassung wurde erfolgreich zurückgezogen.
+86259;de;decidim.amendments.wizard_step_form.steps.1;Quartierprojekt anpassen
+86260;de;decidim.amendments.wizard_step_form.steps.2;Quartierprojekt vergleichen
+86261;de;decidim.amendments.wizard_step_form.steps.3;Quartierprojekt vervollständigen
+86262;de;decidim.amendments.wizard_step_form.steps.4;Angepasstes Quartierprojekt veröffentlichen
+86263;de;decidim.application.documents.related_documents;Dokumente
+86264;de;decidim.endorsable.endorsements;Empfehlungen
+86265;de;decidim.help.participatory_spaces.participatory_processes.contextual;"<p>Ein <strong>Partizipationsprozess</strong> ist eine Folge von Partizipations-Aktivitäten (z.B. zuerst eine Umfrage ausfüllen, dann Vorschläge machen, diese face-to-face oder in virtuellen Events diskutieren, und sie schliesslich priorisieren) mit dem Ziel, ein bestimmtes Thema zu definieren und darüber zu entscheiden.</p> <p>Beispiele für partizipative Prozesse sind: ein Verfahren zur Wahl von Ausschussmitgliedern (bei dem die Kandidaturen zuerst präsentiert, anschliessend debattiert und schliesslich eine Kandidatur ausgewählt wird), die Bürgerhaushalte (bei denen Vorschläge gemacht, wirtschaftlich bewertet und mit dem verfügbaren Geld abgestimmt werden), ein strategischer Planungsprozess, die gemeinschaftliche Ausarbeitung einer Vorschrift oder Norm, die Gestaltung eines städtischen Raums oder die Erstellung eines öffentlichen Planes.</p>
+"
+86266;de;activemodel.attributes.proposal.category_id;Quartier
+86267;de;activemodel.attributes.proposal.has_address;Mein Quartierprojekt findet an dieser Adresse statt:
+86268;de;activemodel.attributes.proposal.user_group_id;Quartierprojekt einreichen unter
+86269;de;activemodel.attributes.proposals_copy.copy_proposals;Ich verstehe, dass dies alle Projekte von der ausgewählten Komponente in die aktuelle Komponente importiert und dass diese Aktion nicht rückgängig gemacht werden kann.
+86270;de;activemodel.models.decidim/proposals/accepted_proposal_event;Quartierprojekt zur Abstimmung zugelassen
+86271;de;activemodel.models.decidim/proposals/rejected_proposal_event;Quartierprojekt nicht zur Abstimmung zugelassen
+86272;de;decidim.admin.filters.proposals.is_emendation_true.values.true;Änderungsvorschläge
+86273;de;decidim.admin.filters.proposals.state_eq.values.accepted;Zur Abstimmung zugelassen
+86274;de;decidim.admin.filters.proposals.state_eq.values.evaluating;Konkretisierung erforderlich
+86275;de;decidim.admin.filters.proposals.state_eq.values.rejected;Nicht zur Abstimmung zugelassen
+86276;de;decidim.components.proposals.actions.amend;Quartierprojekt anpassen
+86277;de;decidim.components.proposals.actions.endorse;Mitmachen
+86278;de;decidim.components.proposals.settings.global.amendments_wizard_help_text;Hilfetext bei Änderungsvorschlägen
+86279;de;decidim.components.proposals.settings.global.new_proposal_body_template;Vorlage für Inhalt von neuen Vorschlägen
+86280;de;decidim.components.proposals.settings.global.participatory_texts_enabled_readonly;Die Interaktion mit dieser Einstellung ist nicht möglich, wenn Vorschläge bestehen. Bitte erstellen Sie eine neue „Vorschlagskomponente“, wenn Sie diese Funktion aktivieren möchten, oder verwerfen Sie alle importierten Vorschläge im Menü „Beteiligungstexte“, wenn Sie diese Funktion deaktivieren möchten.
+86281;de;decidim.components.proposals.settings.step.amendment_creation_enabled;Änderungsvorschläge erstellen aktiviert
+86282;de;decidim.components.proposals.settings.step.amendment_promotion_enabled;Promotion von Änderungsvorschlägen aktiviert
+86283;de;decidim.components.proposals.settings.step.amendment_reaction_enabled;Reaktionen auf Änderungsvorschläge aktiviert
+86284;de;decidim.components.proposals.settings.step.amendments_visibility;Sichtbarkeit von Änderungsvorschlägen
+86285;de;decidim.components.proposals.settings.step.endorsements_blocked;Unterstützungen blockiert
+86286;de;decidim.components.proposals.settings.step.endorsements_enabled;Unterstützungen aktiviert
+86287;de;decidim.proposals.admin.proposals.form.select_a_category;Quartier auswählen
+86288;de;activemodel.attributes.project.proposals;Projekte
+86289;de;decidim.proposals.admin.proposals.show.endorsements_count;Anzahl Mitmachende
+86290;de;decidim.events.proposals.proposal_accepted.affected_user.email_outro;"From October 25th to November 7th 2021, all Zurich residents will be able to vote for their favourite ideas. From next Monday, October 25th, you will find promotional material on the Innovatives Quartierbudget webpage to promote your city idea and get as many votes as possible. 
+"
+86291;de;decidim.events.proposals.proposal_accepted.affected_user.email_subject;Dein Quartierprojekt wurde zur Abstimmung zugelassen
+86292;de;decidim.events.proposals.proposal_accepted.affected_user.notification_title;"Dein Quartierprojekt <a href=""%{resource_path}"">%{resource_title}</a> wurde von der Stadt Winterthur auf ihre Machbarkeit überprüft und zur Abstimmung zugelassen."
+86293;de;decidim.events.proposals.proposal_accepted.follower.notification_title;"Das Quartierprojekt <a href=""%{resource_path}"">%{resource_title}</a> wurde von der Stadt Winterthur auf ihre Machbarkeit überprüft und zur Abstimmung zugelassen."
+86294;de;decidim.events.proposals.proposal_evaluating.affected_user.email_intro;"Dein Quartierprojekt ""%{resource_title}"" wurde von der städtischen Begleitgruppe geprüft. Für die Konkretisierungsphase haben sie dir erste Inputs mitgegeben. Weitere Information erhältst du von der Urban Equipe."
+86295;de;decidim.events.proposals.proposal_evaluating.affected_user.email_outro;Du hast diese Benachrichtigung erhalten, weil du das Quartierprojekt «%{resource_title}» erstellt hast.
+86296;de;decidim.events.proposals.proposal_evaluating.affected_user.email_subject;Dein Quartierprojekt wurde bewertet
+86297;de;decidim.events.proposals.proposal_evaluating.affected_user.notification_title;"Dein Quartierprojekt ""%{resource_title}"" wurde von der städtischen Begleitgruppe geprüft. Für die Konkretisierungsphase haben sie dir erste Inputs mitgegeben. Weitere Information erhältst du von der Urban Equipe."
+86298;de;decidim.events.proposals.proposal_evaluating.follower.email_intro;Das Quartierprojekt «%{resource_title}» wurde von der städtischen Begleitgruppe überprüft. Hier kannst du das Projekt anschauen und mitdiskutieren:
+86299;de;decidim.proposals.proposals.edit.select_a_category;Wähle das Quartier aus, für das du dein Quartierprojekt einreichen möchtest.
+86300;de;decidim.events.proposals.proposal_evaluating.follower.email_outro;"Du hast diese Benachrichtigung erhalten, weil du dem Quartierprojekt «%{resource_title}» folgst. Falls du keine solchen Benachrichtigungen mehr erhalten möchten, besuche den angegeben Link und drücke auf ""Nicht mehr folgen""."
+86301;de;decidim.events.proposals.proposal_evaluating.follower.email_subject;Ein Quartierprojekt, der du folgst, wurde geprüft.
+86302;de;decidim.proposals.proposals.preview.announcement_title;Dein Quartierprojekt wurde als Entwurf gespeichert
+86303;de;decidim.events.proposals.proposal_rejected.affected_user.notification_title;"Dein Quartierprojekt <a href=""%{resource_path}"">%{resource_title}</a> kann leider nicht zur Abstimmung zugelassen werden."
+86304;de;decidim.events.proposals.proposal_rejected.follower.email_intro;"Das Quartierprojekt ""%{resource_title}"" kann leider nicht zur Abstimmung zugelassen werden. "
+86305;de;decidim.events.proposals.proposal_rejected.follower.email_outro;"Du hast diese Benachrichtigung erhalten, weil du ""%{resource_title}"" folgst. Falls du keine solchen Benachrichtigungen mehr erhalten möchten, besuche den angegeben Link."
+86306;de;decidim.events.proposals.proposal_rejected.follower.email_subject;Ein Quartierprojekt, der du du folgst, kann leider nicht zur Abstimmung zugelassen werden.
+86307;de;decidim.events.proposals.proposal_rejected.follower.notification_title;"Das Quartierprojekt <a href=""%{resource_path}"">%{resource_title}</a> kann leider nicht zur Abstimmung zugelassen werden."
+86308;de;decidim.events.proposals.voting_enabled.email_intro;Du kannst für die Quartierprojekte in %{participatory_space_title} abstimmen! Mach mit auf:
+86309;de;decidim.events.proposals.voting_enabled.email_subject;In %{participatory_space_title} ist es jetzt möglich, für Vorschläge abzustimmen
+86310;de;decidim.gamification.badges.accepted_proposals.description;Dieses Abzeichen wird gewährt, wenn Sie neue Vorschläge einbringen und diese angenommen werden.
+86311;de;decidim.gamification.badges.accepted_proposals.next_level_in;Erhalten Sie %{score} weitere Vorschläge, um das nächste Level zu erreichen!
+86312;de;decidim.gamification.badges.proposal_votes.description;Dieses Abzeichen wird gewährt, wenn Sie Vorschläge anderer Personen unterstützen.
+86313;de;decidim.gamification.badges.proposal_votes.next_level_in;Unterstütze %{score} weitere Vorschläge, um das nächste Level zu erreichen!
+86314;de;decidim.gamification.badges.proposals.description;Dieses Abzeichen wird gewährt, wenn Sie aktiv an neuen Vorschlägen teilnehmen.
+86315;de;decidim.gamification.badges.proposals.next_level_in;Erstellen Sie %{score} weitere Vorschläge, um das nächste Level zu erreichen!
+86316;de;decidim.metrics.endorsements.object;Anpassungen
+86317;de;decidim.metrics.endorsements.title;Befürwortungen
+86318;de;decidim.proposals.actions.new;Neues Quartierprojekt
+86319;de;decidim.proposals.actions.show;Quartierprojekt anzeigen
+86320;de;decidim.proposals.admin.participatory_texts.import.success;Herzlichen Glückwunsch, die folgenden Abschnitte wurden aus dem importierten Dokument analysiert, sie wurden in Vorschläge konvertiert. Jetzt können Sie alles überprüfen und anpassen, bevor Sie es veröffentlichen.
+86321;de;decidim.proposals.admin.participatory_texts.index.info_1;Die folgenden Abschnitte wurden aus dem importierten Dokument analysiert, sie wurden in Vorschläge konvertiert. Jetzt können Sie alles überprüfen und anpassen, bevor Sie es veröffentlichen.
+86322;de;decidim.proposals.admin.proposal_answers.form.accepted;Zur Abstimmung zugelassen
+86323;de;decidim.proposals.admin.proposal_answers.form.evaluating;Konkretisierung notwendig
+86324;de;decidim.proposals.admin.proposal_answers.form.rejected;Nicht zur Abstimmung zugelassen
+86325;de;decidim.proposals.admin.proposals.show.endorsers;Mitmachende
+86326;de;decidim.proposals.admin.proposals.update_category.select_a_category;Wähle das Quartier aus, in dem du dein Quartierprojekt umsetzen möchtest.
+86327;de;decidim.proposals.answers.accepted;Zur Abstimmung zugelassen
+86328;de;decidim.proposals.answers.evaluating;Konkretisierung notwendig
+86329;de;decidim.proposals.answers.rejected;Nicht zur Abstimmung zugelassen
+86330;de;decidim.proposals.application_helper.filter_state_values.accepted;Zur Abstimmung zugelassen
+86331;de;decidim.proposals.application_helper.filter_state_values.evaluating;Konkretisierung notwendig
+86332;de;decidim.proposals.application_helper.filter_state_values.rejected;Nicht zur Abstimmung zugelassen
+86333;de;decidim.proposals.application_helper.filter_type_values.amendments;Angepasste Quartierprojekte
+86334;de;decidim.proposals.collaborative_drafts.filters.amendment;Angepasste Quartierprojekte
+86335;de;decidim.proposals.models.proposal.fields.category;Quartier
+86336;de;decidim.proposals.proposals.complete.send;Vorschau anzeigen
+86337;de;decidim.proposals.proposals.complete.title;Quartierprojekt vervollständigen
+86338;de;decidim.proposals.proposals.dynamic_map_instructions.instructions;<h3>Position aktualisieren</h3><p>Falls du bereits ganz genau weisst, wo dein Projekt stattfindent (z.B. in einem Hinterhof), kannst du den Marker hier noch etwas präziser setzen. Falls du ihn verschiebst, bestätige deine Auswahl mit «Position aktualisieren»</p>
+86339;de;decidim.proposals.proposals.edit.add_documents;Der Anhang (z.B. .pdf) wird öffentlich bei deinem Projekt veröffentlicht.
+86340;de;decidim.proposals.proposals.edit.attachment_legend;(Optional) Anhang hochladen
+86341;de;decidim.proposals.proposals.edit.gallery_legend;(Optional) Bild hinzufügen
+86342;de;decidim.proposals.proposals.edit_draft.title;Quartierprojekt bearbeiten
+86343;de;decidim.proposals.proposals.filters.category;Quartier
+86344;de;decidim.proposals.proposals.filters.my_proposals;Eigene Projekte
+86345;de;decidim.proposals.proposals.index.new_proposal;Neues Quartierprojekt
+86346;de;decidim.proposals.proposals.index.see_all_withdrawn;Sieh dir alle zurückgezogenen Quartierprojekte an.
+86347;de;decidim.proposals.proposals.index.view_proposal;Quartierprojekt anzeigen
+86348;de;decidim.proposals.proposals.new.title;Neues Quartierprojekt einreichen
+86349;de;decidim.proposals.proposals.orders.label;Quartierprojekte sortieren nach:
+86350;de;decidim.proposals.proposals.orders.most_endorsed;Anzahl Mitmachende
+86351;de;decidim.proposals.proposals.preview.announcement_body;Dein Quartierprojekt wurde als Entwurf gespeichert. Du siehst unten eine Vorschau deines Quartierprojekts. Überprüfe, ob das Projekt vollständig ist und ob die Bilder / Anhänge hochgeladen wurden (falls du dies tun möchtest).
+86352;de;decidim.budgets.projects.project.you_voted;Für dieses Projekt hast du abgestimmt.
+86353;de;decidim.budgets.budgets_list.cancel_order.more_than_one;Stimme löschen und neu abstimmen
+86354;de;decidim.budgets.projects.budget_summary.cancel_order;Stimmen löschen und neu abstimmen
+86355;de;decidim.orders.checkout.success_no_left_budgets_html;Du hast erfolgreich abgestimmt.
+86366;de;decidim.linked_resource_from.included_in;Weiterentwickelt zu:
+86367;de;decidim.filters.linked_classes.project;Eingegebene Idee

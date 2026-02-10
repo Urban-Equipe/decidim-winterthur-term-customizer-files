@@ -1,0 +1,10 @@
+id;locale;key;value
+84462;de;activemodel.attributes.participatory_process.related_process_ids;Zugehöriger Mitwirkungsprozess
+84463;de;activemodel.attributes.assembly.participatory_processes_ids;Zugehöriger Mitwirkungsprozess
+84464;de;activemodel.attributes.participatory_process_group.participatory_process_ids;Zugehöriger Mitwirkungsprozess
+84465;de;activemodel.attributes.conference.participatory_processes_ids;Zugehöriger Mitwirkungsprozess
+84466;de;decidim.participatory_processes.admin.participatory_processes.form.related_processes;Zugehöriger Mitwirkungsprozess
+84467;de;decidim.participatory_processes.content_blocks.related_processes.name;Zugehöriger Mitwirkungsprozess
+84468;de;activerecord.models.decidim/participatory_process.other;Zugehöriger Mitwirkungsprozess
+84469;de;activerecord.models.decidim/participatory_process.one;Mitwirkungsprozess
+84470;de;decidim.participatory_processes.show.related_processes;Zugehöriger Mitwirkungsprozess

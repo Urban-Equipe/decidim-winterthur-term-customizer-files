@@ -1,0 +1,52 @@
+id;locale;key;value
+84844;de;decidim.admin.share_tokens.share_tokens.empty;"Es gibt keine aktive Linkfreigabe. Wählen Sie im Komponentenmenü die entsprechende Komponente und drücken Sie auf ""Teilen"" (Pfeil-Symbol). Die Komponente wird geöffnet und Sie können den Link aus der Browser-Adresszeile kopieren."
+84845;de;decidim.admin.share_tokens.share_tokens.help;Mit der Linkfreigabe können Sie einen geheimen Link erstellen, den Sie versenden können. Die Seite wird nicht veröffentlicht, sondern kann nur über den angegebenen Link angesehen werden. Die Linkfreigabe wird jeweils für 24 Stunden aktiviert, danach muss ein neuer Link erstellt werden.
+84846;de;decidim.admin.share_tokens.actions.confirm_destroy;Sind Sie sicher, dass Sie diese Linkfreigabe löschen wollen?
+84847;de;decidim.admin.share_tokens.destroy.error;Beim Löschen der Linkfreigabe ist ein Fehler aufgetreten.
+84848;de;decidim.admin.share_tokens.destroy.success;Linkfreigabe wurde erfolgreich gelöscht.
+84849;de;decidim.admin.share_tokens.share_tokens.title;Linkfreigabe
+84850;de;decidim.admin.share_tokens.actions.destroy;Löschen
+84851;de;decidim.admin.share_tokens.actions.share;Teilen
+84852;de;decidim.admin.menu.share_tokens;Linkfreigabe
+84853;de;decidim.admin.models.share_token.fields.actions;Aktionen
+84854;de;decidim.admin.models.share_token.fields.expires_at;Läuft ab am
+84855;de;decidim.admin.models.share_token.fields.registered_only;Nur Registrierte?
+84856;de;decidim.admin.models.share_token.fields.times_used;Anzahl Anwendungen
+84857;de;decidim.admin.models.share_token.fields.token;Linkfreigaben
+84858;de;decidim.admin.share_tokens.actions.copy_link;Link kopieren
+84859;de;decidim.admin.share_tokens.actions.edit;Bearbeiten
+84860;de;decidim.admin.share_tokens.actions.preview;Vorschau
+84861;de;decidim.admin.share_tokens.create.invalid;Beim Erstellen des Zugangslinks ist ein Problem aufgetreten.
+84862;de;decidim.admin.share_tokens.create.success;Linkfreigabe erfolgreich erstellt.
+84863;de;decidim.admin.share_tokens.edit.title;Zugangslinks bearbeiten für: %{name}
+84864;de;decidim.admin.share_tokens.edit.update;Aktualisieren
+84865;de;decidim.admin.share_tokens.form.automatic;Automatisch
+84866;de;decidim.admin.share_tokens.form.custom;Personalisiert
+84867;de;decidim.admin.share_tokens.form.custom_expiration;Benutzerdefiniertes Ablaufen
+84868;de;decidim.admin.share_tokens.form.custom_token;Benutzerdefiniertes Wort
+84869;de;decidim.admin.share_tokens.form.expires_at;Läuft ab am
+84870;de;decidim.admin.share_tokens.form.false;Nein
+84871;de;decidim.admin.share_tokens.form.never_expire;Niemals
+84872;de;decidim.admin.share_tokens.form.registered_only;Nur registrierte?
+84873;de;decidim.admin.share_tokens.form.token;Zugangsschlüssel
+84874;de;decidim.admin.share_tokens.index.back_to_share_tokens;Zurück zu den Zugangslinks
+84875;de;decidim.admin.share_tokens.index.copied;Zugangslink kopiert!
+84876;de;decidim.admin.share_tokens.index.copy_message;Der Text wurde erfolgreich in die Zwischenablage kopiert.
+84877;de;decidim.admin.share_tokens.index.create_new_token;Einen ersten Zugangslink erstellen!
+84878;de;decidim.admin.share_tokens.index.empty_html;Keine aktiven Zugangslinks vorhanden. %{new_token_link}
+84879;de;decidim.admin.share_tokens.index.never;Niemals
+84880;de;decidim.admin.share_tokens.index.new_share_token_button;Neue Linkfreigabe
+84881;de;decidim.admin.share_tokens.index.share_tokens_help_html;"Erstellen und teilen Sie einen Zugangslink, um anderen die Ansicht dieser unveröffentlichten Ressource zu ermöglichen.
+Zugangslinks können z.B. nur für registrierte Teilnehmer gültig sein oder falls nötig über ein Ablaufdatum verfügen.
+Um einen neuen Zugangslink mit jemandem zu teilen, erstellen Sie ihn und kopieren Sie dann den Link mit dem Aktionssymbol ""%{clipboard} Zwischenablage""."
+84882;de;decidim.admin.share_tokens.index.title;Linkfreigaben für: %{name}
+84883;de;decidim.admin.share_tokens.new.create;Erstellen
+84884;de;decidim.admin.share_tokens.new.title;Neue Linkfreigabe für: %{name}
+84885;de;decidim.admin.share_tokens.update.error;Bei der Aktualisierung dieses Zugangs ist ein Problem aufgetreten.
+84886;de;decidim.admin.share_tokens.update.success;Zugangslink erfolgreich aktualisiert.
+84887;de;decidim.admin_log.share_token.create;%{user_name} hat eine Linkfreigabe in %{space_name} erstellt
+84888;de;decidim.admin_log.share_token.create_with_space;%{user_name} hat einen Zugangslink für %{resource_name} in %{space_name} erstellt
+84889;de;decidim.admin_log.share_token.delete;%{user_name} hat einen Zugangslink in %{space_name} gelöscht
+84890;de;decidim.admin_log.share_token.delete_with_space;%{user_name} hat einen Zugangslink für %{resource_name} in %{space_name} gelöscht
+84891;de;decidim.admin_log.share_token.update;%{user_name} hat einen Zugangslink in %{space_name} aktualisiert
+84892;de;decidim.admin_log.share_token.update_with_space;%{user_name} hat einen Zugangslink für %{resource_name} in %{space_name} aktualisiert
