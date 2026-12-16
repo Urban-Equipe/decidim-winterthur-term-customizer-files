@@ -3,7 +3,7 @@ id;locale;key;value
 83216;de;decidim.scopes.picker.currently_selected;Aktuell ausgewähltes Thema
 83217;de;decidim.scopes.prompt;Wählen Sie ein Thema aus
 83218;de;activemodel.attributes.result.decidim_scope_id;Thema
-83219;de;decidim.accountability.import_mailer.import.success;Ergebnisse wurden erfolgreich importiert. Sie könne die Ergebnisse über die Administrationsoberfläche aufrufen.
+83219;de;decidim.accountability.import_mailer.import.success;Ergebnisse wurden erfolgreich importiert. Sie können die Ergebnisse über die Administrationsoberfläche aufrufen.
 83220;de;decidim.accountability.last_activity.new_result_at_html;<span>Neues Ergebnis bei %{link}</span>
 83221;de;decidim.accountability.results.filters.scopes;Themen
 83222;de;decidim.accountability.results.show.stats.meetings;Veranstaltungen
@@ -193,7 +193,7 @@ id;locale;key;value
 83408;de;decidim.events.blogs.post_created.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie""%{participatory_space_title}"" folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
 83409;de;activemodel.attributes.project.decidim_scope_id;Projektleitung
 83410;de;decidim.budgets.budgets_list.cancel_order.more_than_one;löschen Sie Ihre Stimme am %{name} und beginnen Sie neu
-83411;de;decidim.budgets.order_summary_mailer.order_summary.subject;Sie haben hier abgestummen: %{space_name}
+83411;de;decidim.budgets.order_summary_mailer.order_summary.subject;Sie haben hier abgestimmt: %{space_name}
 83412;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space;Sie haben für das Budget «%{budget_name}» von %{space_name} abgestimmt.
 83413;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space_with_scope;Sie haben für das Budget «%{budget_name}» von %{space_name} im Rahmen des Themas %{scope_name} (%{scope_type}) abgestimmt.
 83414;de;decidim.budgets.projects.budget_confirm.are_you_sure;Wenn Sie Ihre Meinung ändern, können Sie Ihre Stimme nachträglich ändern.
@@ -323,23 +323,23 @@ Für uns ist es sehr wichtig, dass wir Sie gelegentlich kontaktieren können, um
 83534;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.admin_in_group;Sie haben diese Benachrichtigung erhalten, weil Sie Administrator:in von %{group} sind.
 83535;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.greeting;Hallo, %{recipient}!
 83536;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.intro;%{manager} hat eine Unterhaltung im Namen von %{group} begonnen. Klicke hier, um diese anzuzeigen:
-83537;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, in dem Sie auf den angegeben Link klicken.
+83537;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, indem Sie auf den angegebenen Link klicken.
 83538;de;decidim.messaging.conversation_mailer.comanagers_new_message.admin_in_group;Sie haben diese Benachrichtigung erhalten, weil Sie Administrator:in von %{group} sind.
-83539;de;decidim.messaging.conversation_mailer.comanagers_new_message.outro;This message was sent automatically. Please do not reply by e-mail, but directly via the platform by clicking on the link provided.
+83539;de;decidim.messaging.conversation_mailer.comanagers_new_message.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, indem Sie auf den angegebenen Link klicken.
 83540;de;decidim.messaging.conversation_mailer.new_conversation.greeting;Hallo, %{recipient}!
 83541;de;decidim.messaging.conversation_mailer.new_conversation.intro;%{sender} hat eine neue Unterhaltung mit Ihnen begonnen. Klicken Sie hier, um sie zu sehen:
-83542;de;decidim.messaging.conversation_mailer.new_conversation.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, in dem Sie auf den angegebenen Link klicken.
+83542;de;decidim.messaging.conversation_mailer.new_conversation.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, indem Sie auf den angegebenen Link klicken.
 83543;de;decidim.messaging.conversation_mailer.new_group_conversation.admin_in_group;Sie haben diese Benachrichtigung erhalten, weil Sie Administrator:in von %{group} sind.
 83544;de;decidim.messaging.conversation_mailer.new_group_conversation.greeting;Hallo, %{recipient}!
 83545;de;decidim.messaging.conversation_mailer.new_group_conversation.intro;%{sender} hat eine neue Unterhaltung mit der Gruppe %{group} begonnen. Klicken Sie hier, um diese anzuzeigen:
-83546;de;decidim.messaging.conversation_mailer.new_group_conversation.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, in dem Sie auf den angegebenen Link klicken.
+83546;de;decidim.messaging.conversation_mailer.new_group_conversation.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, indem Sie auf den angegebenen Link klicken.
 83547;de;decidim.messaging.conversation_mailer.new_group_message.admin_in_group;Sie haben diese Benachrichtigung erhalten, weil Sie Administrator:in von %{group} sind.
 83548;de;decidim.messaging.conversation_mailer.new_group_message.greeting;Hallo, %{recipient}!
 83549;de;decidim.messaging.conversation_mailer.new_group_message.intro;%{sender} hat neue Nachrichten in einer Unterhaltung mit der Gruppe %{group} gesendet. Klicken Sie hier, um diese anzuzeigen:
-83550;de;decidim.messaging.conversation_mailer.new_group_message.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, in dem Sie auf den angegebenen Link klicken.
+83550;de;decidim.messaging.conversation_mailer.new_group_message.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, indem Sie auf den angegebenen Link klicken.
 83551;de;decidim.messaging.conversation_mailer.new_message.greeting;Hallo, %{recipient}!
 83552;de;decidim.messaging.conversation_mailer.new_message.intro;%{sender} hat neue Nachrichten in Ihrer Konversation gepostet. Klicken Sie hier, um sie zu sehen:
-83553;de;decidim.messaging.conversation_mailer.new_message.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, in dem Sie auf den angegebenen Link klicken.
+83553;de;decidim.messaging.conversation_mailer.new_message.outro;Diese Nachricht wurde automatisch versendet. Bitte antworten Sie nicht per Mail, sondern direkt über die Plattform, indem Sie auf den angegebenen Link klicken.
 83554;de;decidim.newsletter_mailer.newsletter.note;"Sie haben diese E-Mail erhalten, weil Sie den Newsletter auf «%{organization_name}» abonniert haben. Den Empfang von Benachrichtigungen können Sie bei Ihren<a href=""%{link}"">Benachrichtigungseinstellungen</a> anpassen."
 83555;de;decidim.newsletter_mailer.newsletter.see_on_website;"Kann diese E-Mail nicht korrekt angezeigt werden?  <a href=""%{link}"" target=""_blank"">Auf der Webseite anschauen.</a>"
 83556;de;decidim.newsletter_mailer.newsletter.unsubscribe;"Wenn Sie den Newsletter gar nicht mehr erhalten möchten, können Sie ihn hier <a href=""%{link}"" target=""_blank"" class=""unsubscribe"">abbestellen</a>."
@@ -396,7 +396,7 @@ Ihr Konto wird erst erstellt, wenn Sie auf den obigen Link zugreifen und Ihren K
 83606;de;devise.mailer.invitation_instructions.invited_you_as_admin;%{invited_by} hat Sie als Admin von %{application} eingeladen.
 83607;de;devise.mailer.invitation_instructions.invited_you_as_private_user;%{invited_by} hat Sie als private:n Benutzer:in von %{application} eingeladen.
 83608;de;devise.mailer.invitation_instructions.someone_invited_you;Jemand hat Sie zu %{application} eingeladen. Sie können es über den folgenden Link akzeptieren.
-83609;de;devise.mailer.invitation_instructions.someone_invited_you_as_admin;Jemand hat Sie als Admin von %{application}eingeladen, Sie können es über den untenstehenden Link akzeptieren.
+83609;de;devise.mailer.invitation_instructions.someone_invited_you_as_admin;Jemand hat Sie als Admin von %{application} eingeladen, Sie können es über den untenstehenden Link akzeptieren.
 83610;de;devise.mailer.invitation_instructions.someone_invited_you_as_private_user;Jemand hat Sie als Teilnehmende eines privaten Prozesses von %{application} eingeladen.
 83611;de;devise.mailer.invite_admin.subject;%{organization}: Einladung zur Teilnahme als Administrator:in
 83612;de;devise.mailer.invite_collaborator.subject;Sie wurden zu %{organization} eingeladen!
@@ -479,7 +479,7 @@ Ihr Konto wird erst erstellt, wenn Sie auf den obigen Link zugreifen und Ihren K
 83690;de;decidim.events.meetings.meeting_closed.follower.notification_title;"Für die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> wurde ein Abschlussbericht veröffentlicht."
 83691;de;decidim.events.meetings.meeting_created.button_text;Anmeldung
 83692;de;decidim.events.meetings.meeting_created.email_intro;Für «%{participatory_space_title}»  wurde eine neue Veranstaltung erstellt: «%{resource_title}»
-83693;de;decidim.events.meetings.meeting_created.email_outro;"SIe haben diese Benachrichtigung erhalten, weil Sie ""%{participatory_space_title}"" folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+83693;de;decidim.events.meetings.meeting_created.email_outro;"Sie haben diese Benachrichtigung erhalten, weil Sie ""%{participatory_space_title}"" folgen. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://Co-Kreation Winterthur/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
 83694;de;decidim.events.meetings.meeting_created.email_subject;%{participatory_space_title}: Neue Veranstaltung
 83695;de;decidim.events.meetings.meeting_created.notification_title;"Die Veranstaltung <a href=""%{resource_path}"">%{resource_title}</a> wurde zu %{participatory_space_title} hinzugefügt"
 83696;de;decidim.events.meetings.meeting_registration_confirmed.notification_title;"Herzlichen Dank für Ihre Anmeldung für die Veranstaltung <a href=""%{resource_url}"">«%{resource_title}»</a>. Ihr Registrierungscode ist %{registration_code}. Dieser Code dient dazu, Ihre Anmeldung durch uns zu bestätigen."
@@ -662,7 +662,7 @@ Ihr Konto wird erst erstellt, wenn Sie auf den obigen Link zugreifen und Ihren K
 83874;de;decidim.components.proposals.settings.global.default_sort_order_options.most_voted;Meiste Stimmen
 83875;de;decidim.components.proposals.settings.global.default_sort_order_options.with_more_authors;Anzahl Autoren und Autorinnen
 83876;de;decidim.components.proposals.settings.global.geocoding_enabled;Lokalisierung aktiviert: Vorschläge können verortet werden
-83877;de;decidim.components.proposals.settings.global.participatory_texts_enabled_readonly;Sie können diese Funktion nicht aktivieren, wenn bereits Vorschläge in dieser Komponente erstellt wurden. Erstellen SIe eine neues Vorschlagsmodul in den Komponenteneinstellungen.
+83877;de;decidim.components.proposals.settings.global.participatory_texts_enabled_readonly;Sie können diese Funktion nicht aktivieren, wenn bereits Vorschläge in dieser Komponente erstellt wurden. Erstellen Sie ein neues Vorschlagsmodul in den Komponenteneinstellungen.
 83878;de;decidim.components.proposals.settings.global.proposal_answering_enabled;Vorschlagsbeantwortung aktiviert
 83879;de;decidim.components.proposals.settings.global.proposal_edit_before_minutes;Vorschläge können von Autor:innen innerhalb dieser Anzahl Minuten bearbeitet werden. Danach müssen sie per Änderungsvorschlag (siehe unten) angepasst werden.
 83880;de;decidim.components.proposals.settings.global.proposal_length;Maximale Anzahl Zeichen im Beschreibungstext
@@ -731,7 +731,7 @@ Ihr Konto wird erst erstellt, wenn Sie auf den obigen Link zugreifen und Ihren K
 83943;de;decidim.proposals.collaborative_drafts.wizard_aside.info;Sie erstellen einen <strong>kollaborativen Entwurf</strong>.
 83944;de;decidim.proposals.create.success;Der Vorschlag wurde erfolgreich erstellt. Vergleichen Sie nun, ob bereits ähnliche Vorschläge bestehen.
 83945;de;decidim.proposals.models.proposal.fields.scope;Thema
-83946;de;decidim.proposals.proposals.compare.no_similars_found;Es konnten keine ähnliche Vorschläge gefunden werden. Sie können Ihren Vorschlag nun veröffentlichen.
+83946;de;decidim.proposals.proposals.compare.no_similars_found;Es konnten keine ähnlichen Vorschläge gefunden werden. Sie können Ihren Vorschlag nun veröffentlichen.
 83947;de;decidim.proposals.proposals.dynamic_map_instructions.description;"Die Koordinaten werden aktualisiert, sobald Sie auf ""Vorschau"" klicken. Die angezeigte Adresse ändert sich jedoch nicht."
 83948;de;decidim.proposals.proposals.filters.scope;Thema
 83949;de;decidim.proposals.proposals.index.see_all_withdrawn;Sehen Sie sich alle zurückgezogenen Vorschläge an.

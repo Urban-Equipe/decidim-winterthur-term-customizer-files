@@ -5,8 +5,8 @@ id;locale;key;value
 84027;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space;Sie haben für das Budget «%{budget_name}» im Mitwirkungsprozess «%{space_name}» abgestimmt.
 84028;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space_with_scope;Sie haben für das Budget «%{budget_name}» im Mitwirkungsprozess «%{space_name}» innerhalb des Bereichs «%{scope_name} (%{scope_type})» abgestimmt.
 84029;de;decidim.blogs.last_activity.new_post_at_html;<span>Neuer Blogbeitrag im Mitwirkungsprozess «%{link}»</span>
-84030;de;decidim.admin.participatory_space_private_users.create.success;Participatory Space Privater Benutzenderzugriff erfolgreich erstellt.
-84031;de;decidim.admin.participatory_space_private_users.destroy.success;Participatory Space Privater Benutzendenzugriff wurde erfolgreich zerstört.
+84030;de;decidim.admin.participatory_space_private_users.create.success;Zugriff für private Teilnehmende wurde erfolgreich erstellt.
+84031;de;decidim.admin.participatory_space_private_users.destroy.success;Zugriff für private Teilnehmende wurde erfolgreich gelöscht.
 84032;de;decidim.admin.participatory_space_private_users.new.title;Private Teilnehmende hinzufügen
 84033;de;decidim.participatory_processes.show.private_space;Dies ist ein geschlossener Prozess
 84034;de;activemodel.attributes.assembly.private_space;Geschlossener Prozess
