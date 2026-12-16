@@ -1,5 +1,5 @@
 id;locale;key;value
-84122;de;decidim.events.meetings.meeting_closed.follower.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie der Veranstaltung «%{resource_title}» folgen. Sie können in ihren Profileinstellungen den Erhalt von Nachrichten anpassen.
+84122;de;decidim.events.meetings.meeting_closed.follower.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie der Veranstaltung «%{resource_title}» folgen. Sie können in Ihren Profileinstellungen den Erhalt von Nachrichten anpassen.
 84123;de;decidim.events.meetings.meeting_closed.affected_user.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie die Veranstaltung «%{resource_title}» (mit)organisiert haben.
 84124;de;decidim.meetings.type_of_meeting.in_person;Physisch
 84125;de;decidim.meetings.admin.agenda.agenda_item.up;Höher

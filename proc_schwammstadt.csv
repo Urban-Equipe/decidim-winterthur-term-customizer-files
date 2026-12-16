@@ -69,7 +69,7 @@ Du kannst sie hier ansehen <a href=%{answer_url} target=""_blank"">%{proposal_ti
 86393;de;decidim.proposals.admin.proposal_answers.form.evaluating;Wird bearbeitet
 86394;de;decidim.proposals.answers.evaluating;Wird bearbeitet
 86395;de;decidim.proposals.application_helper.filter_state_values.evaluating;Wird bearbeitet
-86396;de;decidim.proposals.proposals.show.withdraw_btn_hint;Sie können diese Idee zurückziehen, wenn Sie es sich anders überlegen, solange Sie keine Unterstützung erhalten haben. Die Idee wird nicht gelöscht, er erscheint in der Liste der zurückgezogenen Ideen.
+86396;de;decidim.proposals.proposals.show.withdraw_btn_hint;Sie können diese Idee zurückziehen, wenn Sie es sich anders überlegen, solange Sie keine Unterstützung erhalten haben. Die Idee wird nicht gelöscht, sie erscheint in der Liste der zurückgezogenen Ideen.
 86397;de;decidim.proposals.proposals.show.withdraw_confirmation_html;Sind Sie sicher, dass Sie diese Idee zurückziehen möchten?<br><br><strong>Diese Aktion kann nicht abgebrochen werden!</strong>
 86398;de;decidim.proposals.proposals.show.withdraw_proposal;Idee zurückziehen
 86399;de;decidim.components.awesome_map.settings.step.show_evaluating;In Bearbeitung befindliche Vorschläge anzeigen

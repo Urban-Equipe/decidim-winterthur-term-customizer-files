@@ -104,12 +104,12 @@ id;locale;key;value
 86207;de;decidim.budgets.budgets_list.finished_message;Du hast erfolgreich abgestimmt. Herzlichen Dank für deine Teilnahme!
 86208;de;decidim.budgets.budgets_list.if_change_opinion;Du hast für das falsche Budget abgestimmt oder möchtest deine Auswahl anpassen?
 86209;de;decidim.budgets.budgets_list.voted_on;Du hast für das Budget «%{links}» abgestimmt.
-86210;de;decidim.budgets.limit_announcement.limit_reached;"Du hast bereits in %{links} abgestimmt. Um über dieses Budget abstimmen zu können, musst du zunächste <a href=""%{landing_path}"">deine Stimmen löschen</a>."
+86210;de;decidim.budgets.limit_announcement.limit_reached;"Du hast bereits in %{links} abgestimmt. Um über dieses Budget abstimmen zu können, musst du zunächst <a href=""%{landing_path}"">deine Stimmen löschen</a>."
 86211;de;decidim.budgets.order_summary_mailer.order_summary.selected_projects;Herzlichen Dank! Folgende Projekte freuen sich über deine Stimme:
 86212;de;decidim.meetings.registrations.destroy.success;Du hast dich erfolgreich abgemeldet.
 86213;de;decidim.budgets.order_summary_mailer.order_summary.subject;Du hast auf %{space_name} abgestimmt
-86214;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space;Du hast für an der %{budget_name} der %{space_name} teilgenommen.
-86215;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space_with_scope;Du hast für an der %{budget_name} der %{space_name} teilgenommen.
+86214;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space;Du hast an der %{budget_name} der %{space_name} teilgenommen.
+86215;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space_with_scope;Du hast an der %{budget_name} der %{space_name} teilgenommen.
 86216;de;decidim.budgets.projects.budget_confirm.are_you_sure;Möchtest du für die ausgewählten Quartierprojekte abstimmen?
 86217;de;decidim.budgets.projects.budget_confirm.cancel;Nein, ich möchte Anpassungen vornehmen.
 86218;de;decidim.budgets.projects.budget_confirm.confirm;Ja, ich möchte abstimmen.
@@ -193,8 +193,7 @@ Weitere Informationen zur Abstimmung findest du im <a href=""https://deinklima.c
 86287;de;decidim.proposals.admin.proposals.form.select_a_category;Quartier auswählen
 86288;de;activemodel.attributes.project.proposals;Projekte
 86289;de;decidim.proposals.admin.proposals.show.endorsements_count;Anzahl Mitmachende
-86290;de;decidim.events.proposals.proposal_accepted.affected_user.email_outro;"From October 25th to November 7th 2021, all Zurich residents will be able to vote for their favourite ideas. From next Monday, October 25th, you will find promotional material on the Innovatives Quartierbudget webpage to promote your city idea and get as many votes as possible. 
-"
+86290;de;decidim.events.proposals.proposal_accepted.affected_user.email_outro;Du hast diese Benachrichtigung erhalten, weil du das Quartierprojekt «%{resource_title}» erstellt hast.
 86291;de;decidim.events.proposals.proposal_accepted.affected_user.email_subject;Dein Quartierprojekt wurde zur Abstimmung zugelassen
 86292;de;decidim.events.proposals.proposal_accepted.affected_user.notification_title;"Dein Quartierprojekt <a href=""%{resource_path}"">%{resource_title}</a> wurde von der Stadt Winterthur auf ihre Machbarkeit überprüft und zur Abstimmung zugelassen."
 86293;de;decidim.events.proposals.proposal_accepted.follower.notification_title;"Das Quartierprojekt <a href=""%{resource_path}"">%{resource_title}</a> wurde von der Stadt Winterthur auf ihre Machbarkeit überprüft und zur Abstimmung zugelassen."
@@ -204,12 +203,12 @@ Weitere Informationen zur Abstimmung findest du im <a href=""https://deinklima.c
 86297;de;decidim.events.proposals.proposal_evaluating.affected_user.notification_title;"Dein Quartierprojekt ""%{resource_title}"" wurde von der städtischen Begleitgruppe geprüft. Für die Konkretisierungsphase haben sie dir erste Inputs mitgegeben. Weitere Information erhältst du von der Urban Equipe."
 86298;de;decidim.events.proposals.proposal_evaluating.follower.email_intro;Das Quartierprojekt «%{resource_title}» wurde von der städtischen Begleitgruppe überprüft. Hier kannst du das Projekt anschauen und mitdiskutieren:
 86299;de;decidim.proposals.proposals.edit.select_a_category;Wähle das Quartier aus, für das du dein Quartierprojekt einreichen möchtest.
-86300;de;decidim.events.proposals.proposal_evaluating.follower.email_outro;"Du hast diese Benachrichtigung erhalten, weil du dem Quartierprojekt «%{resource_title}» folgst. Falls du keine solchen Benachrichtigungen mehr erhalten möchten, besuche den angegeben Link und drücke auf ""Nicht mehr folgen""."
+86300;de;decidim.events.proposals.proposal_evaluating.follower.email_outro;"Du hast diese Benachrichtigung erhalten, weil du dem Quartierprojekt «%{resource_title}» folgst. Falls du keine solchen Benachrichtigungen mehr erhalten möchtest, besuche den angegeben Link und drücke auf ""Nicht mehr folgen""."
 86301;de;decidim.events.proposals.proposal_evaluating.follower.email_subject;Ein Quartierprojekt, der du folgst, wurde geprüft.
 86302;de;decidim.proposals.proposals.preview.announcement_title;Dein Quartierprojekt wurde als Entwurf gespeichert
 86303;de;decidim.events.proposals.proposal_rejected.affected_user.notification_title;"Dein Quartierprojekt <a href=""%{resource_path}"">%{resource_title}</a> kann leider nicht zur Abstimmung zugelassen werden."
 86304;de;decidim.events.proposals.proposal_rejected.follower.email_intro;"Das Quartierprojekt ""%{resource_title}"" kann leider nicht zur Abstimmung zugelassen werden. "
-86305;de;decidim.events.proposals.proposal_rejected.follower.email_outro;"Du hast diese Benachrichtigung erhalten, weil du ""%{resource_title}"" folgst. Falls du keine solchen Benachrichtigungen mehr erhalten möchten, besuche den angegeben Link."
+86305;de;decidim.events.proposals.proposal_rejected.follower.email_outro;"Du hast diese Benachrichtigung erhalten, weil du ""%{resource_title}"" folgst. Falls du keine solchen Benachrichtigungen mehr erhalten möchtest, besuche den angegeben Link."
 86306;de;decidim.events.proposals.proposal_rejected.follower.email_subject;Ein Quartierprojekt, der du du folgst, kann leider nicht zur Abstimmung zugelassen werden.
 86307;de;decidim.events.proposals.proposal_rejected.follower.notification_title;"Das Quartierprojekt <a href=""%{resource_path}"">%{resource_title}</a> kann leider nicht zur Abstimmung zugelassen werden."
 86308;de;decidim.events.proposals.voting_enabled.email_intro;Du kannst für die Quartierprojekte in %{participatory_space_title} abstimmen! Mach mit auf:

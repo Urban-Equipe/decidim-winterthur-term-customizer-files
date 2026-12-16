@@ -20,7 +20,7 @@ id;locale;key;value
 84499;de;decidim.budgets.admin.proposals_imports.new.no_components;Es gibt keine weiteren Postkomponenten in diesem partizipativen Raum, um die Posts in Posts zu importieren.
 84500;de;decidim.resource_links.included_proposals.project_proposal;Posts in diesem Projekt
 84501;de;decidim.events.comments.comment_downvoted.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie der oder die Autor:in des Post sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://gemeinsamer.space/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
-84502;de;decidim.events.comments.comment_upvoted.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie der oder die Autor:in dieses Post sind. <br><br>Du möchten Sie nicht mehr per Mail benachrichtigt werden? <a href=""https://gemeinsamer.space/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
+84502;de;decidim.events.comments.comment_upvoted.email_outro;"Diese Nachricht wurde automatisch versendet. Sie haben diese Benachrichtigung erhalten, weil Sie der oder die Autor:in dieses Post sind. <br><br>Sie möchten nicht mehr per Mail benachrichtigt werden? <a href=""https://gemeinsamer.space/notifications_settings"">Hier gehts zu den <b>Einstellungen</b>.</a>"
 84503;de;decidim.admin.models.conference_user_role.roles.valuator;Facilitator
 84504;de;decidim.amendments.edit_draft.discard_confirmation;Bist du sicher, dass du diesen Änderungsvorschlag verwerfen möchtest?
 84505;de;decidim.amendments.wizard_step_form.steps.4;Veröffentlichen Sie Ihren Änderungsvorschlag
@@ -271,7 +271,7 @@ id;locale;key;value
 84747;de;decidim.proposals.models.proposal.fields.valuators;Facilitator
 84748;de;decidim.proposals.new.limit_reached;Sie können keine neuen Posts erstellen, da Sie das Maximum erreicht haben.
 84749;de;decidim.proposals.proposal_votes.create.error;Es gab Fehler bei der Abstimmung zum Post.
-84750;de;decidim.proposals.proposals.compare.no_similars_found;Es konnten keine ähnliche Posts gefunden werden. Du kannst deinen Vorschlag nun veröffentlichen.
+84750;de;decidim.proposals.proposals.compare.no_similars_found;Es konnten keine ähnlichen Posts gefunden werden. Sie können Ihren Vorschlag nun veröffentlichen.
 84751;de;decidim.proposals.proposals.compare.title;Ähnliche Posts
 84752;de;decidim.proposals.proposals.complete.title;Post vervollständigen
 84753;de;decidim.proposals.proposals.edit.attachment_legend;Anhang (optional)
